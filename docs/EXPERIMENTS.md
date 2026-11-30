@@ -121,6 +121,8 @@ evaluates it. Verdicts are summarized here and authoritative in [`HYPOTHESES.md`
 | AG-H2 | E1: status-quo conflict latency exceeds projected tick latency (generated-only) | gitgalaxy | tc#46 | ○ registered | agents/e1-does-a-mechanical-merge-of-origin.md |
 | AG-H3 | E1: `tick` clears tool-written conflicts correctly, 8/8 | gitgalaxy | tc#46 | ○ registered | agents/e1-does-a-mechanical-merge-of-origin.md |
 | AG-H4 | E1: `tick`'s pattern is too broad (drops the PR's change on hand docs) | gitgalaxy | tc#46 | ○ registered | agents/e1-does-a-mechanical-merge-of-origin.md |
+| AG-H5 | E2: not-sent-back rate higher with a pre-push area repro than with gates only (replay, 12 runs) | gitgalaxy | tc#190 | ○ registered | agents/e2-does-running-the-failing-check-s.md |
+| AG-H6 | E2: the repro arm's added cost per run is below break-even B = $129 / N_reach | gitgalaxy | tc#190 | ○ registered | agents/e2-does-running-the-failing-check-s.md |
 
 ------------------------------------------------------------------------
 
@@ -144,6 +146,7 @@ carry a `Register:` line naming its hypothesis ids (see § naming below).
 | tc#1 | Phase M: multi-label harvesters + M-H1..M-H3 | M-H1..M-H3, W1-* | open |
 | tc#41 | DYN wave: per-file dynamism (`state_heat_triggers`) over size, from gitgalaxy#2720 | DYN-H1, DYN-H2 | open — registered 2026-10-23 |
 | tc#46 | E1: does a mechanical tick-side merge clear conflicting PRs cheaper and sooner than a send-back worker? (gitgalaxy#6643) | AG-H1..AG-H4 | open — registered 2026-10-27 |
+| tc#190 | E2: does running the area's CI repro before the first push cut the send-back rate of a case or harness PR? (gitgalaxy#9179) | AG-H5, AG-H6 | open — registered 2026-11-30 |
 
 ------------------------------------------------------------------------
 
