@@ -1,0 +1,3 @@
+measured  reps=100 unmatched share 0.437 | pooled RR mean 1.036, gate passes 0.110, CI wholly<1 0.000 | per-set RR mean 1.003, gate passes 0.010, CI wholly<1 0.040
+assort    reps=100 unmatched share 0.484 | pooled RR mean 1.305, gate passes 1.000, CI wholly<1 0.000 | per-set RR mean 1.253, gate passes 1.000, CI wholly<1 0.000
+bursty    reps=100 unmatched share 0.540 | pooled RR mean 1.062, gate passes 0.470, CI wholly<1 0.000 | per-set RR mean 1.019, gate passes 0.040, CI wholly<1 0.000
