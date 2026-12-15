@@ -1,248 +1,280 @@
-# CGF: do call edges of different syntactic families carry change differently?
+# CGF: do callers linked by different kinds of call change differently after their callee changes?
 
-**Status: DRAFT, 2026-12-15. Not registered. No outcome has been computed for this question on any repository.**
-Stage 0–2 of `docs/process/STUDY_SCAFFOLD.md` (claim, prior work, design). Before registration it needs: the
-citation audit, the feasibility card (section 9), the synthetic runs of section 8, and the design reviews of
-`docs/STUDY_CHECKLIST.md` item 15 (at least two, different models, reconciled in one dated amendment).
+**Status: DRAFT 2, 2026-12-15. Not registered. No outcome has been computed for this question on any repository.**
+Draft 2 is regenerated (not amended) from draft 1 (`224c2f4`) after design review 1
+(`docs/cgf_reviews/review1_agy.md`); the disposition of every finding is in `docs/cgf_reviews/response1.md`.
+Before registration it still needs: design review 2 (different model) and a dated reconciliation
+(`docs/STUDY_CHECKLIST.md` item 15), the citation audit, the feasibility card (section 10), and every statistic,
+gate, control and reading rule run on the simulator (section 9).
 
-Programme: `docs/PROGRAMME_call_networks.md`, step 4 (joint-layer science) with a forward-validated
-prediction arm. Motivating data: the GitGalaxy graph-shape census (gitgalaxy `docs/graph_shapes/pool_counts.json`,
-965 repositories, 82.0M call and import sites, mined 2026-12-09), which holds syntax counts only and no outcomes.
+Programme: `docs/PROGRAMME_call_networks.md`, step 4 (joint-layer science), with a forward-prediction arm.
 
 ## 1. The question
 
-Every analysis in this repository has treated a call edge as one kind of thing. The census shows the edges are
-not one kind: across languages, 48% of call sites are bare-name calls (`f()`), 28% receiver-qualified (`a.f()`),
-4% chained (`a.f().g()`), 3% self-receiver (`self.f()`), 2% scoped or static (`X::f()`, `X.f()` on a type), and
-2% constructor calls (`new X()`). The families plausibly mean different kinds of dependency: binding fixed at
-compile time versus dispatch on an object, knowledge of one function versus knowledge of a chain of objects,
-creation and lifecycle versus use.
+Every analysis here has treated a call edge as one kind of thing. The GitGalaxy graph-shape census
+(gitgalaxy `docs/graph_shapes/pool_counts.json`; 965 repositories, 74.4M call sites, mined 2026-12-09; syntax
+counts only, no outcomes) shows the call sites are not one kind. As shares of call sites: bare-name 53.0%,
+receiver-qualified 30.4%, chained 4.5%, self-receiver 3.1%, `::`-scoped 2.4%, `new` constructor 1.5%, other 4.9%.
+Several of these shares are zero in whole languages by construction of the classifier (constructor = `new` only;
+scoped = `::` only), so families are **syntactic and language-bound**, not semantic.
 
-**Claim, one sentence.** When a function's body changes, the functions that call it change afterwards at rates
-that differ by the syntactic family of the call, after the caller's own activity, size, shared authorship,
-history of co-change with the callee, number of call sites, and resolution confidence are held fixed.
+**Claim, one sentence.** Among the callers of the same function, after that function's body changes, callers
+that reach it through a call that binds by object (a variable receiver) change afterwards less often than callers
+that bind statically (a bare or module-qualified name), and callers that reach it through a chain or through
+inheritance (`self`/`this` to an inherited method) change more often than object-receiver callers — after
+directory distance, inheritance, the caller's activity, size, fan-out, authorship, pair change history and
+resolution confidence are held fixed.
 
-**What would make a sceptic accept it.** Family contrasts whose intervals exclude 1 in the same direction in most
-languages of a fresh panel, surviving null C (matched recently active non-callers) and the reverse-direction
-control, with resolution restricted to confident edges.
+**What would make a sceptic accept it.** The three directional contrasts (section 7) with Holm-adjusted intervals
+on the predicted side, in most qualifying languages of a fresh panel, surviving the matched-non-caller control
+for the families each contrast names, asymmetric under the reverse-direction control, and not reversed when
+lower-confidence resolutions are added.
 
-**What would make a sceptic reject it.** Contrasts that vanish under null C or appear equally in the reverse
-direction (shared activity, not transmission); contrasts that track resolution step rather than family; or no
-improvement in out-of-time prediction once pair co-change history is in the model.
+**What would make a sceptic reject it.** Contrasts that vanish under matched non-callers or appear equally in
+reverse; contrasts that move with resolution confidence; contrasts carried by one language or by directory
+distance; or no gain in out-of-time prediction over change history.
 
-**Why it is worth asking (owner, 2026-12-15).** Call graphs have mattered in twin analyses and in predicting
-follow-up bugs; a typed edge could add depth to both. The question is also descriptive: are hubs one kind?
+**Why ask (owner, 2026-12-15).** Call graphs have mattered in twin analyses and in predicting follow-up bugs;
+typed edges could add depth to both; and "are hubs one kind?" is worth knowing descriptively.
 
 ## 2. What was already seen when this was written
 
-- The census distribution above (syntax counts per language; no outcomes). The pool repositories are therefore
-  not burned for outcome questions by this study, but their syntax mix was seen.
-- In this repository (summaries from `docs/`, origin/main `bf34dfb`):
-  - **Ripple along calls mostly reduces to hot spots.** Fix radius (`fix_radius_orchestrators.md`): 2–18x against
-    a repo-wide null, about 1.5x against a directory-matched null; null C never run. Repair radius on GitGalaxy's
-    own history (`self_evolution/repair_radius_variants_results.md`): 1.91x random, 1.29x file-mates, about 0.88x
-    against null C (recently fix-touched functions); only same-day follow-ups kept an excess (1.21).
-  - **Fan-in as a change cost** (same doc): a touched function with 30+ callers drags a mean of 5.5 callers in
-    curl, median 0 — heavy-tailed, so a pooled edge average hides most of the action.
-  - **Network terms survive size and churn** at the file-year grain: CGR-M1 rewired 1.42, coupled 1.60, cycle
-    1.38 (`cgr.md`); with authors and co-change (CEIL, exploratory) 1.29 / 1.49 / 1.31, authors 2.06.
-  - **Omission of co-change partners does not predict regressions** (REG ✗).
-  - **Centrality as a fix predictor is closed** (CEN-H1/H2 ✗, MOD-1: in-degree loses to LOC in 31/37).
-  - **No study has typed call edges by syntax**, and none has used call sites per file pair (CGN-C3 counts distinct
-    partners).
-  - **Resolution differs by family's likely carriers:** unresolved `receiver`-step calls dominate Java, Go and
-    Python (~42k in commons-lang, none in libgit2; `laws_coverage.md`); `CONFIDENT_STEPS` excludes receiver, tie
-    and nearest (`tools/laws_net.py`).
-- Repositories seen for call-graph questions, all excluded from the confirmatory draw (section 6): the CGT five,
-  the CGR eight, the fix-radius thirty, the MOD-1/SA3 forty-six, the TURN thirteen, ACC's commons-io, and the
-  LAWS seated twenty.
+- The census above (syntax counts per language; no outcomes). Pool repositories are not burned for outcomes by
+  it, but their syntax mix was seen.
+- In this repository (origin/main `bf34dfb`):
+  - **Ripple along calls mostly reduces to hot spots.** `fix_radius_orchestrators.md`: fix radius within 2 hops
+    2–18x against a repo-wide null, about 1.5x against a directory-matched null; the stronger null never run.
+    `self_evolution/repair_radius_variants_results.md` (GitGalaxy's own history): successive fixes within 2
+    undirected hops 1.91x against a random same-size function, 1.29x against file-mates, about 0.88x against null
+    C (recently fix-touched functions); only follow-ups at lag ≤ 2 days kept an excess (1.21).
+  - **Fan-in as a change cost** (`fix_radius_orchestrators.md` §2): when a function with 30+ callers is touched,
+    the mean number of its callers changed **in the same commit** is 5.5 (curl), 5.1 (redis), 0.9 (openssl); the
+    median for 10+ callers is 0. Heavy-tailed: an average over edges hides most of the action.
+  - **Fan-out is change-prone:** high fan-out functions change 10–25% more than size predicts, label-free (same doc).
+  - **Network terms survive size and churn** at file-year grain (CGR-M1: rewired 1.42, coupled 1.60, cycle 1.38;
+    exploratory CEIL with authors and co-change: 1.29 / 1.49 / 1.31, authors 2.06); both used v1 keyword labels.
+  - **REG:** co-change omission vs regressions, REG-H1 not supported (inconclusive), REG-H2 replicated null.
+  - **Centrality as a fix predictor is closed** (CEN-H1/H2 ✗; MOD-1 in-degree loses to LOC in 31 of 37).
+  - **No study has typed call edges by syntax**; none has used call sites per pair (CGN-C3 counts distinct partners).
+  - **Identity:** TURN (`turn_closeout.md`): path-and-name identity overcounts function deaths by 28–463% against
+    lineage identity; the lineage ledger's quarterly chain and a direct four-year jump disagree 0–2%.
+  - **Resolution:** unresolved `receiver`-step calls dominate Java, Go and Python (`laws_coverage.md`; the count
+    includes non-unit files).
+- Repositories seen for call-graph questions, excluded from the confirmatory draw: the CGT five, the CGR eight,
+  the fix-radius thirty, the MOD-1/SA3 forty-six, the TURN thirteen, ACC's commons-io, the LAWS seated twenty,
+  GitGalaxy itself, and every repository in the ACC/`call_graph_resolution.py` corpora.
 
 ## 3. Prior work
 
-**Citations below are not yet audited** (scaffold stage 0: a second model opens each source and marks it "can be
-relied on" or not). Each line says what the study is understood to have found and how CGF relates to it.
+**Not yet audited** (scaffold stage 0). Review 1 flagged the Law of Demeter citation; corrected below.
 
 | work | understood finding | CGF relation |
 |---|---|---|
-| Hassan & Holt 2004, ICSM, "Predicting change propagation in software systems" | compared propagation heuristics (call/use/define dependencies, historical co-change, code layout, developer); historical co-change outperformed static dependency | CGF types the static dependency, and includes pair co-change history as a competitor (H6) |
-| Zimmermann, Weißgerber, Diehl, Zeller 2004/2005, ICSE / TSE (ROSE) | co-change history mined into rules predicts files changed together | the history baseline H6 must beat |
+| Hassan & Holt 2004, ICSM, "Predicting change propagation in software systems" | historical co-change beat static dependency heuristics (call/use/define) for propagation | pair co-change is a covariate and the H4 baseline |
+| Zimmermann, Weißgerber, Diehl, Zeller 2004 ICSE / 2005 TSE (ROSE) | co-change rules at file and entity grain predict co-changed entities | as above |
 | Gall, Hajek, Jazayeri 1998, ICSM | logical coupling from release history | as above |
-| Briand, Daly, Wüst 1999, TSE, unified coupling framework; Briand, Wüst, Lounis 1999, ICSM, coupling for impact analysis | coupling types (method invocation, attribute, inheritance) differ; some predict ripple | closest typed-coupling ancestor; CGF's families are syntactic, not semantic, and language-general |
-| Geipel & Schweitzer 2012, TSE, "The link between dependency and cochange" | dependency raises co-change probability, but most co-change is not along dependencies | the base rate CGF's per-family rates sit on |
-| Oliva & Gerosa 2015, ISSRE, structural dependencies and change propagation | structural dependencies explain a minority of co-change | as above |
-| Lieberherr, Holland, Riel 1988/89, Law of Demeter | chained calls couple a caller to object structure | motivates H3 |
-| Zimmermann & Nagappan 2008, ICSE, network measures and defects | network metrics predict defects (Windows) | programme rule: fix-prediction claims only as forward-validated replications (H6, H8) |
+| Briand, Daly, Wüst 1999, TSE (unified coupling framework); Briand, Wüst, Lounis 1999, ICSM (coupling for impact analysis) | typed OO coupling measures; some predict ripple | closest typed-coupling ancestor; must be distinguished in the gap claim |
+| Geipel & Schweitzer 2012, TSE, "The link between dependency and cochange" | dependency raises co-change probability; much co-change is not along dependencies | base rates |
+| Oliva & Gerosa 2015 (venue to verify) | structural dependencies explain a minority of co-change | base rates |
+| Lieberherr, Holland, Riel 1988, OOPSLA; Lieberherr & Holland 1989, IEEE Software | Law of Demeter: chained calls couple a caller to object structure | motivates H2 |
+| Mikhajlov & Sekerinski 1998, ECOOP, fragile base class | changes in a base class break subclasses that call inherited methods | motivates H3 |
+| Zimmermann & Nagappan 2008, ICSE; Premraj & Herzig 2011, ESEM | network measures and defects; the replication found network metrics no better than code metrics | programme rule: prediction claims only forward-validated (H4) |
 
-Literature gap the CGF claim relies on, to be checked by the audit: no published study found that compares change
-or fix transmission across syntactic call families in many languages.
+Gap the claim relies on, to be checked by the audit: no published comparison of change transmission across
+syntactic call kinds within the same callee, in many languages.
 
 ## 4. Instruments and units, fixed now
 
-- **Engine.** One pinned GitGalaxy commit for every snapshot (named at registration), scanned with history off
-  (`GITGALAXY_DISABLE_GIT_HISTORY=1`), as in CGR.
-- **Edges.** `fcall_data` rows with `kind='call'`, cross-file only (caller file ≠ callee file), resolution step in
-  `CONFIDENT_STEPS`. Each row is one call site.
-- **Family of a site.** The family function of gitgalaxy `tests/tools/call_graph_resolution.py::shape_family`,
-  frozen by commit at registration and copied into `tools/` with its tests, applied to the site's source line.
-  Six registered families: `bare-name-call`, `receiver-qualified-call`, `self-receiver-call`, `chained-call`,
-  `scoped-call`, `constructor-call`. All other families pool as `other`; `callee-not-written` sites are dropped
-  (the line does not name the callee, so the family is unknown). Feasibility gate: `fcall_data` must carry the
-  site line for every row; if it does not, the study stops here (section 9).
-- **Edge (unit of analysis).** A directed function pair (caller function → callee function) at a snapshot. A pair
-  with sites of several families carries the **set**; primary analysis uses pairs with one family (single-family
-  pairs), mixed pairs are a sensitivity. **Multiplicity** = number of call sites in the pair.
-- **Snapshots.** Quarterly, first-parent; the graph of snapshot *s* is used only for events in the quarter after
-  *s*, so every edge is fixed before any outcome it predicts.
-- **Callee change event.** A commit in the quarter after *s* whose diff overlaps the callee function's span at the
-  commit's parent (function spans from the engine at the nearest earlier snapshot, shifted through intervening
-  diffs; feasibility reports the share of events placed). Excluded: commits that touch more than 50 unit files or
-  over the repo's 99th percentile of touched files (sweeps, reformatting, licence headers; checklist item 8), bot
-  authors, merges in non-merge-workflow repos (item 3).
-- **Function identity across the window.** File path plus function name, renames followed with `git diff -M`
-  inside the window. Windows are at most 90 days; TURN found survivors mostly frozen and monthly chains equal to
-  yearly jumps for 98% of functions, so name identity is adequate at this horizon (sensitivity: drop events whose
-  caller file was renamed in the window).
+- **Engine.** One pinned GitGalaxy commit (named at registration), history off, quarterly first-parent snapshots.
+  Graph edges = `fcall_data` rows, `kind='call'`, cross-file, with `step` in the pinned engine's confident set,
+  named at registration as an explicit tuple (today `tools/laws_net.py:34`: class, qualified, typed, file, import,
+  unique, proximate). `fcall_data` holds one row per (caller function, callee name) and **no site line**.
+- **Call sites.** The tree-sitter extractors of gitgalaxy `tests/tools/graph_shape_miner.py` (frozen by commit,
+  copied into `tools/` with their tests), run on the same snapshot: every call node with its byte span, line and
+  shape key. The **callee token** is read from the span (the last identifier before the argument list). A site
+  joins an edge when its line lies inside the caller function's span and its callee token equals the edge's
+  callee name. Feasibility reports the joined share of edges and of sites, per language.
+- **Call kinds (the predictor).** From the AST shape, not a line regex (multiline chains are chains):
+  - `static`: bare-name calls, and receiver-qualified calls whose qualifier is a module, package or namespace
+    name imported or declared in the caller's file (`pkg.F()`, `mod.f()`, `Ns::f()`, `Type.staticM()` where the
+    engine resolved the qualifier to a type, not a variable).
+  - `object`: receiver-qualified calls whose receiver is a variable, field or parameter.
+  - `chained`: the receiver is itself a call result (`a.b().f()`), any line layout.
+  - `inherited`: `self.`/`this.`/`super.`/bare calls whose callee is a method of an ancestor class of the
+    caller's class defined in another file (`class_data.inheritance_parents`).
+  - Out of the contrasts: `new` constructor calls (a constructor is a different callee, not a different way of
+    calling the same callee; review 1 F2), and all other shapes. Constructor callees are an exploratory row.
+  Assignment rules are unit-tested per language on catalog fixtures before any repository is scanned.
+- **Edge.** A directed function pair at a snapshot. **Multiplicity** = joined sites in the pair. Primary uses pairs
+  whose sites are all one kind; mixed pairs are sensitivity S1.
+- **Function identity.** The lineage ledger (structural-fingerprint-scanner, branch `ledger`, pinned) maps
+  functions across snapshots; within a quarter, identity is (path, class, name, signature where the language
+  overloads). Spans are exact: for every touched file, the blob at the commit's parent is parsed with the same
+  grammar and function spans read from the AST (no span shifting).
+- **Callee event.** A first-parent commit in the quarter after snapshot *s* (merge commits are the unit in
+  merge-workflow repos, merge share ≥ 0.30) whose diff changes lines inside the callee's **body** and not its
+  declaration (name, parameter list, return type). Commits that change the declaration form a separate
+  signature-event set (positive control, section 9). Excluded: commits touching more than 50 unit files or more
+  than the 99th percentile of unit files touched among that repo's first-parent commits in the window; authors
+  matching the registered bot rule (`[bot]` suffix, a registered list of bot accounts, and accounts whose commits
+  are ≥ 95% automated-message subjects — the rule is fixed with its tests at registration); the exclusion counts
+  are reported per repo.
 
-## 5. Outcomes, fixed now
+## 5. Outcomes, fixed now (no fix labels anywhere in this registration)
 
-- **O1, same-commit ripple.** The caller function's span is changed by the same commit as the callee event.
-- **O2, lagged ripple.** The caller function changes in a later commit within 1–90 days, by any author, and did not
-  change in the event commit.
-- **O3, fix follow-up (secondary).** Callee event is a fix-labelled commit (v3c label) and the caller function is
-  touched by a fix-labelled commit within 1–90 days. Only in repos whose v3c precision is ≥ 0.70 on the label card
-  (`tools/label_card.py --assert`); else O3 is not computed for that repo, listed with the reason.
+- **O1, simultaneous co-change.** The caller's body or declaration changes in the event commit. Read as
+  co-change, not as direction.
+- **O2, lagged change.** The caller changes in a first-parent commit 1–90 days after the event and not in the event
+  commit.
 
-O1 and O2 use no labels (the fix-radius study found its "fix" excess was general change-proneness; a label-free
-outcome is primary so that the label problem cannot decide the result).
+Fix-labelled outcomes and covariates are out: no fresh repository can pass `tools/label_card.py --assert` without
+a hand audit of 25–30 commits each (review 1 F5). A fix arm is a follow-up registration after an audit is budgeted.
 
 ## 6. Repositories
 
-- **Fresh draw, by rule, before any scan.** Six languages with family variety in the census: Java, Python, Go,
-  TypeScript, C++, Rust (C is excluded from the primary: 87% of its sites are bare-name calls, so contrasts would
-  be unpowered; it is an exploratory row). Six repositories per language, drawn by seeded random order (seed fixed
-  at registration) from the gitgalaxy-data pool, filtered by: ≥ 5 years of history, ≥ 20 distinct authors in the
-  last 5 years, ≥ 200 unit files, not vendored or a fixture repo (defect 29), not on any seen list of section 2,
-  scan completeness ≥ 0.90 (item 4), and per-language instrument check (item 5: ≥ 50% of unit files with an
-  inbound confident call). The draw continues down the order until six pass or the pool is exhausted; every
-  rejection is listed with its own reason (item 17).
-- **Window.** The last five full years before the registration date, quarterly.
-- **Development set (tools and simulator calibration only, never confirmatory):** one already-seen repository per
-  language — commons-lang (Java), sphinx (Python), prometheus (Go), ripgrep (Rust), and one each of TypeScript
-  and C++ from the fix-radius thirty or TURN lists. Results on it are reported as development, apart.
+- **Languages, by a registered order:** Java, Python, TypeScript (`.ts`/`.tsx` only; an opt-in `typescript` entry
+  in `tools/laws_units.py`), Go, C#, Rust, Kotlin, C++ (opt-in repo-level `.h` rule: `.h` is C++ when the
+  repository's unit files are mostly C++), PHP. The first six languages that reach **≥ 4 qualifying
+  repositories** form the panel; at most 6 per language. A language below 4 does not vote.
+- **Draw:** seeded random order (seed fixed at registration) over the gitgalaxy-data pool, filtered by ≥ 5 years of
+  history, ≥ 20 distinct authors in the last 5 years, ≥ 200 unit files, not vendored or fixture repos, not on any
+  seen list (section 2), scan completeness ≥ 0.90, ≥ 50% of unit files with an inbound confident call, and joined
+  site share ≥ 0.80. Every rejection is listed with its own reason. **The qualifying counts per language are
+  computed before freezing** (stage 1), so the panel is known before the design is finalised around it.
+- **Window:** the last five full years before registration, quarterly.
+- **Development set** (tools, simulator calibration and positive control 2 only; never confirmatory): commons-lang
+  (Java), sphinx (Python), prometheus (Go), ripgrep (Rust), plus one TypeScript and one C# repository from the
+  seen lists, named at registration.
 
-## 7. Statistic, hypotheses and reading rules
+## 7. Model, hypotheses and reading rules
 
-### Primary model
+### Primary model (per repository, per outcome)
 
-For each callee change event *e*, the risk set is every function that calls the callee by a confident cross-file
-edge at the snapshot (the event's callers). A **conditional logistic regression stratified by event** estimates,
-for O1 and O2 separately:
+Conditional logistic regression stratified by callee event; the risk set is every confident cross-file caller of
+the callee at the snapshot with a single-kind edge. Kind enters as indicators (reference `static`). Covariates:
 
-`outcome ~ family (reference: bare-name) + log(multiplicity) + caller log LOC + caller changes in prior 90 days
-+ caller fix touches in prior 365 days + shared author (any author touched both caller and callee files in prior
-90 days) + pair co-change count in prior 365 days + resolution step tier`
+- same directory as the callee (0/1) and path distance (directory hops);
+- caller class descends from the callee's class (0/1);
+- log1p(caller LOC); log1p(caller fan-out, distinct callees);
+- caller changes in prior 90 days: (> 0) indicator + log1p(count); same for prior 365 days;
+- event author changed the caller in prior 90 days (0/1); any shared author of the two files in prior 90 days (0/1);
+- file-pair co-change commits in prior 365 days: (> 0) + log1p; function-pair co-change in prior 365 days (0/1);
+- log1p(multiplicity); resolution step as indicators (class, qualified, typed, file, import, unique, proximate),
+  with collinearity against kind reported in the feasibility card; a step level collinear with a kind inside
+  strata (variance inflation > 10) is merged with its neighbour by a registered merge order.
 
-Stratifying by event holds the callee, the commit, the time and the repo fixed: families are compared among the
-callers of the same changed function. Estimated per repository; pooled per language and across languages by a
-random-effects meta-analysis, always printed beside the count of repositories on each side of 1 (item 12).
-Inference by cluster bootstrap over callee functions within repo (2,000 resamples). Multiple comparisons:
-Holm across the registered contrasts within each outcome.
+**Inference:** multiway cluster-robust variance over callee function, caller function and event commit
+(Cameron–Gelbach–Miller), accepted only if it holds ≤ 5% type I error on the simulator's shared-caller null
+(section 9); otherwise a graph block bootstrap over connected components of the bipartite caller–callee graph,
+qualified the same way. **Pooling:** per language and across languages by random-effects meta-analysis of the
+per-repo log-ORs, always printed with the count of repositories on each side of 1.
 
-### Registered hypotheses
+### Registered hypotheses (all on O2; Holm across H1–H3)
 
-| id | claim | test | supported if |
-|---|---|---|---|
-| CGF-H1 | transmission differs by family (O2) | likelihood-ratio test of the family block, pooled, plus per-language | LR p < 0.01 pooled **and** the family block is significant at 0.05 in ≥ 4 of 6 languages |
-| CGF-H2 | constructor-call edges transmit more than bare-name edges (O2) | OR(constructor / bare) | pooled 95% CI wholly > 1 and ≥ 4 of 6 languages point estimate > 1 |
-| CGF-H3 | chained-call edges transmit more than receiver-qualified edges (O2) | OR(chained / receiver-qualified) | as H2 |
-| CGF-H4 | the H1–H3 pattern holds at O1 (same commit) | same model on O1 | as H1–H3; differences between O1 and O2 are reported, not read |
-| CGF-H5 | family edges beat matched non-edges only for some families (null C) | per family: linked callers vs matched non-callers (same directory, caller changes in prior 90 days within ±1 band, LOC band) | per-family rate ratio CI wholly > 1 for at least one family **and** the H1 contrast survives inside the linked set |
-| CGF-H6 | family adds to history in forward prediction | train on years 1–3, test on years 4–5: AUC of the model with family minus the model without (all else equal, including pair co-change) | ΔAUC 95% CI wholly > 0 pooled; equivalence bound δ = 0.005 for a null reading (TOST) |
-| CGF-H7 | (secondary, O3) the H1 pattern holds for fix follow-ups | H1 test on O3, only in label-card-passing repos | as H1, with ≥ 3 qualifying repos per included language; otherwise "not testable" |
+| id | contrast | supported if |
+|---|---|---|
+| CGF-H1 | OR(object / static) < 1 | Holm-adjusted pooled CI wholly < 1, and point estimate < 1 in ≥ two-thirds of voting languages |
+| CGF-H2 | OR(chained / object) > 1 | Holm-adjusted pooled CI wholly > 1, and > 1 in ≥ two-thirds of voting languages |
+| CGF-H3 | OR(inherited / object) > 1 | as H2 |
+| CGF-H4 | kind adds to history in forward prediction | see below |
 
-Directions not registered (scoped vs bare, self-receiver vs bare, other) are reported two-sided and exploratory.
+Each of H1–H3 is "supported", "contradicted" (CI wholly on the other side) or "not detected" (item 9). A
+contrast whose minimum detectable OR (section 10) exceeds 1.5 is removed before registration with its reason.
 
-### Descriptive (no outcome): hub composition
+**O1** runs the same contrasts, reported as co-change, not read for direction and not gating.
 
-**CGF-D1.** For callee functions in the top 5% of confident cross-file in-degree per repo (hubs), the share of
-inbound sites per family, against non-hubs, per language. Answers "are hubs one kind?". Being outcome-free, D1
-is also computed on the development set and may be computed on the census pool; nothing is inferred from it.
-Exploratory follow-up only: whether a hub's inbound mix moderates its O2 ripple.
+**CGF-H4 (forward prediction).** Outcome O2. Per repository, fit the conditional logit on events in years 1–3,
+leave a 90-day embargo, test on events in years 4–5 whose outcome window ends inside year 5. Metric: the mean
+within-event c-statistic (concordance of the linear predictor among callers of the same event, over events with
+both outcomes), model with kind minus model without, everything else equal. Interval by the section-7 cluster
+method on the test events; pooled by random effects. Reading: **useful** if the 95% CI is wholly > 0 and the
+point estimate ≥ 0.005; **non-zero but negligible** if the CI is wholly > 0 and the point estimate < 0.005;
+**equivalent to none** if the 90% CI lies within ±0.005; otherwise **not detected**.
 
-### Reading rules
+### Controls that gate a reading
 
-- Directional claims: supported only if the CI is wholly on the predicted side; the other side is
-  "contradicted"; a CI including 1 is "not detected", never "no effect" (item 9).
-- If H1 is supported but H5 fails for every family, the reading is **"families differ, but no family transmits
-  beyond hot-spot recurrence"**, and no propagation claim is made.
-- If H1–H3 are supported only when receiver-step edges are included (sensitivity S2), the reading is **"not robust
-  to resolution"**.
-- If the reverse-direction control (section 8) shows the same family contrasts at comparable size, the reading is
-  **"shared activity, not transmission"**.
-- If H6's ΔAUC is not detected, structural typing "describes, does not predict", consistent with programme
-  standing; H1–H5 readings stand on their own.
+- **Matched non-callers (null C), per contrast.** For each event and each linked caller, up to 3 non-callers from
+  the **caller's** directory (not the callee's file, not unresolved or ambiguous callers of the callee), matched
+  exactly on prior-90-day change (0 vs > 0) and within log2 bins of count, LOC and fan-out, and on event-author
+  prior touch. Rate ratio linked/matched per kind, Holm across kinds. A propagation reading for a contrast needs
+  **the higher-transmitting kind of that contrast** to beat its matched non-callers with an adjusted CI wholly
+  > 1 in ≥ two-thirds of voting languages. Unmatched shares are reported; the matcher is calibrated on the
+  simulator under activity + fan-out only (section 9) before freezing.
+- **Reverse direction (O2 only).** Caller body events, outcome = the callee changes 1–90 days later, same model
+  plus callee LOC, callee fan-in and callee prior activity. The decision statistic per contrast is
+  log OR(forward) − log OR(reverse) with a cluster interval; "asymmetric" needs it wholly on the predicted side.
+- **Resolution.** Sensitivity S2 adds receiver, tie, nearest, unseen and overload steps.
 
-## 8. Controls
+### Reading rules (complete table to be generated in `spec.md` and every cell run on the simulator)
 
-**Negative.**
-1. **Family permutation within event** (500 permutations): the family block must read as null at the nominal rate.
-2. **Reverse direction:** caller-change events with callee as outcome, same model. Transmission should be
-   asymmetric; symmetric contrasts mean shared activity.
-3. **Null C (H5):** matched recently active non-callers, the control that dissolved the repair-radius result.
-4. **Non-structural attribute:** a family label drawn from the call site's line-length tercile instead of syntax
-   must read null in the model (it shares the "line-level property" confound, not the dependency).
+1. A contrast supported in the primary but whose null C requirement fails: **"kinds differ, but no transmission
+   beyond hot-spot recurrence"** for that contrast.
+2. Supported but not asymmetric: **"shared activity, not transmission"**.
+3. Primary and S2 give different verdicts, in either direction: **"not robust to resolution"**.
+4. Supported only in fewer than two-thirds of voting languages, or with one language holding more than half the
+   meta-analytic weight: **"language-specific"**, naming the languages.
+5. Only a contrast that is supported and passes 1–4 is reported as **"supported: transmission differs by call kind"**.
 
-**Positive.**
-1. **Synthetic histories** (simulator in `sim/`): real event and risk-set structure from the development set, with
-   outcomes redrawn under (a) no effect, (b) only caller activity, (c) only size, (d) only shared authorship,
-   (e) planted family ORs of 1.2, 1.5, 2.0. Every statistic, gate and control runs on all of them before any real
-   outcome is read (defects 13, 25, 51); recovery rates and false-call rates are reported.
-2. **Known mechanism on real data:** in statically typed repos (Java, Go, Rust, C++, TypeScript), callee events
-   that change the callee's parameter count must produce elevated O1 for callers of every family. If not, the
-   instrument is blind and the study stops.
+### Descriptive (no outcome)
 
-## 9. Feasibility card, computed before freezing (stage 1)
+**CGF-D1, hub composition.** Callee functions in the top 5% of confident cross-file in-degree per repo (ties at
+the cut included; functions under 3 lines excluded): inbound share per kind against non-hubs, per language.
+Outcome-free, so it may also be computed on the development set and on the census pool.
 
-Per drawn repository, computed and not typed: confident cross-file edges per family; share of rows with a site
-line; share of callee events placed on a function; events per quarter; callers per event; single-family pair
-share; receiver-step share; O1 and O2 base rates **with outcomes withheld from the author** (a job writes the
-counts only); label-card precision for O3. **Power** (stage 1 exit): the smallest OR per registered contrast the
-design can detect at 80%, from the simulator under the drawn repos' event structure. A contrast whose detectable
-OR exceeds 1.5 is dropped before registration, with its reason.
+## 8. Sensitivities (reported, never gating unless named above)
 
-## 10. Sensitivities, declared now (reported, never gating unless named)
+S1 mixed-kind pairs included. S2 lower-confidence steps (gating via rule 3). S3 file-level grain. S4 windows of 30
+and 180 days. S5 path-and-name identity instead of the ledger. S6 merge-workflow repositories removed. S7
+same-author follow-ups at lag ≤ 2 days removed. S8 constructor callees as an exploratory row. The development set
+is printed beside the fresh panel (item 11).
 
-- S1 mixed-family pairs included (family set as indicators).
-- S2 receiver/tie/nearest-step edges included. **Gating** for the "not robust to resolution" reading.
-- S3 file-level grain (caller file changes, families aggregated as counts).
-- S4 windows of 30 and 180 days.
-- S5 drop events whose caller file was renamed in the window.
-- S6 merge-workflow-removed (item 3).
-- S7 C added as a seventh language.
-- S8 fresh-repos-only is the primary by construction; the development set is printed beside it (item 11).
+## 9. Simulation and controls (all before any real outcome)
+
+- **Simulator** (`sim/`): real event structure, risk sets and the real bipartite caller–callee graph from the
+  development set; outcomes redrawn under (a) no effect with outcomes shared by a caller across all its callees,
+  (b) caller activity only (nonlinear: indicator + log), (c) size only, (d) fan-out only (partial ρ ≈ 0.20),
+  (e) same-directory locality only, (f) shared authorship only, (g) planted kind ORs 1.2, 1.5, 2.0 with
+  between-repo τ ∈ {0.1, 0.2, 0.3}. Every statistic, gate, control and reading-rule cell runs on all of them;
+  false-call and recovery rates are published before registration (defects 13, 25, 51).
+- **Negative control 1, caller-level permutation:** each caller's kind permuted across callers of the whole
+  snapshot (kind kept fixed per caller across its callees); 500 permutations; pass tolerance set on the simulator.
+- **Negative control 2, keyed hash:** a pseudo-kind from a keyed hash of the site's line number (independent of
+  syntax by construction) must read null at the nominal rate.
+- **Positive control 1:** planted effects in (g) recovered at the published rate.
+- **Positive control 2 (development set only):** signature events that drop or add a required parameter in
+  statically typed languages must raise the unconditional O1 rate of callers against body events (rate ratio CI
+  wholly > 1). Not computed on confirmatory repositories; outputs are not split by kind.
+
+## 10. Feasibility card (stage 1, computed by a job; outcome counts are never split by kind)
+
+Per drawn repository: qualifying status and reason; confident cross-file edges and joined sites per kind; site
+join rate; body events per quarter; callers per event; single-kind pair share; step × kind table; same-directory
+× kind and inheritance × kind tables (no outcomes); O1/O2 marginal base rates (not by kind). **Power:** minimum
+detectable OR per contrast at 80% from the simulator with τ > 0. A contrast above 1.5 is dropped before
+registration; a language below 4 qualifying repositories does not vote.
 
 ## 11. Checklist answers (`docs/STUDY_CHECKLIST.md`)
 
-1. Only unit files' functions are callers or callees. 2. O1/O2 have no label; O3 only where the label card passes.
-3. Merges as unit where merge share ≥ 0.30; S6. 4. Scan completeness ≥ 0.90 per snapshot. 5. Per-language
-inbound-call share; C excluded from primary. 6. Language by unit files. 7. 1st-percentile commit date; window
-recorded. 8. Sweep exclusion; largest event commit share reported. 9. Directional reading rules above.
-10. Power from the feasibility card. 11. Confirmatory set is fresh; development printed apart. 12. Per-repo
-estimates with intervals and side counts. 13. Size enters as a covariate and the question is "adds", not
-"replaces". 14. Sensitivities and reading rules above. 15. Two or more independent design reviews before tools.
-16. Amendments dated. 17. Every exclusion listed with its own reason. 18. Family tagging is an opt-in tool, and
-shared tools gain switches, not edits.
+1 Only unit functions are callers or callees. 2 No fix labels. 3 First-parent; merges as unit at merge share
+≥ 0.30; S6. 4 Scan completeness ≥ 0.90. 5 Per-language inbound-call and join-rate floors. 6 Language by unit files,
+with the opt-in TypeScript and C++ `.h` rules. 7 1st-percentile commit date; window recorded. 8 Sweep and bot
+exclusions with counts; largest event commit share reported. 9 Directional reading rules. 10 Power from the card,
+with τ. 11 Fresh panel; development printed apart. 12 Per-repo estimates with intervals and side counts. 13 The
+question is "adds", not "replaces"; size is a covariate. 14 Sensitivities and reading rules declared. 15 Two or
+more independent design reviews, reconciled. 16 Amendments dated. 17 Every exclusion with its own reason. 18 New
+rules are opt-in switches on shared tools.
 
 ## 12. What a result will and will not license
 
-- **Will:** whether, in six languages on a fresh panel, callers linked by different syntactic families change at
-  different rates after their callee changes, beyond activity, size, authorship, pair history and resolution; and
-  whether that typing improves forward prediction over history.
-- **Will not:** any semantic claim about why (families are syntax); any claim about dynamic or unresolved calls
-  (they are out of the instrument by construction); any claim about C; any bug-prediction claim beyond H6/H7's
-  forward test; any engine change. A weighted call graph in GitGalaxy is a separate decision after the result.
+- **Will:** whether, on a fresh multi-language panel, callers that reach the same changed function by object
+  receiver, by chain or through inheritance change afterwards at different rates from static callers, beyond
+  locality, inheritance, activity, size, fan-out, authorship, pair history and resolution; and whether call kind
+  improves forward prediction over history.
+- **Will not:** semantic claims about why; claims about unresolved, dynamic, reflective or function-pointer calls;
+  claims about constructors or C; any fix or bug claim; any engine change. A weighted call graph in GitGalaxy is a
+  separate decision after a result.
 
 ## 13. Not in this registration
 
-Import edges; callback or closure context (a miner feature, not a family); function-pointer and reflection calls;
-twin-analysis or follow-up-bug pipelines using typed edges (follow-ups after a result).
+Import edges; callback or closure context; fix-labelled outcomes; twin-analysis or follow-up-bug pipelines using
+typed edges (follow-ups after a result).
