@@ -1,0 +1,4001 @@
+{
+ "reference_date": "2026-12-15",
+ "pool": "/nvme-data/gitgalaxy-data",
+ "census": "docs/cgf_reviews/review2_sims/pool_feasibility.tsv",
+ "rows": [
+  {
+   "repo": "bun",
+   "name": "bun",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "sqlmap",
+   "name": "sqlmap",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "cobol-programming-course",
+   "name": "cobol-programming-course",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "functional",
+   "name": "functional",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "scapy",
+   "name": "scapy",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "janestreet-base",
+   "name": "janestreet-base",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "ansible",
+   "name": "ansible",
+   "units": {
+    "python": 586,
+    "csharp": 6
+   },
+   "excluded": {
+    "test": 1224,
+    "vendored": 12
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "ldb-ecm-raspberry-pi",
+   "name": "ldb-ecm-raspberry-pi",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "PowerShell",
+   "name": "PowerShell",
+   "units": {
+    "csharp": 1245
+   },
+   "excluded": {
+    "documentation": 1,
+    "test": 91
+   },
+   "language": "csharp",
+   "why": null
+  },
+  {
+   "repo": "wrf-fortran",
+   "name": "wrf-fortran",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "Correios-Brasil",
+   "name": "Correios-Brasil",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "db-tutorial",
+   "name": "db-tutorial",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "racket",
+   "name": "racket",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "laravel",
+   "name": "laravel",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "root",
+   "name": "root",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "python-simplebench",
+   "name": "python-simplebench",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "bugzilla",
+   "name": "bugzilla",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "pandoc",
+   "name": "pandoc",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "pyarmor",
+   "name": "pyarmor",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "gitgalaxy/.mainframe_corpora/cics-banking-sample-application-cbsa",
+   "name": "cics-banking-sample-application-cbsa",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "gitgalaxy/.mainframe_corpora/zopeneditor-sample",
+   "name": "zopeneditor-sample",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "gitgalaxy/.mainframe_corpora/aws-mainframe-modernization-carddemo",
+   "name": "aws-mainframe-modernization-carddemo",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "gitgalaxy",
+   "name": "gitgalaxy",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "AFNetworking",
+   "name": "AFNetworking",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "element",
+   "name": "element",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "spock",
+   "name": "spock",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "DOOM_systems/css_doom_typescript",
+   "name": "css_doom_typescript",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/port_rust_doomgeneric",
+   "name": "port_rust_doomgeneric",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/port_csharp_manageddoom",
+   "name": "port_csharp_manageddoom",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/normal_rp2040_doom",
+   "name": "normal_rp2040_doom",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/original_doom",
+   "name": "original_doom",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/normal_esp32_doom",
+   "name": "normal_esp32_doom",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM_systems/css_doom_pure",
+   "name": "css_doom_pure",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "DOOM_systems/loony_ascii_doom",
+   "name": "loony_ascii_doom",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "DOOM_systems/port_rust_lidoom",
+   "name": "port_rust_lidoom",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "DOOM_systems/normal_doomgeneric",
+   "name": "normal_doomgeneric",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "swift",
+   "name": "swift",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "okhttp",
+   "name": "okhttp",
+   "units": {
+    "kotlin": 336,
+    "java": 17
+   },
+   "excluded": {
+    "test": 193,
+    "vendored": 6,
+    "documentation": 88
+   },
+   "language": "kotlin",
+   "why": null
+  },
+  {
+   "repo": "crystal",
+   "name": "crystal",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "terraform",
+   "name": "terraform",
+   "units": {
+    "go": 1246
+   },
+   "excluded": {
+    "test": 635,
+    "generated": 19,
+    "vendored": 5
+   },
+   "language": "go",
+   "why": null
+  },
+  {
+   "repo": "go",
+   "name": "go",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "curl",
+   "name": "curl",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "circuitpython",
+   "name": "circuitpython",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "livecode",
+   "name": "livecode",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "dplyr",
+   "name": "dplyr",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "fflib-apex-common",
+   "name": "fflib-apex-common",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "gradle",
+   "name": "gradle",
+   "units": {
+    "kotlin": 1228,
+    "java": 9479,
+    "scala": 8,
+    "javascript": 3,
+    "c": 1
+   },
+   "excluded": {
+    "vendored": 465,
+    "test": 1302,
+    "documentation": 2423,
+    "example": 7
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "terraform-aws-vpc",
+   "name": "terraform-aws-vpc",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "tools-data_structures-macros-for-zos_assembly",
+   "name": "tools-data_structures-macros-for-zos_assembly",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "giraffe",
+   "name": "giraffe",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "runtime",
+   "name": "runtime",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "ghostty",
+   "name": "ghostty",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "fpm",
+   "name": "fpm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "spamassassin",
+   "name": "spamassassin",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/libwww-perl",
+   "name": "libwww-perl",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_perl/Dancer2",
+   "name": "Dancer2",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_perl/sqitch",
+   "name": "sqitch",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/mojo",
+   "name": "mojo",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_perl/Rex",
+   "name": "Rex",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/catalyst-runtime",
+   "name": "catalyst-runtime",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/Perl-Critic",
+   "name": "Perl-Critic",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_perl/prokka",
+   "name": "prokka",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/ack3",
+   "name": "ack3",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/perl5",
+   "name": "perl5",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_perl/FlameGraph",
+   "name": "FlameGraph",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_perl/diff-so-fancy",
+   "name": "diff-so-fancy",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "AppFlowy",
+   "name": "AppFlowy",
+   "units": {
+    "javascript": 1,
+    "c": 21,
+    "dart": 1851,
+    "swift": 8,
+    "cpp": 11,
+    "kotlin": 1,
+    "rust": 604
+   },
+   "excluded": {
+    "example": 70,
+    "vendored": 7,
+    "test": 243
+   },
+   "language": "dart",
+   "why": "main language dart is not a panel language"
+  },
+  {
+   "repo": "phoenix",
+   "name": "phoenix",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "sqlite",
+   "name": "sqlite",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "vue",
+   "name": "vue",
+   "units": {
+    "javascript": 11,
+    "typescript": 200
+   },
+   "excluded": {
+    "example": 7,
+    "vendored": 12,
+    "documentation": 6,
+    "test": 166
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "django",
+   "name": "django",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "mediawiki",
+   "name": "mediawiki",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "eeglab",
+   "name": "eeglab",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "odoo",
+   "name": "odoo",
+   "units": {
+    "python": 6032,
+    "javascript": 3699,
+    "typescript": 1
+   },
+   "excluded": {
+    "test": 4334,
+    "vendored": 37,
+    "documentation": 1
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "roslyn",
+   "name": "roslyn",
+   "units": {
+    "python": 1,
+    "csharp": 11022
+   },
+   "excluded": {
+    "test": 2918,
+    "generated": 21,
+    "vendored": 22,
+    "documentation": 4
+   },
+   "language": "csharp",
+   "why": null
+  },
+  {
+   "repo": "flutter",
+   "name": "flutter",
+   "units": {
+    "swift": 70,
+    "cpp": 2701,
+    "dart": 2674,
+    "javascript": 16,
+    "java": 195,
+    "kotlin": 35,
+    "c": 7,
+    "python": 91,
+    "objective-c++": 201,
+    "ruby": 1
+   },
+   "excluded": {
+    "example": 282,
+    "test": 2655,
+    "vendored": 299,
+    "generated": 17,
+    "documentation": 1348
+   },
+   "language": "cpp",
+   "why": null
+  },
+  {
+   "repo": "aeson",
+   "name": "aeson",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "angr",
+   "name": "angr",
+   "units": {
+    "python": 1113,
+    "rust": 15,
+    "c": 4,
+    "cpp": 3
+   },
+   "excluded": {
+    "test": 309,
+    "generated": 5,
+    "documentation": 1,
+    "vendored": 12
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "impacket",
+   "name": "impacket",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "elasticsearch",
+   "name": "elasticsearch",
+   "units": {
+    "python": 5,
+    "typescript": 4,
+    "java": 16381,
+    "cpp": 21,
+    "javascript": 2
+   },
+   "excluded": {
+    "test": 9753,
+    "example": 184,
+    "documentation": 5,
+    "vendored": 239,
+    "generated": 1212
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "rails",
+   "name": "rails",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "kafka",
+   "name": "kafka",
+   "units": {
+    "java": 3616,
+    "python": 19,
+    "scala": 85
+   },
+   "excluded": {
+    "vendored": 12,
+    "test": 2572,
+    "documentation": 8,
+    "example": 8
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "db2_custom_runstats_sqlpl",
+   "name": "db2_custom_runstats_sqlpl",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "apex-recipes",
+   "name": "apex-recipes",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "cpython",
+   "name": "cpython",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "OS/reactos",
+   "name": "reactos",
+   "units": {
+    "cpp": 1779,
+    "c": 12932,
+    "javascript": 11,
+    "rust": 2,
+    "python": 9,
+    "csharp": 3
+   },
+   "excluded": {
+    "documentation": 3,
+    "vendored": 1382,
+    "test": 196,
+    "example": 7
+   },
+   "language": "c",
+   "why": "main language c is not a panel language"
+  },
+  {
+   "repo": "OS/darwin-xnu",
+   "name": "darwin-xnu",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "OS/illumos-gate",
+   "name": "illumos-gate",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "OS/linux",
+   "name": "linux",
+   "units": {
+    "c": 59514,
+    "rust": 320,
+    "python": 167,
+    "cpp": 6
+   },
+   "excluded": {
+    "documentation": 217,
+    "vendored": 11,
+    "test": 3517,
+    "example": 64
+   },
+   "language": "c",
+   "why": "main language c is not a panel language"
+  },
+  {
+   "repo": "OS/serenity",
+   "name": "serenity",
+   "units": {
+    "python": 26,
+    "c": 3706,
+    "cpp": 3322,
+    "javascript": 29,
+    "objective-c++": 27
+   },
+   "excluded": {
+    "test": 1493,
+    "vendored": 1
+   },
+   "language": "c",
+   "why": "main language c is not a panel language"
+  },
+  {
+   "repo": "OS/haiku",
+   "name": "haiku",
+   "units": {
+    "c": 9757,
+    "python": 11,
+    "cpp": 5102,
+    "javascript": 1
+   },
+   "excluded": {
+    "vendored": 22,
+    "documentation": 4,
+    "test": 1387
+   },
+   "language": "c",
+   "why": "main language c is not a panel language"
+  },
+  {
+   "repo": "tcpip_historical",
+   "name": "tcpip_historical",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "stdlib",
+   "name": "stdlib",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "pypi_top_200/referencing/referencing-0.37.0/suite",
+   "name": "suite",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "effect",
+   "name": "effect",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "linux-1.0",
+   "name": "linux-1.0",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "rlang",
+   "name": "rlang",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "cobol-check",
+   "name": "cobol-check",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/Zig",
+   "name": "Zig",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/libxev",
+   "name": "libxev",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/zap",
+   "name": "zap",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/microzig",
+   "name": "microzig",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/poop",
+   "name": "poop",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/cyber",
+   "name": "cyber",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/zig-gamedev",
+   "name": "zig-gamedev",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/zigup",
+   "name": "zigup",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_zig/http.zig",
+   "name": "http.zig",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/bog",
+   "name": "bog",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_zig/zls",
+   "name": "zls",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/capy",
+   "name": "capy",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/river",
+   "name": "river",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/ncdu",
+   "name": "ncdu",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_zig/mach",
+   "name": "mach",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/zig-okredis",
+   "name": "zig-okredis",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_zig/ziglings",
+   "name": "ziglings",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/zig-book",
+   "name": "zig-book",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_zig/zig",
+   "name": "zig",
+   "units": {
+    "c": 11,
+    "zig": 1056,
+    "javascript": 1,
+    "cpp": 5,
+    "python": 5
+   },
+   "excluded": {
+    "documentation": 288,
+    "vendored": 14081,
+    "example": 9,
+    "test": 1533
+   },
+   "language": "zig",
+   "why": "main language zig is not a panel language"
+  },
+  {
+   "repo": "corpus_zig/sokol-zig",
+   "name": "sokol-zig",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_zig/DOOM-fire-zig",
+   "name": "DOOM-fire-zig",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "opencv",
+   "name": "opencv",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "xmonad",
+   "name": "xmonad",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "Z-SMS-Gateway",
+   "name": "Z-SMS-Gateway",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "voyager",
+   "name": "voyager",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "WorldWideWeb",
+   "name": "WorldWideWeb",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_python/GitPython",
+   "name": "GitPython",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_python/cython",
+   "name": "cython",
+   "units": {
+    "python": 109,
+    "c": 29,
+    "cpp": 1
+   },
+   "excluded": {
+    "test": 212,
+    "documentation": 217,
+    "vendored": 5
+   },
+   "language": "python",
+   "why": "under 200 unit files of python (109)"
+  },
+  {
+   "repo": "corpus_python/Adafruit_CircuitPython_Bundle",
+   "name": "Adafruit_CircuitPython_Bundle",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_python/setuptools",
+   "name": "setuptools",
+   "units": {
+    "python": 223,
+    "c": 1
+   },
+   "excluded": {
+    "test": 105,
+    "documentation": 1
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/core",
+   "name": "core",
+   "units": {
+    "javascript": 1,
+    "python": 9343
+   },
+   "excluded": {
+    "test": 7345,
+    "generated": 16
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/sentry",
+   "name": "sentry",
+   "units": {
+    "typescript": 6735,
+    "python": 4892,
+    "javascript": 10
+   },
+   "excluded": {
+    "vendored": 50,
+    "test": 5013,
+    "example": 32
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/biopython",
+   "name": "biopython",
+   "units": {
+    "python": 320,
+    "c": 17
+   },
+   "excluded": {
+    "documentation": 9,
+    "test": 217
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/wtfpython",
+   "name": "wtfpython",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_python/kivy",
+   "name": "kivy",
+   "units": {
+    "python": 229,
+    "c": 29,
+    "objective-c++": 3
+   },
+   "excluded": {
+    "documentation": 160,
+    "vendored": 1,
+    "test": 98
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/fastapi",
+   "name": "fastapi",
+   "units": {
+    "python": 521,
+    "javascript": 1
+   },
+   "excluded": {
+    "documentation": 3,
+    "test": 599
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/tornado",
+   "name": "tornado",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_python/Python",
+   "name": "Python",
+   "units": {
+    "python": 1346
+   },
+   "excluded": {
+    "test": 27,
+    "example": 5,
+    "documentation": 3
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/pyqtgraph",
+   "name": "pyqtgraph",
+   "units": {
+    "python": 218
+   },
+   "excluded": {
+    "example": 128,
+    "documentation": 5,
+    "test": 75
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/python-patterns",
+   "name": "python-patterns",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_python/twisted",
+   "name": "twisted",
+   "units": {
+    "python": 447,
+    "javascript": 1
+   },
+   "excluded": {
+    "test": 428,
+    "documentation": 241
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/networkx",
+   "name": "networkx",
+   "units": {
+    "python": 289
+   },
+   "excluded": {
+    "example": 13,
+    "vendored": 5,
+    "documentation": 89,
+    "test": 294
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/black",
+   "name": "black",
+   "units": {
+    "python": 59
+   },
+   "excluded": {
+    "documentation": 1,
+    "test": 258
+   },
+   "language": "python",
+   "why": "under 200 unit files of python (59)"
+  },
+  {
+   "repo": "corpus_python/pypy",
+   "name": "pypy",
+   "units": {
+    "python": 2502,
+    "c": 292,
+    "cpp": 1
+   },
+   "excluded": {
+    "test": 2139,
+    "example": 8
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/rdkit",
+   "name": "rdkit",
+   "units": {
+    "cpp": 1276,
+    "python": 485,
+    "javascript": 3,
+    "csharp": 8,
+    "java": 1,
+    "c": 15
+   },
+   "excluded": {
+    "example": 15,
+    "test": 89,
+    "vendored": 80,
+    "documentation": 21
+   },
+   "language": "cpp",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/pylint",
+   "name": "pylint",
+   "why": "seen: LAWS seated"
+  },
+  {
+   "repo": "corpus_python/pygments",
+   "name": "pygments",
+   "units": {
+    "python": 352
+   },
+   "excluded": {
+    "vendored": 4,
+    "documentation": 2,
+    "test": 111
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/mypy",
+   "name": "mypy",
+   "units": {
+    "python": 347,
+    "c": 105,
+    "cpp": 2
+   },
+   "excluded": {
+    "test": 85,
+    "documentation": 2,
+    "vendored": 34
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/jedi",
+   "name": "jedi",
+   "units": {
+    "python": 90
+   },
+   "excluded": {
+    "test": 221,
+    "documentation": 1,
+    "vendored": 4
+   },
+   "language": "python",
+   "why": "under 200 unit files of python (90)"
+  },
+  {
+   "repo": "corpus_python/pytudes",
+   "name": "pytudes",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_python/selenium",
+   "name": "selenium",
+   "units": {
+    "python": 139,
+    "javascript": 157,
+    "cpp": 114,
+    "csharp": 512,
+    "c": 139,
+    "java": 994,
+    "typescript": 48,
+    "ruby": 183,
+    "rust": 19
+   },
+   "excluded": {
+    "vendored": 277,
+    "test": 1013,
+    "documentation": 1,
+    "example": 7
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/pip",
+   "name": "pip",
+   "units": {
+    "python": 408
+   },
+   "excluded": {
+    "documentation": 2,
+    "test": 226,
+    "vendored": 2
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/pywat",
+   "name": "pywat",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_python/textual",
+   "name": "textual",
+   "units": {
+    "python": 248,
+    "typescript": 1
+   },
+   "excluded": {
+    "documentation": 329,
+    "test": 410
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/scikit-learn",
+   "name": "scikit-learn",
+   "units": {
+    "python": 283,
+    "c": 10,
+    "cpp": 5,
+    "javascript": 1
+   },
+   "excluded": {
+    "vendored": 59,
+    "example": 55,
+    "documentation": 293,
+    "test": 309
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/airflow",
+   "name": "airflow",
+   "units": {
+    "python": 3329,
+    "javascript": 47,
+    "typescript": 689,
+    "go": 45
+   },
+   "excluded": {
+    "example": 122,
+    "vendored": 7,
+    "test": 3574,
+    "documentation": 1,
+    "generated": 2
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/rich",
+   "name": "rich",
+   "units": {
+    "python": 106
+   },
+   "excluded": {
+    "example": 3,
+    "documentation": 37,
+    "test": 67
+   },
+   "language": "python",
+   "why": "under 200 unit files of python (106)"
+  },
+  {
+   "repo": "corpus_python/esphome",
+   "name": "esphome",
+   "units": {
+    "python": 1624,
+    "cpp": 1164,
+    "c": 1339
+   },
+   "excluded": {
+    "vendored": 7,
+    "test": 323
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "corpus_python/docker-py",
+   "name": "docker-py",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "wordpress",
+   "name": "wordpress",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "Db2-zOS-samples",
+   "name": "Db2-zOS-samples",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "corpus_cobol/cobol-samples",
+   "name": "cobol-samples",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/Mainframe",
+   "name": "Mainframe",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/FPS.cob",
+   "name": "FPS.cob",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/Cisp",
+   "name": "Cisp",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/language-cobol",
+   "name": "language-cobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cobol-dialect-template",
+   "name": "cobol-dialect-template",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/gnucobol",
+   "name": "gnucobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/COBOL_Tutorial",
+   "name": "COBOL_Tutorial",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/COBOL-Guide",
+   "name": "COBOL-Guide",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/hyperion",
+   "name": "hyperion",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cics-async-fetch-variation-example",
+   "name": "cics-async-fetch-variation-example",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/CICS-Cobol",
+   "name": "CICS-Cobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/awesome-cobol",
+   "name": "awesome-cobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cobol-unit-test",
+   "name": "cobol-unit-test",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cobrix",
+   "name": "cobrix",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/code4z",
+   "name": "code4z",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cics-java-jcics-samples",
+   "name": "cics-java-jcics-samples",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cics-async-api-credit-card-application-example",
+   "name": "cics-async-api-credit-card-application-example",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/otterkit",
+   "name": "otterkit",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/cobol-on-wheelchair",
+   "name": "cobol-on-wheelchair",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/learning-cobol",
+   "name": "learning-cobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/che-che4z-lsp-for-cobol",
+   "name": "che-che4z-lsp-for-cobol",
+   "units": {
+    "javascript": 15,
+    "typescript": 108,
+    "java": 712
+   },
+   "excluded": {
+    "test": 942
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "corpus_cobol/jcl-assess",
+   "name": "jcl-assess",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cobol-is-fun",
+   "name": "cobol-is-fun",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cash-account-cobol",
+   "name": "cash-account-cobol",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/cics-event-consumer",
+   "name": "cics-event-consumer",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/cics-banking-sample-application-cbsa",
+   "name": "cics-banking-sample-application-cbsa",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/CobolCraft",
+   "name": "CobolCraft",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/Cobol-Projects",
+   "name": "Cobol-Projects",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/vscode_cobol",
+   "name": "vscode_cobol",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/webbol",
+   "name": "webbol",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_cobol/zopeneditor-sample",
+   "name": "zopeneditor-sample",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_cobol/aws-mainframe-modernization-carddemo",
+   "name": "aws-mainframe-modernization-carddemo",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "zECS",
+   "name": "zECS",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pyinvoke__invoke",
+   "name": "pyinvoke__invoke",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/mkdocs__mkdocs",
+   "name": "mkdocs__mkdocs",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/python-poetry__poetry",
+   "name": "python-poetry__poetry",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/fabric__fabric",
+   "name": "fabric__fabric",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__packaging",
+   "name": "pypa__packaging",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/sqlmapproject__sqlmap",
+   "name": "sqlmapproject__sqlmap",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/ipython__ipython",
+   "name": "ipython__ipython",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/django__django",
+   "name": "django__django",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/gradio-app__gradio",
+   "name": "gradio-app__gradio",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pallets__flask",
+   "name": "pallets__flask",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/html5lib__html5lib-python",
+   "name": "html5lib__html5lib-python",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/paramiko__paramiko",
+   "name": "paramiko__paramiko",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/psf__requests",
+   "name": "psf__requests",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__hatch",
+   "name": "pypa__hatch",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/python__cpython",
+   "name": "python__cpython",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/googleapis__python-api-core",
+   "name": "googleapis__python-api-core",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/apache__airflow",
+   "name": "apache__airflow",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pulp__pulpcore",
+   "name": "pulp__pulpcore",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/spack__spack",
+   "name": "spack__spack",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/celery__celery",
+   "name": "celery__celery",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/conan-io__conan",
+   "name": "conan-io__conan",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/mitmproxy__mitmproxy",
+   "name": "mitmproxy__mitmproxy",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__virtualenv",
+   "name": "pypa__virtualenv",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__distlib",
+   "name": "pypa__distlib",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__setuptools",
+   "name": "pypa__setuptools",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pdm-project__pdm",
+   "name": "pdm-project__pdm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/Supervisor__supervisor",
+   "name": "Supervisor__supervisor",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/yt-dlp__yt-dlp",
+   "name": "yt-dlp__yt-dlp",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/PrefectHQ__prefect",
+   "name": "PrefectHQ__prefect",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/urllib3__urllib3",
+   "name": "urllib3__urllib3",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pallets__werkzeug",
+   "name": "pallets__werkzeug",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__pip",
+   "name": "pypa__pip",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/saltstack__salt",
+   "name": "saltstack__salt",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/tornadoweb__tornado",
+   "name": "tornadoweb__tornado",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/yaml__pyyaml",
+   "name": "yaml__pyyaml",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/cherrypy__cherrypy",
+   "name": "cherrypy__cherrypy",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/dagster-io__dagster",
+   "name": "dagster-io__dagster",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/jupyter-server__jupyter_server",
+   "name": "jupyter-server__jupyter_server",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/home-assistant__core",
+   "name": "home-assistant__core",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/encode__httpx",
+   "name": "encode__httpx",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/boto__botocore",
+   "name": "boto__botocore",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/benoitc__gunicorn",
+   "name": "benoitc__gunicorn",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pylint-dev__pylint",
+   "name": "pylint-dev__pylint",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/scrapy__scrapy",
+   "name": "scrapy__scrapy",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/SCons__scons",
+   "name": "SCons__scons",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/encode__uvicorn",
+   "name": "encode__uvicorn",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__wheel",
+   "name": "pypa__wheel",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/conda__conda",
+   "name": "conda__conda",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/locustio__locust",
+   "name": "locustio__locust",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/aio-libs__aiobotocore",
+   "name": "aio-libs__aiobotocore",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/langchain-ai__langchain",
+   "name": "langchain-ai__langchain",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/encode__starlette",
+   "name": "encode__starlette",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/netbox-community__netbox",
+   "name": "netbox-community__netbox",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__twine",
+   "name": "pypa__twine",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/getsentry__sentry",
+   "name": "getsentry__sentry",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/aws__aws-cli",
+   "name": "aws__aws-cli",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/mesonbuild__meson",
+   "name": "mesonbuild__meson",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/Pylons__waitress",
+   "name": "Pylons__waitress",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/streamlit__streamlit",
+   "name": "streamlit__streamlit",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/jelmer__dulwich",
+   "name": "jelmer__dulwich",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__flit",
+   "name": "pypa__flit",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/dbt-labs__dbt-core",
+   "name": "dbt-labs__dbt-core",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pyinstaller__pyinstaller",
+   "name": "pyinstaller__pyinstaller",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/mlflow__mlflow",
+   "name": "mlflow__mlflow",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pre-commit__pre-commit",
+   "name": "pre-commit__pre-commit",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/tox-dev__tox",
+   "name": "tox-dev__tox",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/certbot__certbot",
+   "name": "certbot__certbot",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/ray-project__ray",
+   "name": "ray-project__ray",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/ansible__ansible",
+   "name": "ansible__ansible",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/aio-libs__aiohttp",
+   "name": "aio-libs__aiohttp",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/vllm-project__vllm",
+   "name": "vllm-project__vllm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pypa__pipenv",
+   "name": "pypa__pipenv",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/BerriAI__litellm",
+   "name": "BerriAI__litellm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/pallets__jinja",
+   "name": "pallets__jinja",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/sphinx-doc__sphinx",
+   "name": "sphinx-doc__sphinx",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "python_vendoring_hunt/repos/bottlepy__bottle",
+   "name": "bottlepy__bottle",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "alire",
+   "name": "alire",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "prometheus",
+   "name": "prometheus",
+   "why": "seen: SA3 46"
+  },
+  {
+   "repo": "exiftool",
+   "name": "exiftool",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "openzeppelin-contracts",
+   "name": "openzeppelin-contracts",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "kotlin",
+   "name": "kotlin",
+   "units": {
+    "kotlin": 13244,
+    "java": 1101,
+    "javascript": 33,
+    "c": 106,
+    "cpp": 329,
+    "python": 4,
+    "swift": 6,
+    "objective-c++": 21
+   },
+   "excluded": {
+    "test": 5740,
+    "generated": 811,
+    "vendored": 54188,
+    "example": 39,
+    "documentation": 1
+   },
+   "language": "kotlin",
+   "why": null
+  },
+  {
+   "repo": "solady",
+   "name": "solady",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "hash_table_zos_asm",
+   "name": "hash_table_zos_asm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "jenkins",
+   "name": "jenkins",
+   "units": {
+    "javascript": 121,
+    "java": 1262,
+    "ruby": 1,
+    "c": 1,
+    "python": 1
+   },
+   "excluded": {
+    "test": 649,
+    "vendored": 2
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "pandas",
+   "name": "pandas",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "db2unit",
+   "name": "db2unit",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "PowerToys",
+   "name": "PowerToys",
+   "units": {
+    "cpp": 583,
+    "c": 689,
+    "javascript": 120,
+    "csharp": 3091,
+    "python": 3
+   },
+   "excluded": {
+    "vendored": 1,
+    "test": 306,
+    "generated": 1
+   },
+   "language": "csharp",
+   "why": null
+  },
+  {
+   "repo": "DataFrames.jl",
+   "name": "DataFrames.jl",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "srfi-1",
+   "name": "srfi-1",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_typescript/berry",
+   "name": "berry",
+   "units": {
+    "javascript": 73,
+    "typescript": 377,
+    "c": 2
+   },
+   "excluded": {
+    "generated": 9,
+    "vendored": 211,
+    "test": 154
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/Rocket.Chat",
+   "name": "Rocket.Chat",
+   "units": {
+    "javascript": 135,
+    "typescript": 7116
+   },
+   "excluded": {
+    "vendored": 3,
+    "test": 1211,
+    "documentation": 5,
+    "example": 1
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/cli",
+   "name": "cli",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_typescript/desktop",
+   "name": "desktop",
+   "units": {
+    "javascript": 4,
+    "typescript": 849
+   },
+   "excluded": {
+    "example": 6,
+    "test": 161,
+    "vendored": 36
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/nx",
+   "name": "nx",
+   "units": {
+    "javascript": 84,
+    "typescript": 3152,
+    "kotlin": 79,
+    "csharp": 24,
+    "rust": 131
+   },
+   "excluded": {
+    "vendored": 30,
+    "test": 1037,
+    "documentation": 144
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/TypeScript",
+   "name": "TypeScript",
+   "units": {
+    "javascript": 35,
+    "typescript": 601
+   },
+   "excluded": {
+    "test": 37596,
+    "vendored": 21
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/nest",
+   "name": "nest",
+   "units": {
+    "javascript": 2,
+    "typescript": 945
+   },
+   "excluded": {
+    "test": 362,
+    "vendored": 16,
+    "documentation": 376,
+    "example": 8
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/ionic-framework",
+   "name": "ionic-framework",
+   "units": {
+    "javascript": 32,
+    "typescript": 478
+   },
+   "excluded": {
+    "test": 920,
+    "vendored": 7
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/storybook",
+   "name": "storybook",
+   "units": {
+    "javascript": 285,
+    "typescript": 2283
+   },
+   "excluded": {
+    "vendored": 37,
+    "example": 218,
+    "test": 448,
+    "documentation": 1
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/type-challenges",
+   "name": "type-challenges",
+   "units": {
+    "javascript": 1,
+    "typescript": 399
+   },
+   "excluded": {
+    "documentation": 1,
+    "test": 1
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/typeorm",
+   "name": "typeorm",
+   "units": {
+    "javascript": 6,
+    "typescript": 549
+   },
+   "excluded": {
+    "documentation": 139,
+    "test": 2741,
+    "vendored": 13
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/typescript-eslint",
+   "name": "typescript-eslint",
+   "units": {
+    "javascript": 32,
+    "typescript": 1715
+   },
+   "excluded": {
+    "test": 330,
+    "vendored": 415,
+    "generated": 121
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/zod",
+   "name": "zod",
+   "units": {
+    "javascript": 3,
+    "typescript": 142
+   },
+   "excluded": {
+    "example": 85,
+    "test": 164
+   },
+   "language": "typescript",
+   "why": "under 200 unit files of typescript (142)"
+  },
+  {
+   "repo": "corpus_typescript/fp-ts",
+   "name": "fp-ts",
+   "units": {
+    "typescript": 187
+   },
+   "excluded": {
+    "documentation": 2,
+    "test": 81
+   },
+   "language": "typescript",
+   "why": "under 200 unit files of typescript (187)"
+  },
+  {
+   "repo": "corpus_typescript/Babylon.js",
+   "name": "Babylon.js",
+   "units": {
+    "javascript": 116,
+    "typescript": 3352
+   },
+   "excluded": {
+    "vendored": 106,
+    "test": 219
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/mikro-orm",
+   "name": "mikro-orm",
+   "units": {
+    "typescript": 312,
+    "javascript": 2
+   },
+   "excluded": {
+    "documentation": 19,
+    "vendored": 7,
+    "test": 1258
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/prettier",
+   "name": "prettier",
+   "units": {
+    "javascript": 679
+   },
+   "excluded": {
+    "vendored": 50,
+    "example": 6,
+    "test": 4923
+   },
+   "language": "javascript",
+   "why": "main language javascript is not a panel language"
+  },
+  {
+   "repo": "corpus_typescript/next.js",
+   "name": "next.js",
+   "units": {
+    "javascript": 1082,
+    "typescript": 2096,
+    "rust": 880,
+    "python": 1
+   },
+   "excluded": {
+    "vendored": 733,
+    "example": 93,
+    "test": 14745,
+    "documentation": 2171
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/prisma",
+   "name": "prisma",
+   "units": {
+    "typescript": 908,
+    "javascript": 33
+   },
+   "excluded": {
+    "vendored": 20,
+    "test": 1810,
+    "example": 8
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/esbuild",
+   "name": "esbuild",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_typescript/react-router",
+   "name": "react-router",
+   "units": {
+    "typescript": 465,
+    "javascript": 42
+   },
+   "excluded": {
+    "documentation": 97,
+    "test": 165,
+    "vendored": 10,
+    "example": 6
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/swc",
+   "name": "swc",
+   "units": {
+    "javascript": 290,
+    "rust": 1120,
+    "typescript": 26,
+    "python": 3
+   },
+   "excluded": {
+    "vendored": 1603,
+    "test": 42443,
+    "example": 33
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/type-fest",
+   "name": "type-fest",
+   "units": {
+    "javascript": 9,
+    "typescript": 207
+   },
+   "excluded": {
+    "test": 6
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/arktype",
+   "name": "arktype",
+   "units": {
+    "typescript": 193,
+    "javascript": 5
+   },
+   "excluded": {
+    "test": 153,
+    "example": 84,
+    "vendored": 5
+   },
+   "language": "typescript",
+   "why": "under 200 unit files of typescript (193)"
+  },
+  {
+   "repo": "corpus_typescript/pixijs",
+   "name": "pixijs",
+   "units": {
+    "javascript": 19,
+    "typescript": 713
+   },
+   "excluded": {
+    "documentation": 107,
+    "example": 3,
+    "test": 541,
+    "vendored": 4
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/assemblyscript",
+   "name": "assemblyscript",
+   "units": {
+    "javascript": 35,
+    "typescript": 95
+   },
+   "excluded": {
+    "vendored": 9,
+    "test": 387
+   },
+   "language": "typescript",
+   "why": "under 200 unit files of typescript (95)"
+  },
+  {
+   "repo": "corpus_typescript/workers-sdk",
+   "name": "workers-sdk",
+   "units": {
+    "javascript": 174,
+    "typescript": 1863,
+    "python": 9
+   },
+   "excluded": {
+    "vendored": 51,
+    "test": 741,
+    "example": 2
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/trpc",
+   "name": "trpc",
+   "units": {
+    "javascript": 19,
+    "typescript": 246
+   },
+   "excluded": {
+    "documentation": 313,
+    "test": 390,
+    "vendored": 7
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/Excalibur",
+   "name": "Excalibur",
+   "units": {
+    "javascript": 16,
+    "typescript": 302,
+    "python": 2
+   },
+   "excluded": {
+    "test": 254,
+    "example": 36
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_typescript/lazygit",
+   "name": "lazygit",
+   "units": {
+    "go": 393
+   },
+   "excluded": {
+    "test": 550,
+    "vendored": 793
+   },
+   "language": "go",
+   "why": null
+  },
+  {
+   "repo": "tigerbeetle",
+   "name": "tigerbeetle",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "tensorflow",
+   "name": "tensorflow",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "micropython",
+   "name": "micropython",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "DSF",
+   "name": "DSF",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "Apollo-11",
+   "name": "Apollo-11",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "tauri",
+   "name": "tauri",
+   "units": {
+    "javascript": 28,
+    "rust": 279,
+    "kotlin": 34,
+    "c": 1,
+    "objective-c++": 1,
+    "typescript": 22,
+    "swift": 12
+   },
+   "excluded": {
+    "example": 3,
+    "test": 23,
+    "vendored": 3,
+    "documentation": 43
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "mall",
+   "name": "mall",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "ripgrep",
+   "name": "ripgrep",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "abap-cleaner",
+   "name": "abap-cleaner",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "iwubi",
+   "name": "iwubi",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "kubernetes",
+   "name": "kubernetes",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "tokio",
+   "name": "tokio",
+   "units": {
+    "rust": 476
+   },
+   "excluded": {
+    "documentation": 19,
+    "example": 1,
+    "test": 272
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "gnupg",
+   "name": "gnupg",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "freebsd-src",
+   "name": "freebsd-src",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "vyre",
+   "name": "vyre",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_php/guzzle",
+   "name": "guzzle",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_php/yii2",
+   "name": "yii2",
+   "units": {
+    "php": 527,
+    "javascript": 6
+   },
+   "excluded": {
+    "test": 523,
+    "vendored": 2
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "corpus_php/laravel_core",
+   "name": "laravel_core",
+   "units": {
+    "php": 1634,
+    "javascript": 2
+   },
+   "excluded": {
+    "test": 1324,
+    "vendored": 10
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "corpus_php/magento2",
+   "name": "magento2",
+   "units": {
+    "php": 13765,
+    "javascript": 1084
+   },
+   "excluded": {
+    "test": 11852,
+    "vendored": 239,
+    "example": 1,
+    "documentation": 1
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "corpus_php/CodeIgniter",
+   "name": "CodeIgniter",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_php/WordPress",
+   "name": "WordPress",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "corpus_php/monolog",
+   "name": "monolog",
+   "units": {
+    "php": 121
+   },
+   "excluded": {
+    "test": 96
+   },
+   "language": "php",
+   "why": "under 200 unit files of php (121)"
+  },
+  {
+   "repo": "corpus_php/symfony",
+   "name": "symfony",
+   "units": {
+    "php": 4183,
+    "javascript": 3
+   },
+   "excluded": {
+    "vendored": 10,
+    "test": 4663,
+    "generated": 1560
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "corpus_php/cakephp",
+   "name": "cakephp",
+   "units": {
+    "php": 715
+   },
+   "excluded": {
+    "test": 898,
+    "vendored": 5
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "corpus_php/Carbon",
+   "name": "Carbon",
+   "units": {
+    "php": 923
+   },
+   "excluded": {
+    "test": 1077
+   },
+   "language": "php",
+   "why": null
+  },
+  {
+   "repo": "brew",
+   "name": "brew",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "abap2xlsx",
+   "name": "abap2xlsx",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "swift-argument-parser",
+   "name": "swift-argument-parser",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "ranch",
+   "name": "ranch",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "pwntools",
+   "name": "pwntools",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/webserver-llc__angie",
+   "name": "webserver-llc__angie",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/miniupnp__miniupnp",
+   "name": "miniupnp__miniupnp",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/sbabic__swupdate",
+   "name": "sbabic__swupdate",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/madler__zlib",
+   "name": "madler__zlib",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/libevent__libevent",
+   "name": "libevent__libevent",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/lz4__lz4",
+   "name": "lz4__lz4",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/dosemu2__dosemu2",
+   "name": "dosemu2__dosemu2",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/zpl-c__librg",
+   "name": "zpl-c__librg",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/jorisvink__kore",
+   "name": "jorisvink__kore",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/zhaojh329__libuhttpd",
+   "name": "zhaojh329__libuhttpd",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/aircrack-ng__aircrack-ng",
+   "name": "aircrack-ng__aircrack-ng",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ohler55__agoo",
+   "name": "ohler55__agoo",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ish-app__ish",
+   "name": "ish-app__ish",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/jedisct1__libsodium",
+   "name": "jedisct1__libsodium",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/rizinorg__cutter",
+   "name": "rizinorg__cutter",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/owntracks__recorder",
+   "name": "owntracks__recorder",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/Tencent__MMKV",
+   "name": "Tencent__MMKV",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/iovisor__bcc",
+   "name": "iovisor__bcc",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/hrvach__deskhop",
+   "name": "hrvach__deskhop",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/InfiniTimeOrg__InfiniTime",
+   "name": "InfiniTimeOrg__InfiniTime",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/flightlessmango__MangoHud",
+   "name": "flightlessmango__MangoHud",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/sqlitebrowser__sqlitebrowser",
+   "name": "sqlitebrowser__sqlitebrowser",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/nanopb__nanopb",
+   "name": "nanopb__nanopb",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/coturn__coturn",
+   "name": "coturn__coturn",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/zserge__jsmn",
+   "name": "zserge__jsmn",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/meta__zstd",
+   "name": "meta__zstd",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/armink__FlashDB",
+   "name": "armink__FlashDB",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/rofl0r__proxychains-ng",
+   "name": "rofl0r__proxychains-ng",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/cjdelisle__cjdns",
+   "name": "cjdelisle__cjdns",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/hackerschoice__gsocket",
+   "name": "hackerschoice__gsocket",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/wasm3__wasm3",
+   "name": "wasm3__wasm3",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/esnet__iperf",
+   "name": "esnet__iperf",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ARMmbed__DAPLink",
+   "name": "ARMmbed__DAPLink",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/uNetworking__uWebSockets",
+   "name": "uNetworking__uWebSockets",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/lpereira__lwan",
+   "name": "lpereira__lwan",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/LIJI32__SameBoy",
+   "name": "LIJI32__SameBoy",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/allinurl__goaccess",
+   "name": "allinurl__goaccess",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/glennrp__libpng",
+   "name": "glennrp__libpng",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/nicolasff__webdis",
+   "name": "nicolasff__webdis",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/zpl-c__enet",
+   "name": "zpl-c__enet",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/microsoft__xdp-for-windows",
+   "name": "microsoft__xdp-for-windows",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/fastfetch-cli__fastfetch",
+   "name": "fastfetch-cli__fastfetch",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/LekKit__RVVM",
+   "name": "LekKit__RVVM",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/wasm-micro-runtime__wasm-micro-runtime",
+   "name": "wasm-micro-runtime__wasm-micro-runtime",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/pound-emu__pound",
+   "name": "pound-emu__pound",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/doitsujin__dxvk",
+   "name": "doitsujin__dxvk",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/sysprog21__rv32emu",
+   "name": "sysprog21__rv32emu",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/hchunhui__tiny386",
+   "name": "hchunhui__tiny386",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ngtcp2__ngtcp2",
+   "name": "ngtcp2__ngtcp2",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/nikita36078__J2ME-Loader",
+   "name": "nikita36078__J2ME-Loader",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/pikvm__ustreamer",
+   "name": "pikvm__ustreamer",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/libuv__libuv",
+   "name": "libuv__libuv",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/Atmosphere-NX__Atmosphere",
+   "name": "Atmosphere-NX__Atmosphere",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/libexpat__libexpat",
+   "name": "libexpat__libexpat",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/richgel999__miniz",
+   "name": "richgel999__miniz",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/cesanta__mjs",
+   "name": "cesanta__mjs",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/bitdefender__bddisasm",
+   "name": "bitdefender__bddisasm",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/symisc__unqlite",
+   "name": "symisc__unqlite",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/asg017__sqlite-vec",
+   "name": "asg017__sqlite-vec",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/cesanta__elk",
+   "name": "cesanta__elk",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/htop-dev__htop",
+   "name": "htop-dev__htop",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/henrypp__simplewall",
+   "name": "henrypp__simplewall",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/eclipse-threadx__threadx",
+   "name": "eclipse-threadx__threadx",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ggreer__the_silver_searcher",
+   "name": "ggreer__the_silver_searcher",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/mattn__go-sqlite3",
+   "name": "mattn__go-sqlite3",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/droe__sslsplit",
+   "name": "droe__sslsplit",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/wolfSSL__wolfip",
+   "name": "wolfSSL__wolfip",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/winfsp__winfsp",
+   "name": "winfsp__winfsp",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/CANopenNode__CANopenNode",
+   "name": "CANopenNode__CANopenNode",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/happyfish100__fastdfs",
+   "name": "happyfish100__fastdfs",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/DaveGamble__cJSON",
+   "name": "DaveGamble__cJSON",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/containers__bubblewrap",
+   "name": "containers__bubblewrap",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/unicorn-engine__unicorn",
+   "name": "unicorn-engine__unicorn",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/ardera__flutter-pi",
+   "name": "ardera__flutter-pi",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/robertdavidgraham__masscan",
+   "name": "robertdavidgraham__masscan",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/nodejs__llhttp",
+   "name": "nodejs__llhttp",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/monkey__monkey",
+   "name": "monkey__monkey",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/Water-Melon__Melon",
+   "name": "Water-Melon__Melon",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/cesanta__mongoose",
+   "name": "cesanta__mongoose",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/osquery__osquery",
+   "name": "osquery__osquery",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/tio__tio",
+   "name": "tio__tio",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/fangfufu__httpdirfs",
+   "name": "fangfufu__httpdirfs",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/littlefs-project__littlefs",
+   "name": "littlefs-project__littlefs",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/EpicGames__raddebugger",
+   "name": "EpicGames__raddebugger",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/nothings__stb",
+   "name": "nothings__stb",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/meetecho__janus-gateway",
+   "name": "meetecho__janus-gateway",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/pgvector__pgvector",
+   "name": "pgvector__pgvector",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/CTCaer__hekate",
+   "name": "CTCaer__hekate",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/libimobiledevice__libimobiledevice",
+   "name": "libimobiledevice__libimobiledevice",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "c_vendoring_hunt/repos/stlink-org__stlink",
+   "name": "stlink-org__stlink",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "discourse",
+   "name": "discourse",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "bitcoin-0.1.0",
+   "name": "bitcoin-0.1.0",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "spm12",
+   "name": "spm12",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "platform_dalvik",
+   "name": "platform_dalvik",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "Alamofire",
+   "name": "Alamofire",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/ngl",
+   "name": "ngl",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_web/moment",
+   "name": "moment",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_web/react-flow",
+   "name": "react-flow",
+   "units": {
+    "javascript": 7,
+    "typescript": 245
+   },
+   "excluded": {
+    "documentation": 183,
+    "test": 10
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/content",
+   "name": "content",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/playwright",
+   "name": "playwright",
+   "units": {
+    "javascript": 115,
+    "cpp": 9,
+    "c": 15,
+    "typescript": 614,
+    "csharp": 2,
+    "java": 1,
+    "python": 1
+   },
+   "excluded": {
+    "vendored": 19,
+    "documentation": 38,
+    "test": 714
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/Chart.js",
+   "name": "Chart.js",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/gutenberg",
+   "name": "gutenberg",
+   "units": {
+    "javascript": 3152,
+    "php": 453,
+    "typescript": 2044,
+    "kotlin": 8,
+    "java": 30,
+    "swift": 20,
+    "c": 3
+   },
+   "excluded": {
+    "test": 1334,
+    "documentation": 4,
+    "vendored": 181,
+    "example": 1
+   },
+   "language": "javascript",
+   "why": "main language javascript is not a panel language"
+  },
+  {
+   "repo": "corpus_web/vscode",
+   "name": "vscode",
+   "units": {
+    "typescript": 5287,
+    "javascript": 44,
+    "python": 1,
+    "rust": 69
+   },
+   "excluded": {
+    "test": 1518,
+    "vendored": 23
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/three.js",
+   "name": "three.js",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/puppeteer",
+   "name": "puppeteer",
+   "units": {
+    "javascript": 40,
+    "typescript": 229
+   },
+   "excluded": {
+    "test": 176,
+    "documentation": 14,
+    "vendored": 6
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/material-ui",
+   "name": "material-ui",
+   "why": "seen: LAWS seated"
+  },
+  {
+   "repo": "corpus_web/igv.js",
+   "name": "igv.js",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/cytoscape.js",
+   "name": "cytoscape.js",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/ant-design",
+   "name": "ant-design",
+   "units": {
+    "javascript": 19,
+    "typescript": 2288
+   },
+   "excluded": {
+    "test": 653,
+    "documentation": 11
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/grafana",
+   "name": "grafana",
+   "units": {
+    "javascript": 120,
+    "go": 3446,
+    "typescript": 6178,
+    "ruby": 1
+   },
+   "excluded": {
+    "vendored": 237,
+    "generated": 673,
+    "test": 4053,
+    "example": 16
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/canvas-lms",
+   "name": "canvas-lms",
+   "units": {
+    "javascript": 2401,
+    "ruby": 3153,
+    "kotlin": 1,
+    "python": 1,
+    "typescript": 3692
+   },
+   "excluded": {
+    "test": 7065,
+    "documentation": 47,
+    "vendored": 205,
+    "example": 1
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/cesium",
+   "name": "cesium",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/javascript-algorithms",
+   "name": "javascript-algorithms",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/freeCodeCamp",
+   "name": "freeCodeCamp",
+   "units": {
+    "javascript": 140,
+    "typescript": 662
+   },
+   "excluded": {
+    "vendored": 5,
+    "test": 308
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/reveal.js",
+   "name": "reveal.js",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/html5-boilerplate",
+   "name": "html5-boilerplate",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/jquery",
+   "name": "jquery",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/cypress",
+   "name": "cypress",
+   "units": {
+    "javascript": 1496,
+    "typescript": 1955
+   },
+   "excluded": {
+    "test": 639,
+    "vendored": 120,
+    "example": 13
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/tailwindcss",
+   "name": "tailwindcss",
+   "units": {
+    "rust": 54,
+    "javascript": 16,
+    "typescript": 182
+   },
+   "excluded": {
+    "example": 1,
+    "test": 121
+   },
+   "language": "typescript",
+   "why": "under 200 unit files of typescript (182)"
+  },
+  {
+   "repo": "corpus_web/angular",
+   "name": "angular",
+   "units": {
+    "javascript": 124,
+    "typescript": 2531
+   },
+   "excluded": {
+    "vendored": 7,
+    "test": 2698,
+    "example": 846
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "corpus_web/d3",
+   "name": "d3",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_web/bootstrap",
+   "name": "bootstrap",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_web/excalidraw",
+   "name": "excalidraw",
+   "units": {
+    "javascript": 25,
+    "typescript": 465
+   },
+   "excluded": {
+    "documentation": 12,
+    "test": 111,
+    "vendored": 3
+   },
+   "language": "typescript",
+   "why": null
+  },
+  {
+   "repo": "fresh-estates/opensourcecobol4j-src",
+   "name": "opensourcecobol4j-src",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "DOOM",
+   "name": "DOOM",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "nim",
+   "name": "nim",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "jellyfin",
+   "name": "jellyfin",
+   "units": {
+    "csharp": 1788
+   },
+   "excluded": {
+    "test": 176
+   },
+   "language": "csharp",
+   "why": null
+  },
+  {
+   "repo": "express",
+   "name": "express",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "zOS-BCPii",
+   "name": "zOS-BCPii",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "cowboy",
+   "name": "cowboy",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "sdk",
+   "name": "sdk",
+   "units": {
+    "python": 121,
+    "cpp": 946,
+    "dart": 9667,
+    "javascript": 15,
+    "java": 38,
+    "c": 3,
+    "objective-c++": 1
+   },
+   "excluded": {
+    "vendored": 68,
+    "example": 193,
+    "test": 14718,
+    "generated": 16,
+    "documentation": 51
+   },
+   "language": "dart",
+   "why": "main language dart is not a panel language"
+  },
+  {
+   "repo": "pgvector",
+   "name": "pgvector",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "fineract",
+   "name": "fineract",
+   "units": {
+    "java": 4718
+   },
+   "excluded": {
+    "test": 947,
+    "vendored": 155
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "swift-nio",
+   "name": "swift-nio",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "vapor",
+   "name": "vapor",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "kemal",
+   "name": "kemal",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "godot",
+   "name": "godot",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "spring-boot",
+   "name": "spring-boot",
+   "units": {
+    "java": 4185,
+    "ruby": 1,
+    "kotlin": 4,
+    "javascript": 1
+   },
+   "excluded": {
+    "test": 3735,
+    "example": 63,
+    "vendored": 125,
+    "documentation": 845
+   },
+   "language": "java",
+   "why": null
+  },
+  {
+   "repo": "flask",
+   "name": "flask",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "elixir",
+   "name": "elixir",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "redis",
+   "name": "redis",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "micropython-ulab",
+   "name": "micropython-ulab",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "node",
+   "name": "node",
+   "units": {
+    "python": 118,
+    "javascript": 885,
+    "typescript": 2,
+    "cpp": 216,
+    "c": 246
+   },
+   "excluded": {
+    "vendored": 29976,
+    "documentation": 1,
+    "test": 5635
+   },
+   "language": "javascript",
+   "why": "main language javascript is not a panel language"
+  },
+  {
+   "repo": "fieldtrip",
+   "name": "fieldtrip",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "macports-base",
+   "name": "macports-base",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_assembly/raspberrypi",
+   "name": "raspberrypi",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/x86-bare-metal-examples",
+   "name": "x86-bare-metal-examples",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/BareMetal-OS",
+   "name": "BareMetal-OS",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/pillman",
+   "name": "pillman",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/nasm",
+   "name": "nasm",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_assembly/xv6-public",
+   "name": "xv6-public",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/keystone",
+   "name": "keystone",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/cpm65",
+   "name": "cpm65",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "corpus_assembly/HelloSilicon",
+   "name": "HelloSilicon",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_assembly/capstone",
+   "name": "capstone",
+   "units": {
+    "c": 368,
+    "ruby": 1,
+    "python": 142,
+    "java": 34,
+    "cpp": 3,
+    "csharp": 1087
+   },
+   "excluded": {
+    "test": 46
+   },
+   "language": "csharp",
+   "why": null
+  },
+  {
+   "repo": "corpus_assembly/asm",
+   "name": "asm",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/ChrysaLisp",
+   "name": "ChrysaLisp",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/cosmopolitan",
+   "name": "cosmopolitan",
+   "units": {
+    "c": 3649,
+    "cpp": 20,
+    "python": 4,
+    "javascript": 1
+   },
+   "excluded": {
+    "documentation": 68,
+    "test": 619,
+    "vendored": 5800
+   },
+   "language": "c",
+   "why": "main language c is not a panel language"
+  },
+  {
+   "repo": "corpus_assembly/os-tutorial",
+   "name": "os-tutorial",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/Much-Assembly-Required",
+   "name": "Much-Assembly-Required",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/RaspberryPi",
+   "name": "RaspberryPi",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/bootOS",
+   "name": "bootOS",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/blst",
+   "name": "blst",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_assembly/MS-DOS",
+   "name": "MS-DOS",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "retrofit",
+   "name": "retrofit",
+   "units": {
+    "java": 156,
+    "kotlin": 7,
+    "javascript": 33,
+    "typescript": 1
+   },
+   "excluded": {
+    "test": 145,
+    "documentation": 14,
+    "vendored": 1
+   },
+   "language": "java",
+   "why": "under 200 unit files of java (156)"
+  },
+  {
+   "repo": "corpus_rust/cargo",
+   "name": "cargo",
+   "units": {
+    "rust": 336,
+    "python": 2,
+    "javascript": 1
+   },
+   "excluded": {
+    "example": 4,
+    "test": 1007,
+    "vendored": 2
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/deno",
+   "name": "deno",
+   "units": {
+    "rust": 738,
+    "javascript": 201,
+    "typescript": 250,
+    "c": 1
+   },
+   "excluded": {
+    "vendored": 708,
+    "test": 2864,
+    "example": 20
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/solana",
+   "name": "solana",
+   "units": {
+    "rust": 1107,
+    "python": 6,
+    "c": 89,
+    "cpp": 2
+   },
+   "excluded": {
+    "test": 67,
+    "documentation": 6,
+    "vendored": 18
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/actix-web",
+   "name": "actix-web",
+   "units": {
+    "rust": 229
+   },
+   "excluded": {
+    "example": 22,
+    "test": 62
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/hyper",
+   "name": "hyper",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/rust",
+   "name": "rust",
+   "units": {
+    "rust": 6106,
+    "python": 27,
+    "cpp": 10,
+    "c": 9,
+    "javascript": 15,
+    "typescript": 19
+   },
+   "excluded": {
+    "example": 38,
+    "test": 30423,
+    "vendored": 179
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/rust-analyzer",
+   "name": "rust-analyzer",
+   "units": {
+    "rust": 1365,
+    "typescript": 19,
+    "python": 1
+   },
+   "excluded": {
+    "vendored": 1,
+    "test": 78,
+    "example": 1
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/substrate",
+   "name": "substrate",
+   "units": {
+    "python": 2,
+    "rust": 1368,
+    "javascript": 1
+   },
+   "excluded": {
+    "example": 28,
+    "test": 350,
+    "generated": 61,
+    "vendored": 2
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/zellij",
+   "name": "zellij",
+   "units": {
+    "rust": 293,
+    "javascript": 15
+   },
+   "excluded": {
+    "test": 10
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/wgpu",
+   "name": "wgpu",
+   "units": {
+    "rust": 441,
+    "javascript": 3
+   },
+   "excluded": {
+    "example": 4,
+    "vendored": 1,
+    "test": 143,
+    "documentation": 47,
+    "generated": 128
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/serde",
+   "name": "serde",
+   "units": {
+    "rust": 58
+   },
+   "excluded": {
+    "test": 150
+   },
+   "language": "rust",
+   "why": "under 200 unit files of rust (58)"
+  },
+  {
+   "repo": "corpus_rust/alacritty",
+   "name": "alacritty",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/bootloader",
+   "name": "bootloader",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/bevy",
+   "name": "bevy",
+   "units": {
+    "rust": 1233
+   },
+   "excluded": {
+    "vendored": 4,
+    "test": 83,
+    "example": 6,
+    "documentation": 424
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/redox",
+   "name": "redox",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/curve25519-dalek",
+   "name": "curve25519-dalek",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/syn",
+   "name": "syn",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/quote",
+   "name": "quote",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "corpus_rust/nushell",
+   "name": "nushell",
+   "units": {
+    "rust": 1288,
+    "javascript": 1,
+    "python": 1
+   },
+   "excluded": {
+    "test": 347,
+    "vendored": 16,
+    "example": 4
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "corpus_rust/fd",
+   "name": "fd",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "corpus_rust/wasmtime",
+   "name": "wasmtime",
+   "units": {
+    "rust": 1505,
+    "javascript": 4,
+    "python": 1,
+    "cpp": 91,
+    "c": 11
+   },
+   "excluded": {
+    "test": 388,
+    "example": 11,
+    "vendored": 14,
+    "documentation": 79
+   },
+   "language": "rust",
+   "why": null
+  },
+  {
+   "repo": "alphafold_2018",
+   "name": "alphafold_2018",
+   "units": {
+    "python": 391,
+    "cpp": 3
+   },
+   "excluded": {
+    "test": 47,
+    "example": 2
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "blast",
+   "name": "blast",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "nvda",
+   "name": "nvda",
+   "units": {
+    "python": 567,
+    "cpp": 107
+   },
+   "excluded": {
+    "example": 10,
+    "test": 120
+   },
+   "language": "python",
+   "why": null
+  },
+  {
+   "repo": "react",
+   "name": "react",
+   "units": {
+    "javascript": 813,
+    "typescript": 219
+   },
+   "excluded": {
+    "test": 1850,
+    "vendored": 1426,
+    "example": 15
+   },
+   "language": "javascript",
+   "why": "main language javascript is not a panel language"
+  },
+  {
+   "repo": "HolyLang",
+   "name": "HolyLang",
+   "why": "under 5 years of first-parent history"
+  },
+  {
+   "repo": "IBM-Z-zOS",
+   "name": "IBM-Z-zOS",
+   "why": "shallow clone"
+  },
+  {
+   "repo": "moby",
+   "name": "moby",
+   "why": "seen: MOD-1 draw40"
+  },
+  {
+   "repo": "abapGit",
+   "name": "abapGit",
+   "why": "under 200 files in any panel language (raw extension count)"
+  },
+  {
+   "repo": "cics-genapp",
+   "name": "cics-genapp",
+   "why": "under 20 author emails in 5 years"
+  },
+  {
+   "repo": "che-che4z-lsp-for-hlasm",
+   "name": "che-che4z-lsp-for-hlasm",
+   "why": "shallow clone"
+  }
+ ]
+}

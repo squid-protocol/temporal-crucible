@@ -1,0 +1,109 @@
+{
+ "fcall_rows_by_step": {
+  "file": 17198,
+  "typed": 19390,
+  "receiver": 104188,
+  "nearest": 4529,
+  "class": 34966,
+  "unseen": 3314,
+  "qualified": 8909,
+  "import": 54888,
+  "tie": 1411,
+  "unique": 24
+ },
+ "confident_cross_file_edges_name_level": 70896,
+ "joined_edges_name_level": 53391,
+ "join_rate_on_edges": 0.753,
+ "sites_unit_by_kind": {
+  "static": 44183,
+  "object": 169054,
+  "chained": 12427,
+  "bare": 63208,
+  "self": 54064,
+  "other": 154
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 38549,
+  "chained": 688,
+  "object": 25842,
+  "inherited": 8655,
+  "other": 33
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 4215,
+  "static": 4048,
+  "inherited": 393,
+  "chained": 129,
+  "other": 2
+ },
+ "function_pairs": 48783,
+ "function_pairs_mixed_kind": 604,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 4406,
+   "informative": 61
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 4406,
+   "informative": 90
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 4406,
+   "informative": 141
+  }
+ },
+ "object_callers_in_descendant_class": 172,
+ "step_by_kind": {
+  "import|static": 20388,
+  "typed|chained": 139,
+  "qualified|static": 5135,
+  "import|object": 6125,
+  "class|inherited": 4365,
+  "typed|object": 11594,
+  "import|chained": 309,
+  "import|other": 24,
+  "import|inherited": 58,
+  "class|static": 17,
+  "unique|static": 9,
+  "unique|inherited": 4,
+  "typed|static": 3,
+  "qualified|object": 2,
+  "unique|object": 6,
+  "class|object": 1
+ },
+ "dir_by_kind": {
+  "other_dir|static": 22854,
+  "same_dir|static": 2698,
+  "other_dir|chained": 388,
+  "other_dir|object": 13813,
+  "other_dir|inherited": 3990,
+  "same_dir|chained": 60,
+  "same_dir|object": 3915,
+  "other_dir|other": 24,
+  "same_dir|inherited": 437
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 25549,
+  "not_descendant|chained": 448,
+  "not_descendant|object": 17556,
+  "descendant|inherited": 4343,
+  "descendant|object": 172,
+  "not_descendant|other": 24,
+  "not_descendant|inherited": 84,
+  "descendant|static": 3
+ },
+ "miner_file_errors": 0,
+ "repo": "vscode",
+ "path": "/nvme-data/gitgalaxy-data/corpus_web/vscode",
+ "language": "typescript",
+ "head": "a8d7dcd8683eef847562052b722d477b5134ef76",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 39769,
+  "merges_5y": 6359,
+  "bot_merges_5y": 0,
+  "merge_share": 0.16
+ },
+ "files_unit": 5287,
+ "files_test": 1427
+}
