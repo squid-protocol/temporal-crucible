@@ -1,0 +1,100 @@
+{
+ "fcall_rows_by_step": {
+  "file": 3445,
+  "receiver": 4643,
+  "import": 15795,
+  "unseen": 716,
+  "class": 1668,
+  "typed": 4100,
+  "qualified": 250,
+  "tie": 305,
+  "nearest": 41,
+  "unique": 1,
+  "overload": 14
+ },
+ "confident_cross_file_edges_name_level": 17566,
+ "joined_edges_name_level": 16373,
+ "join_rate_on_edges": 0.932,
+ "sites_unit_by_kind": {
+  "bare": 14586,
+  "self": 1617,
+  "object": 4496,
+  "chained": 626,
+  "static": 5217,
+  "other": 140
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 3860,
+  "inherited": 294,
+  "object": 237,
+  "chained": 67,
+  "other": 51
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 13353,
+  "object": 5726,
+  "chained": 298,
+  "other": 63,
+  "inherited": 94
+ },
+ "function_pairs": 3784,
+ "function_pairs_mixed_kind": 65,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 306,
+   "informative": 2
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 306,
+   "informative": 4
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 306,
+   "informative": 11
+  }
+ },
+ "object_callers_in_descendant_class": 10,
+ "step_by_kind": {
+  "import|static": 3235,
+  "class|inherited": 262,
+  "typed|object": 107,
+  "import|inherited": 23,
+  "import|object": 67,
+  "import|chained": 9,
+  "qualified|static": 14,
+  "typed|static": 2
+ },
+ "dir_by_kind": {
+  "other_dir|static": 2741,
+  "same_dir|inherited": 143,
+  "other_dir|inherited": 142,
+  "same_dir|static": 510,
+  "other_dir|object": 136,
+  "same_dir|object": 38,
+  "other_dir|chained": 7,
+  "same_dir|chained": 2
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 3251,
+  "descendant|inherited": 273,
+  "not_descendant|object": 164,
+  "not_descendant|inherited": 12,
+  "descendant|object": 10,
+  "not_descendant|chained": 8,
+  "descendant|chained": 1
+ },
+ "miner_file_errors": 0,
+ "repo": "scikit-learn",
+ "path": "/nvme-data/gitgalaxy-data/corpus_python/scikit-learn",
+ "language": "python",
+ "head": "94af1dff678e8a7a6fc627b85a5489980c063331",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 5841,
+  "merges_5y": 0,
+  "bot_merges_5y": 0,
+  "merge_share": 0.0
+ },
+ "files_unit": 269,
+ "files_test": 309
+}

@@ -1,0 +1,110 @@
+{
+ "fcall_rows_by_step": {
+  "import": 72229,
+  "nearest": 14090,
+  "receiver": 146929,
+  "file": 57909,
+  "qualified": 34397,
+  "typed": 49186,
+  "class": 28736,
+  "unseen": 30144,
+  "tie": 6226,
+  "unique": 61,
+  "overload": 14,
+  "proximate": 2
+ },
+ "confident_cross_file_edges_name_level": 154220,
+ "joined_edges_name_level": 140516,
+ "join_rate_on_edges": 0.911,
+ "sites_unit_by_kind": {
+  "other": 65354,
+  "object": 210163,
+  "chained": 89775,
+  "static": 85293,
+  "bare": 142510,
+  "self": 43083
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 60063,
+  "object": 80579,
+  "chained": 17759,
+  "inherited": 12157,
+  "other": 156
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 8079,
+  "static": 20208,
+  "chained": 4462,
+  "inherited": 100,
+  "other": 30
+ },
+ "function_pairs": 120630,
+ "function_pairs_mixed_kind": 2431,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 10739,
+   "informative": 373
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 10739,
+   "informative": 1340
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 10739,
+   "informative": 808
+  }
+ },
+ "object_callers_in_descendant_class": 0,
+ "step_by_kind": {
+  "qualified|static": 20358,
+  "import|object": 22438,
+  "import|chained": 7384,
+  "typed|object": 32227,
+  "import|static": 23439,
+  "class|inherited": 7337,
+  "typed|chained": 3580,
+  "typed|static": 316,
+  "import|inherited": 1003,
+  "typed|other": 3,
+  "unique|static": 5,
+  "class|static": 61,
+  "qualified|object": 39,
+  "class|object": 2,
+  "qualified|chained": 4,
+  "import|other": 2,
+  "class|chained": 1
+ },
+ "dir_by_kind": {
+  "other_dir|static": 38324,
+  "other_dir|object": 48188,
+  "other_dir|chained": 9930,
+  "same_dir|object": 6518,
+  "same_dir|static": 5855,
+  "same_dir|inherited": 4232,
+  "same_dir|chained": 1039,
+  "other_dir|inherited": 4108,
+  "other_dir|other": 4,
+  "same_dir|other": 1
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 44179,
+  "not_descendant|object": 54706,
+  "not_descendant|chained": 10969,
+  "not_descendant|inherited": 8340,
+  "not_descendant|other": 5
+ },
+ "miner_file_errors": 0,
+ "repo": "rust",
+ "path": "/nvme-data/gitgalaxy-data/corpus_rust/rust",
+ "language": "rust",
+ "head": "55e86c996809902e8bbad512cfb4d2c18be446d9",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 10415,
+  "merges_5y": 10415,
+  "bot_merges_5y": 10415,
+  "merge_share": 1.0
+ },
+ "files_unit": 6106,
+ "files_test": 30160
+}

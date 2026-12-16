@@ -1,0 +1,92 @@
+{
+ "fcall_rows_by_step": {
+  "file": 1423,
+  "receiver": 1368,
+  "class": 868,
+  "tie": 33,
+  "unseen": 65,
+  "import": 1170,
+  "typed": 179,
+  "qualified": 53,
+  "nearest": 16,
+  "unique": 2
+ },
+ "confident_cross_file_edges_name_level": 1258,
+ "joined_edges_name_level": 994,
+ "join_rate_on_edges": 0.79,
+ "sites_unit_by_kind": {
+  "object": 3684,
+  "bare": 5984,
+  "static": 10460,
+  "self": 1524,
+  "chained": 294,
+  "other": 43
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 727,
+  "object": 123,
+  "inherited": 36,
+  "chained": 1
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 233,
+  "object": 86
+ },
+ "function_pairs": 761,
+ "function_pairs_mixed_kind": 3,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 140,
+   "informative": 2
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 140,
+   "informative": 1
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 140,
+   "informative": 0
+  }
+ },
+ "object_callers_in_descendant_class": 4,
+ "step_by_kind": {
+  "import|static": 599,
+  "typed|object": 71,
+  "qualified|static": 21,
+  "class|inherited": 32,
+  "import|object": 33,
+  "typed|chained": 1,
+  "class|static": 1
+ },
+ "dir_by_kind": {
+  "same_dir|static": 453,
+  "same_dir|object": 88,
+  "other_dir|static": 168,
+  "same_dir|inherited": 32,
+  "other_dir|object": 16,
+  "same_dir|chained": 1
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 619,
+  "not_descendant|object": 100,
+  "descendant|inherited": 27,
+  "descendant|object": 4,
+  "descendant|static": 2,
+  "not_descendant|chained": 1,
+  "not_descendant|inherited": 5
+ },
+ "miner_file_errors": 0,
+ "repo": "alphafold_2018",
+ "path": "/nvme-data/gitgalaxy-data/alphafold_2018",
+ "language": "python",
+ "head": "f5de0ede8430809180254ee957abf36ed62579ef",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 63,
+  "merges_5y": 0,
+  "bot_merges_5y": 0,
+  "merge_share": 0.0
+ },
+ "files_unit": 391,
+ "files_test": 47
+}

@@ -1,0 +1,112 @@
+{
+ "fcall_rows_by_step": {
+  "file": 7557,
+  "class": 49328,
+  "typed": 86444,
+  "qualified": 26294,
+  "receiver": 88223,
+  "import": 60344,
+  "overload": 8067,
+  "tie": 135,
+  "unseen": 2638,
+  "nearest": 1587,
+  "unique": 8367
+ },
+ "confident_cross_file_edges_name_level": 169896,
+ "joined_edges_name_level": 154673,
+ "join_rate_on_edges": 0.91,
+ "sites_unit_by_kind": {
+  "object": 81641,
+  "bare": 19706,
+  "static": 19502,
+  "constructor": 22096,
+  "chained": 23203,
+  "self": 511,
+  "other": 20
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 6131,
+  "object": 28234,
+  "constructor": 7260,
+  "chained": 4286,
+  "inherited": 2119
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 28630,
+  "object": 99487,
+  "constructor": 37213,
+  "chained": 27859,
+  "inherited": 743,
+  "other": 112
+ },
+ "function_pairs": 34912,
+ "function_pairs_mixed_kind": 397,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 4926,
+   "informative": 20
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 4926,
+   "informative": 486
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 4926,
+   "informative": 123
+  }
+ },
+ "object_callers_in_descendant_class": 351,
+ "step_by_kind": {
+  "qualified|static": 4657,
+  "typed|object": 17156,
+  "import|constructor": 4126,
+  "unique|constructor": 1777,
+  "import|chained": 1643,
+  "import|object": 2177,
+  "typed|chained": 1223,
+  "import|static": 87,
+  "class|inherited": 1648,
+  "class|static": 2,
+  "class|constructor": 12,
+  "typed|static": 1,
+  "import|inherited": 6
+ },
+ "dir_by_kind": {
+  "same_dir|static": 1240,
+  "other_dir|object": 11876,
+  "other_dir|constructor": 3966,
+  "same_dir|constructor": 1949,
+  "other_dir|chained": 1854,
+  "other_dir|static": 3507,
+  "same_dir|object": 7457,
+  "same_dir|chained": 1012,
+  "other_dir|inherited": 534,
+  "same_dir|inherited": 1120
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 4711,
+  "not_descendant|object": 18982,
+  "not_descendant|constructor": 5876,
+  "not_descendant|chained": 2843,
+  "descendant|inherited": 1648,
+  "descendant|chained": 23,
+  "descendant|object": 351,
+  "descendant|static": 36,
+  "descendant|constructor": 39,
+  "not_descendant|inherited": 6
+ },
+ "miner_file_errors": 0,
+ "repo": "kafka",
+ "path": "/nvme-data/gitgalaxy-data/kafka",
+ "language": "java",
+ "head": "eb111f6695ef30889e7367bbad759f7e772d65ea",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 7624,
+  "merges_5y": 0,
+  "bot_merges_5y": 0,
+  "merge_share": 0.0
+ },
+ "files_unit": 3616,
+ "files_test": 2200
+}
