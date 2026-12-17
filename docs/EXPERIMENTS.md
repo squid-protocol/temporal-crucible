@@ -124,6 +124,8 @@ evaluates it. Verdicts are summarized here and authoritative in [`HYPOTHESES.md`
 | AG-H4 | E1: `tick`'s pattern is too broad (drops the PR's change on hand docs) | gitgalaxy | tc#46 | ○ registered | agents/e1-does-a-mechanical-merge-of-origin.md |
 | AG-H5 | E2: not-sent-back rate higher with area repros before first push (`repro` vs `gates`, sign test) | gitgalaxy | tc#192 | not evaluable: 1 discordant pair of 6 (floor 6); R1 5/6 vs 4/6 | agents/e2-does-running-the-failing-check-s-result.md |
 | AG-H6 | E2: `repro` arm's added cost per run below break-even B = $129 / N_reach | gitgalaxy | tc#192 | not evaluable: N_reach not counted; descriptive median delta +$5.21/run | agents/e2-does-running-the-failing-check-s-result.md |
+| AG-H13 | E6: model-free `lane` clears snapshot-only conflicts as a correct clear, 8/8 (vs `worker`) | gitgalaxy | tc#197 | ○ registered | agents/e6-would-a-mechanical-model-free-lane.md |
+| AG-H14 | E6: >30% of conflict-only fix runs (2026-12-18..2027-01-17) conflict only in snapshot paths (census) | gitgalaxy | tc#197 | ○ registered | agents/e6-would-a-mechanical-model-free-lane.md |
 
 ------------------------------------------------------------------------
 
@@ -148,6 +150,7 @@ carry a `Register:` line naming its hypothesis ids (see § naming below).
 | tc#41 | DYN wave: per-file dynamism (`state_heat_triggers`) over size, from gitgalaxy#2720 | DYN-H1, DYN-H2 | open — registered 2026-10-23 |
 | tc#46 | E1: does a mechanical tick-side merge clear conflicting PRs cheaper and sooner than a send-back worker? (gitgalaxy#6643) | AG-H1..AG-H4 | open — registered 2026-10-27 |
 | tc#192 | E2: does running the area's CI repro line before the first push cut the send-back rate of a case or harness PR? (gitgalaxy#9179) | AG-H5, AG-H6 | open — registered 2026-11-30 (registration PR #193); result in this PR |
+| tc#197 | E6: does a model-free merge-and-rebless lane clear golden-only conflicts as well as a worker fix run? (gitgalaxy#11308) | AG-H13, AG-H14 | open — registered 2026-12-17 |
 
 ------------------------------------------------------------------------
 
