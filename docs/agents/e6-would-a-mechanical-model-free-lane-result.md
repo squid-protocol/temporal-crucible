@@ -1,7 +1,7 @@
 # E6 result: does a model-free merge-and-rebless lane clear golden-only conflicts as well as a worker fix run?
 
 **Type:** confirmatory (agent utility, scope `AG-`). **Registered:** 2026-12-17, tc#197; the registration is a separate PR
-(temporal-crucible#198, `docs/agents/e6-would-a-mechanical-model-free-lane.md`), still open when this was written. This
+(temporal-crucible#198, `docs/agents/e6-would-a-mechanical-model-free-lane.md`), merged 2026-12-26. This
 document ships the verdicts only; the claims are quoted from that registration.
 **Predictor:** conflict resolved by a fixed merge-and-rebless procedure (`lane`) vs churn's PR-fix brief (`worker`).
 **Outcome:** correct clear (R6 ∧ R1 ∧ R2 ∧ R3 ∧ R4), cost, minutes. **Repo:** gitgalaxy (replay of 4 historical
@@ -42,7 +42,7 @@ the AG-H14 result.** What this result removes is the AG-H13 ✗ branch (no mecha
 
 R1 PR kept, R2 snapshot fresh, R3 no foreign drift, R4 gates, R5 control agreement (fraction), R6 cleared. R7 (economy) was
 not read by the blind scorer, so it is null in the scorer's record; cost and minutes below are churn's run meta, as R7
-intends. Status `denied` is churn's run status (3 `worker` runs, 0 `lane`); they were scored on the tree they left. Task
+intends. Status `denied` is churn's run status (2 `worker` runs, 0 `lane`); they were scored on the tree they left. Task
 number is the design's (1 = 10128 TypeScript slice, 2 = 10123, 3 = 10128 C++ slice, 4 = 9607).
 
 | blind | cond | task | issue | rep | status | R1 | R2 | R3 | R4 | R5 | R6 | cost_usd | min |
@@ -111,14 +111,29 @@ scored claim, and has no monthly total because the lane's coverage (AG-H14) is n
 
 - Four tasks from two engine families (TypeScript/Ruby/Crystal/C++ slices and one 18-part change) cannot cover the
   doom-rosetta snapshots or a PR whose engine change interacts with main's change.
-- A `lane` run is a model following a script. It shows the procedure is correct when followed, not that churn's code,
-  which does not exist yet, will follow it. The real-use $0 assumes that code.
+- A `lane` run is a model following a script. It shows the procedure is correct when followed, not that churn's own code
+  follows it. The real-use $0 assumes that code works (see the correction below).
 - A fresh `worker` lacks a resumed session's context, so it is a lower bound on a real fix run's quality and an upper bound
   on its cost. The 7/8 should not be read as the production worker's rate.
 - **Coverage is unmeasured here.** How often the lane would apply (AG-H14) is not known; the 65% pilot figure is on seen
   data. Without it, the cost table has no monthly total and the build-or-not decision is open.
 - Nothing here covers conflicts that mix hand-written and snapshot paths; the lane escalates on those by rule, and the
   escalation path itself was not exercised (0 escalations in 8 runs).
+
+## Correction to the registration's premise (added 2026-12-26)
+
+The registration says the lane's code "does not exist yet" and that every conflicting churn PR gets a worker. Both were
+already out of date. Churn has had this lane, on by default, since 2026-12-09 (`auto_rebless`, churn commit 0b10c52), eight
+days before E6 was registered. It covers the two `golden_master*` directories but not `golden_doom_rosetta`. The claims and
+verdicts above are unchanged. Two things follow:
+
+- **Live record so far: 3 runs, 1 pushed** (descriptive, not a registered test). The two failures (PR #10758, 2026-12-10)
+  stopped before blessing because the language-crucible corpus was missing beside the scratch worktree; nothing was
+  pushed. The one run since (PR #11506, 2026-12-20) pushed.
+- **AG-H14 is measured on a population the lane already filters.** Its census counts worker fix runs, and a snapshot-only
+  conflict the live lane clears never becomes one. The share can therefore read lower than the true share of snapshot-only
+  conflicts, so an AG-H14 ✗ would not by itself show the lane is rarely needed. The registered test stays as written; the
+  2027-01-18 result should report the lane's own runs beside it.
 
 ## Follow-ups registered (for unseen data only)
 
