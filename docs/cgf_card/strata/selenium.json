@@ -1,0 +1,105 @@
+{
+ "fcall_rows_by_step": {
+  "receiver": 18326,
+  "qualified": 5554,
+  "import": 10833,
+  "file": 2327,
+  "unique": 994,
+  "tie": 396,
+  "class": 7107,
+  "overload": 1692,
+  "typed": 8552,
+  "unseen": 2225,
+  "nearest": 96
+ },
+ "confident_cross_file_edges_name_level": 24325,
+ "joined_edges_name_level": 15638,
+ "join_rate_on_edges": 0.643,
+ "sites_unit_by_kind": {
+  "static": 5568,
+  "chained": 3713,
+  "object": 12085,
+  "constructor": 3988,
+  "bare": 2997,
+  "self": 148
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 2131,
+  "object": 3291,
+  "constructor": 1306,
+  "inherited": 246,
+  "chained": 445
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 6041,
+  "chained": 2096,
+  "constructor": 2446,
+  "static": 2685,
+  "inherited": 129
+ },
+ "function_pairs": 5367,
+ "function_pairs_mixed_kind": 64,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 661,
+   "informative": 3
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 661,
+   "informative": 61
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 661,
+   "informative": 16
+  }
+ },
+ "object_callers_in_descendant_class": 69,
+ "step_by_kind": {
+  "qualified|static": 1358,
+  "typed|object": 2110,
+  "unique|constructor": 382,
+  "import|static": 34,
+  "class|inherited": 138,
+  "typed|chained": 151,
+  "import|object": 249,
+  "import|constructor": 670,
+  "import|chained": 191,
+  "class|static": 20
+ },
+ "dir_by_kind": {
+  "same_dir|static": 167,
+  "same_dir|object": 517,
+  "other_dir|static": 1245,
+  "same_dir|constructor": 390,
+  "other_dir|object": 1842,
+  "same_dir|inherited": 35,
+  "same_dir|chained": 94,
+  "other_dir|constructor": 662,
+  "other_dir|inherited": 103,
+  "other_dir|chained": 248
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 1382,
+  "descendant|object": 69,
+  "not_descendant|object": 2290,
+  "not_descendant|constructor": 1052,
+  "descendant|inherited": 138,
+  "not_descendant|chained": 337,
+  "descendant|chained": 5,
+  "descendant|static": 30
+ },
+ "miner_file_errors": 0,
+ "repo": "selenium",
+ "path": "/nvme-data/gitgalaxy-data/corpus_python/selenium",
+ "language": "java",
+ "head": "549261ba1cccb1d3bfa662d35d7b144607abf51c",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 6474,
+  "merges_5y": 1,
+  "bot_merges_5y": 0,
+  "merge_share": 0.0
+ },
+ "files_unit": 994,
+ "files_test": 465
+}

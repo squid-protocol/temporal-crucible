@@ -1,0 +1,116 @@
+{
+ "fcall_rows_by_step": {
+  "file": 18022,
+  "unique": 2975,
+  "import": 5543,
+  "nearest": 4894,
+  "receiver": 244943,
+  "unseen": 13345,
+  "tie": 12225,
+  "typed": 58500,
+  "qualified": 35690,
+  "class": 102926,
+  "overload": 48119
+ },
+ "confident_cross_file_edges_name_level": 147877,
+ "joined_edges_name_level": 146439,
+ "join_rate_on_edges": 0.99,
+ "sites_unit_by_kind": {
+  "static": 79383,
+  "chained": 17731,
+  "object": 103634,
+  "bare": 88658,
+  "constructor": 30399,
+  "self": 11496,
+  "other": 39
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 39724,
+  "inherited": 8416,
+  "object": 25353,
+  "constructor": 2244,
+  "chained": 815
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 25070,
+  "static": 23898,
+  "chained": 63197,
+  "inherited": 108235,
+  "constructor": 561
+ },
+ "function_pairs": 54502,
+ "function_pairs_mixed_kind": 487,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 5535,
+   "informative": 520
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 5535,
+   "informative": 190
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 5535,
+   "informative": 226
+  }
+ },
+ "object_callers_in_descendant_class": 443,
+ "step_by_kind": {
+  "qualified|static": 23330,
+  "class|inherited": 5174,
+  "typed|object": 16651,
+  "unique|constructor": 1657,
+  "import|static": 817,
+  "qualified|object": 365,
+  "import|object": 1641,
+  "typed|chained": 504,
+  "typed|static": 639,
+  "class|static": 2521,
+  "import|chained": 104,
+  "class|constructor": 59,
+  "import|constructor": 48,
+  "unique|static": 122,
+  "import|inherited": 349,
+  "class|object": 23,
+  "file|constructor": 8,
+  "qualified|chained": 3
+ },
+ "dir_by_kind": {
+  "other_dir|static": 21332,
+  "other_dir|inherited": 2638,
+  "other_dir|object": 13766,
+  "same_dir|static": 6097,
+  "same_dir|constructor": 1745,
+  "same_dir|object": 4914,
+  "same_dir|inherited": 2885,
+  "same_dir|chained": 310,
+  "other_dir|chained": 301,
+  "other_dir|constructor": 27
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 27381,
+  "descendant|inherited": 5007,
+  "not_descendant|object": 18237,
+  "not_descendant|constructor": 1755,
+  "not_descendant|chained": 601,
+  "descendant|object": 443,
+  "descendant|chained": 10,
+  "not_descendant|inherited": 516,
+  "descendant|static": 48,
+  "descendant|constructor": 17
+ },
+ "miner_file_errors": 0,
+ "repo": "roslyn",
+ "path": "/nvme-data/gitgalaxy-data/roslyn",
+ "language": "csharp",
+ "head": "849bed61024b171e673b9a1fac565b30e3ae1934",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 9591,
+  "merges_5y": 4776,
+  "bot_merges_5y": 177,
+  "merge_share": 0.498
+ },
+ "files_unit": 11022,
+ "files_test": 2918
+}

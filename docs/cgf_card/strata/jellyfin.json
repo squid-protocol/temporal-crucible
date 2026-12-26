@@ -1,0 +1,106 @@
+{
+ "fcall_rows_by_step": {
+  "class": 3360,
+  "receiver": 5994,
+  "typed": 989,
+  "qualified": 935,
+  "unique": 160,
+  "unseen": 1002,
+  "overload": 405,
+  "nearest": 58,
+  "import": 246,
+  "file": 110,
+  "tie": 1
+ },
+ "confident_cross_file_edges_name_level": 2482,
+ "joined_edges_name_level": 2472,
+ "join_rate_on_edges": 0.996,
+ "sites_unit_by_kind": {
+  "object": 29691,
+  "chained": 17755,
+  "static": 6485,
+  "bare": 4643,
+  "constructor": 3444,
+  "self": 189
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "object": 1138,
+  "static": 743,
+  "inherited": 236,
+  "chained": 24,
+  "constructor": 170
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 313,
+  "object": 317,
+  "inherited": 2,
+  "constructor": 3,
+  "chained": 1
+ },
+ "function_pairs": 1936,
+ "function_pairs_mixed_kind": 18,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 337,
+   "informative": 7
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 337,
+   "informative": 2
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 337,
+   "informative": 24
+  }
+ },
+ "object_callers_in_descendant_class": 13,
+ "step_by_kind": {
+  "typed|object": 695,
+  "import|object": 207,
+  "qualified|static": 627,
+  "class|inherited": 219,
+  "import|chained": 12,
+  "unique|constructor": 129,
+  "import|static": 17,
+  "typed|chained": 7,
+  "qualified|constructor": 1,
+  "import|constructor": 2,
+  "import|inherited": 2
+ },
+ "dir_by_kind": {
+  "other_dir|object": 515,
+  "same_dir|object": 387,
+  "other_dir|static": 533,
+  "other_dir|inherited": 118,
+  "same_dir|chained": 11,
+  "same_dir|constructor": 131,
+  "same_dir|static": 111,
+  "same_dir|inherited": 103,
+  "other_dir|chained": 8,
+  "other_dir|constructor": 1
+ },
+ "descent_by_kind": {
+  "not_descendant|object": 889,
+  "not_descendant|static": 644,
+  "descendant|inherited": 219,
+  "not_descendant|chained": 18,
+  "not_descendant|constructor": 132,
+  "not_descendant|inherited": 2,
+  "descendant|object": 13,
+  "descendant|chained": 1
+ },
+ "miner_file_errors": 0,
+ "repo": "jellyfin",
+ "path": "/nvme-data/gitgalaxy-data/jellyfin",
+ "language": "csharp",
+ "head": "dbc42bb8e236f9ead33ddd47d500b7d00f52805d",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 3530,
+  "merges_5y": 1208,
+  "bot_merges_5y": 0,
+  "merge_share": 0.342
+ },
+ "files_unit": 1788,
+ "files_test": 176
+}

@@ -1,0 +1,7 @@
+timing        par=0      reps=200/200 mean logOR=+0.860 (OR 2.36) median SE=0.055 -> min detectable OR at 80% ~ 1.17; CI wholly > 1 in 1.000; wholly < 1 in 0.000
+inherit_drop  par=0.03   reps=200/200 mean logOR=+0.701 (OR 2.02) median SE=0.072 -> min detectable OR at 80% ~ 1.22; CI wholly > 1 in 1.000; wholly < 1 in 0.000
+inherit_keep  par=0.03   reps=200/200 mean logOR=+0.054 (OR 1.06) median SE=0.376 -> min detectable OR at 80% ~ 2.87; CI wholly > 1 in 0.015; wholly < 1 in 0.015
+inherit_keep  par=0.005  reps=170/200 mean logOR=-0.007 (OR 0.99) median SE=0.881 -> min detectable OR at 80% ~ 11.80; CI wholly > 1 in 0.000; wholly < 1 in 0.000
+mixed_only    par=1.0    reps=200/200 mean logOR=+0.399 (OR 1.49) median SE=0.054 -> min detectable OR at 80% ~ 1.16; CI wholly > 1 in 1.000; wholly < 1 in 0.000
+mixed_only    par=0.05   reps=200/200 mean logOR=+0.399 (OR 1.49) median SE=0.244 -> min detectable OR at 80% ~ 1.98; CI wholly > 1 in 0.365; wholly < 1 in 0.000
+mixed_only    par=0.01   reps=199/200 mean logOR=+0.383 (OR 1.47) median SE=0.580 -> min detectable OR at 80% ~ 5.07; CI wholly > 1 in 0.080; wholly < 1 in 0.000

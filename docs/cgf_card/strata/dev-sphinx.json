@@ -1,0 +1,97 @@
+{
+ "fcall_rows_by_step": {
+  "receiver": 3917,
+  "import": 3508,
+  "typed": 1459,
+  "class": 2192,
+  "file": 1800,
+  "qualified": 100,
+  "unseen": 67,
+  "tie": 10,
+  "unique": 2,
+  "nearest": 2
+ },
+ "confident_cross_file_edges_name_level": 4979,
+ "joined_edges_name_level": 4488,
+ "join_rate_on_edges": 0.901,
+ "sites_unit_by_kind": {
+  "bare": 8164,
+  "static": 2183,
+  "object": 7804,
+  "chained": 328,
+  "self": 2651,
+  "other": 7
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "object": 1310,
+  "static": 1429,
+  "inherited": 674,
+  "chained": 22
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 927,
+  "static": 3044,
+  "inherited": 16,
+  "chained": 10
+ },
+ "function_pairs": 2311,
+ "function_pairs_mixed_kind": 4,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 266,
+   "informative": 4
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 266,
+   "informative": 3
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 266,
+   "informative": 7
+  }
+ },
+ "object_callers_in_descendant_class": 0,
+ "step_by_kind": {
+  "typed|object": 596,
+  "import|static": 1070,
+  "import|object": 205,
+  "class|inherited": 371,
+  "qualified|static": 39,
+  "import|chained": 16,
+  "import|inherited": 7,
+  "typed|chained": 1,
+  "unique|static": 1,
+  "class|static": 1
+ },
+ "dir_by_kind": {
+  "other_dir|object": 663,
+  "other_dir|static": 822,
+  "other_dir|inherited": 333,
+  "same_dir|object": 138,
+  "same_dir|static": 289,
+  "other_dir|chained": 17,
+  "same_dir|inherited": 45
+ },
+ "descent_by_kind": {
+  "not_descendant|object": 801,
+  "not_descendant|static": 1111,
+  "descendant|inherited": 350,
+  "not_descendant|chained": 16,
+  "not_descendant|inherited": 28,
+  "descendant|chained": 1
+ },
+ "miner_file_errors": 0,
+ "repo": "dev-sphinx",
+ "path": "/srv/storage_16tb/projects/temporal-crucible-pool/sphinx",
+ "language": "python",
+ "head": "035a07c32c3241fd3356f4d827800c1f88525272",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 2789,
+  "merges_5y": 84,
+  "bot_merges_5y": 0,
+  "merge_share": 0.03
+ },
+ "files_unit": 246,
+ "files_test": 521
+}

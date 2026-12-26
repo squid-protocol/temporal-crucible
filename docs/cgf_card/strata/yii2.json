@@ -1,0 +1,103 @@
+{
+ "fcall_rows_by_step": {
+  "class": 4850,
+  "import": 3892,
+  "receiver": 4238,
+  "qualified": 1693,
+  "file": 757,
+  "unseen": 40,
+  "unique": 183,
+  "nearest": 127,
+  "tie": 248
+ },
+ "confident_cross_file_edges_name_level": 6135,
+ "joined_edges_name_level": 6134,
+ "join_rate_on_edges": 1.0,
+ "sites_unit_by_kind": {
+  "bare": 6113,
+  "object": 2182,
+  "chained": 731,
+  "self": 4143,
+  "constructor": 847,
+  "other": 75,
+  "static": 1184
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "chained": 145,
+  "object": 351,
+  "static": 1077,
+  "inherited": 978,
+  "constructor": 101
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "constructor": 406,
+  "static": 2179,
+  "inherited": 1347,
+  "object": 3602,
+  "chained": 896,
+  "other": 5
+ },
+ "function_pairs": 1980,
+ "function_pairs_mixed_kind": 11,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 255,
+   "informative": 7
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 255,
+   "informative": 6
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 255,
+   "informative": 8
+  }
+ },
+ "object_callers_in_descendant_class": 18,
+ "step_by_kind": {
+  "import|chained": 105,
+  "import|object": 272,
+  "qualified|static": 790,
+  "class|inherited": 703,
+  "import|constructor": 51,
+  "unique|constructor": 36,
+  "qualified|object": 6,
+  "import|static": 5,
+  "import|inherited": 1
+ },
+ "dir_by_kind": {
+  "other_dir|chained": 105,
+  "other_dir|object": 276,
+  "other_dir|static": 726,
+  "other_dir|inherited": 453,
+  "same_dir|inherited": 251,
+  "other_dir|constructor": 51,
+  "same_dir|static": 69,
+  "same_dir|constructor": 36,
+  "same_dir|object": 2
+ },
+ "descent_by_kind": {
+  "not_descendant|chained": 105,
+  "not_descendant|object": 260,
+  "not_descendant|static": 744,
+  "descendant|static": 51,
+  "descendant|inherited": 648,
+  "not_descendant|constructor": 87,
+  "descendant|object": 18,
+  "not_descendant|inherited": 56
+ },
+ "miner_file_errors": 0,
+ "repo": "yii2",
+ "path": "/nvme-data/gitgalaxy-data/corpus_php/yii2",
+ "language": "php",
+ "head": "9265980e089733f657609a37a95ab86176cb6c00",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 789,
+  "merges_5y": 49,
+  "bot_merges_5y": 0,
+  "merge_share": 0.062
+ },
+ "files_unit": 527,
+ "files_test": 518
+}

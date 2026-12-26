@@ -1,0 +1,100 @@
+{
+ "fcall_rows_by_step": {
+  "receiver": 9683,
+  "import": 4440,
+  "nearest": 560,
+  "file": 4310,
+  "qualified": 429,
+  "tie": 726,
+  "unseen": 1426,
+  "class": 947,
+  "unique": 54,
+  "typed": 547
+ },
+ "confident_cross_file_edges_name_level": 4317,
+ "joined_edges_name_level": 2480,
+ "join_rate_on_edges": 0.574,
+ "sites_unit_by_kind": {
+  "bare": 28586,
+  "chained": 24724,
+  "static": 7502,
+  "object": 32439,
+  "other": 65,
+  "self": 1780
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "static": 1644,
+  "object": 1070,
+  "inherited": 65,
+  "chained": 39,
+  "other": 19
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 152,
+  "object": 25,
+  "other": 1
+ },
+ "function_pairs": 2384,
+ "function_pairs_mixed_kind": 16,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 387,
+   "informative": 35
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 387,
+   "informative": 13
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 387,
+   "informative": 4
+  }
+ },
+ "object_callers_in_descendant_class": 0,
+ "step_by_kind": {
+  "import|static": 1226,
+  "qualified|static": 154,
+  "import|object": 645,
+  "typed|object": 249,
+  "qualified|object": 8,
+  "import|chained": 31,
+  "class|inherited": 11,
+  "unique|static": 7,
+  "import|inherited": 33,
+  "typed|chained": 3,
+  "import|other": 1
+ },
+ "dir_by_kind": {
+  "other_dir|static": 894,
+  "same_dir|static": 493,
+  "other_dir|object": 610,
+  "same_dir|object": 292,
+  "other_dir|chained": 22,
+  "other_dir|inherited": 12,
+  "same_dir|inherited": 32,
+  "same_dir|chained": 12,
+  "other_dir|other": 1
+ },
+ "descent_by_kind": {
+  "not_descendant|static": 1387,
+  "not_descendant|object": 902,
+  "not_descendant|chained": 34,
+  "descendant|inherited": 11,
+  "not_descendant|inherited": 33,
+  "not_descendant|other": 1
+ },
+ "miner_file_errors": 0,
+ "repo": "cypress",
+ "path": "/nvme-data/gitgalaxy-data/corpus_web/cypress",
+ "language": "typescript",
+ "head": "58bbebcbcd6d685956dd9bcd3bf58d93bac5f998",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 3858,
+  "merges_5y": 62,
+  "bot_merges_5y": 0,
+  "merge_share": 0.016
+ },
+ "files_unit": 1955,
+ "files_test": 413
+}

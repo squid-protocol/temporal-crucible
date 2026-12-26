@@ -1,0 +1,95 @@
+{
+ "fcall_rows_by_step": {
+  "file": 6156,
+  "receiver": 9015,
+  "unseen": 1633,
+  "import": 7996,
+  "qualified": 288,
+  "tie": 826,
+  "nearest": 1786,
+  "class": 397,
+  "typed": 140
+ },
+ "confident_cross_file_edges_name_level": 5714,
+ "joined_edges_name_level": 4405,
+ "join_rate_on_edges": 0.771,
+ "sites_unit_by_kind": {
+  "static": 40433,
+  "bare": 21390,
+  "object": 7343,
+  "chained": 6244,
+  "other": 208,
+  "self": 968
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "object": 225,
+  "static": 5255,
+  "other": 7,
+  "inherited": 15,
+  "chained": 25
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 1036,
+  "object": 25,
+  "chained": 7,
+  "other": 1,
+  "inherited": 4
+ },
+ "function_pairs": 4083,
+ "function_pairs_mixed_kind": 39,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 448,
+   "informative": 8
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 448,
+   "informative": 0
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 448,
+   "informative": 3
+  }
+ },
+ "object_callers_in_descendant_class": 1,
+ "step_by_kind": {
+  "qualified|object": 1,
+  "import|static": 3739,
+  "qualified|static": 122,
+  "import|object": 120,
+  "import|inherited": 7,
+  "import|chained": 7,
+  "typed|object": 48
+ },
+ "dir_by_kind": {
+  "other_dir|object": 83,
+  "same_dir|static": 2181,
+  "other_dir|static": 1680,
+  "same_dir|object": 86,
+  "same_dir|inherited": 1,
+  "same_dir|chained": 7,
+  "other_dir|inherited": 6
+ },
+ "descent_by_kind": {
+  "not_descendant|object": 168,
+  "not_descendant|static": 3860,
+  "descendant|static": 1,
+  "not_descendant|inherited": 7,
+  "not_descendant|chained": 7,
+  "descendant|object": 1
+ },
+ "miner_file_errors": 0,
+ "repo": "dev-effect",
+ "path": "/srv/storage_16tb/projects/temporal-crucible-pool/effect",
+ "language": "typescript",
+ "head": "70ce155cd73a3b4cd723fe955454b5837b428f76",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 2973,
+  "merges_5y": 8,
+  "bot_merges_5y": 0,
+  "merge_share": 0.003
+ },
+ "files_unit": 1018,
+ "files_test": 699
+}

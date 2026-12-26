@@ -1,0 +1,95 @@
+{
+ "fcall_rows_by_step": {
+  "file": 1146,
+  "receiver": 1261,
+  "class": 499,
+  "typed": 2145,
+  "qualified": 624,
+  "import": 502,
+  "unseen": 3,
+  "tie": 4,
+  "nearest": 3
+ },
+ "confident_cross_file_edges_name_level": 2109,
+ "joined_edges_name_level": 1893,
+ "join_rate_on_edges": 0.898,
+ "sites_unit_by_kind": {
+  "other": 2647,
+  "object": 4296,
+  "chained": 3482,
+  "static": 2127,
+  "bare": 2612,
+  "self": 595
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "other": 1,
+  "chained": 746,
+  "object": 1242,
+  "static": 1387,
+  "inherited": 11
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "object": 39,
+  "static": 9
+ },
+ "function_pairs": 1855,
+ "function_pairs_mixed_kind": 16,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 239,
+   "informative": 0
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 239,
+   "informative": 31
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 239,
+   "informative": 0
+  }
+ },
+ "object_callers_in_descendant_class": 0,
+ "step_by_kind": {
+  "typed|other": 1,
+  "typed|chained": 459,
+  "typed|object": 621,
+  "import|object": 152,
+  "import|chained": 109,
+  "import|static": 150,
+  "qualified|static": 342,
+  "import|inherited": 4,
+  "class|inherited": 1
+ },
+ "dir_by_kind": {
+  "other_dir|other": 1,
+  "other_dir|chained": 486,
+  "other_dir|object": 358,
+  "same_dir|object": 415,
+  "same_dir|chained": 82,
+  "same_dir|static": 201,
+  "other_dir|static": 291,
+  "same_dir|inherited": 3,
+  "other_dir|inherited": 2
+ },
+ "descent_by_kind": {
+  "not_descendant|other": 1,
+  "not_descendant|chained": 568,
+  "not_descendant|object": 773,
+  "not_descendant|static": 492,
+  "not_descendant|inherited": 5
+ },
+ "miner_file_errors": 0,
+ "repo": "dev-ripgrep",
+ "path": "/srv/storage_16tb/projects/temporal-crucible-pool/ripgrep",
+ "language": "rust",
+ "head": "91f5d22ef48bde459d90a8c7dbeab416e97d0f2b",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 666,
+  "merges_5y": 0,
+  "bot_merges_5y": 0,
+  "merge_share": 0.0
+ },
+ "files_unit": 84,
+ "files_test": 15
+}

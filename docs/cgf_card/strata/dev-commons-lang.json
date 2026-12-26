@@ -1,0 +1,105 @@
+{
+ "fcall_rows_by_step": {
+  "class": 4194,
+  "qualified": 4386,
+  "receiver": 3379,
+  "import": 592,
+  "overload": 1452,
+  "typed": 3374,
+  "file": 760,
+  "unique": 1305,
+  "nearest": 18,
+  "unseen": 2
+ },
+ "confident_cross_file_edges_name_level": 9054,
+ "joined_edges_name_level": 8808,
+ "join_rate_on_edges": 0.973,
+ "sites_unit_by_kind": {
+  "static": 2123,
+  "object": 3433,
+  "bare": 3649,
+  "chained": 534,
+  "constructor": 1014,
+  "self": 165,
+  "other": 6
+ },
+ "sites_in_confident_cross_file_edges_by_kind": {
+  "constructor": 81,
+  "static": 560,
+  "object": 226,
+  "chained": 42,
+  "inherited": 131
+ },
+ "sites_from_test_files_in_confident_edges_by_kind": {
+  "static": 31374,
+  "object": 7961,
+  "constructor": 2904,
+  "chained": 1483,
+  "inherited": 194
+ },
+ "function_pairs": 900,
+ "function_pairs_mixed_kind": 13,
+ "strata": {
+  "object_vs_static": {
+   "callees_with_2plus_single_kind_callers": 171,
+   "informative": 4
+  },
+  "chained_vs_object": {
+   "callees_with_2plus_single_kind_callers": 171,
+   "informative": 1
+  },
+  "inherited_vs_object": {
+   "callees_with_2plus_single_kind_callers": 171,
+   "informative": 1
+  }
+ },
+ "object_callers_in_descendant_class": 3,
+ "step_by_kind": {
+  "import|constructor": 30,
+  "qualified|static": 454,
+  "typed|object": 173,
+  "import|chained": 15,
+  "class|inherited": 126,
+  "import|object": 12,
+  "import|static": 13,
+  "typed|chained": 13,
+  "unique|constructor": 49,
+  "class|static": 2
+ },
+ "dir_by_kind": {
+  "other_dir|constructor": 28,
+  "same_dir|static": 247,
+  "other_dir|object": 47,
+  "other_dir|chained": 6,
+  "other_dir|static": 222,
+  "same_dir|inherited": 117,
+  "same_dir|object": 138,
+  "same_dir|constructor": 51,
+  "other_dir|inherited": 9,
+  "same_dir|chained": 22
+ },
+ "descent_by_kind": {
+  "not_descendant|constructor": 79,
+  "not_descendant|static": 466,
+  "not_descendant|object": 182,
+  "not_descendant|chained": 26,
+  "descendant|inherited": 126,
+  "descendant|chained": 2,
+  "descendant|static": 3,
+  "descendant|object": 3
+ },
+ "miner_file_errors": 0,
+ "repo": "dev-commons-lang",
+ "path": "/srv/storage_16tb/projects/temporal-crucible-pool/commons-lang",
+ "language": "java",
+ "head": "42bd1f218caf86df139b08d010334e97392af80d",
+ "engine": "d2b9e389752a01970d8e7ababc99c478a103e818",
+ "bot": {
+  "first_parent_commits_5y": 3377,
+  "merges_5y": 72,
+  "bot_merges_5y": 0,
+  "merge_share": 0.021
+ },
+ "files_unit": 264,
+ "files_test": 373
+}
