@@ -126,6 +126,11 @@ evaluates it. Verdicts are summarized here and authoritative in [`HYPOTHESES.md`
 | AG-H6 | E2: `repro` arm's added cost per run below break-even B = $129 / N_reach | gitgalaxy | tc#192 | not evaluable: N_reach not counted; descriptive median delta +$5.21/run | agents/e2-does-running-the-failing-check-s-result.md |
 | AG-H13 | E6: model-free `lane` clears snapshot-only conflicts as a correct clear, 8/8 (vs `worker`) | gitgalaxy | tc#197 | ✓ `lane` 8/8 correct clears (lower bound 0.688); `worker` 7/8 | agents/e6-would-a-mechanical-model-free-lane-result.md |
 | AG-H14 | E6: >30% of conflict-only fix runs (2026-12-18..2027-01-17) conflict only in snapshot paths (census) | gitgalaxy | tc#197 | not yet scored: window open until 2027-01-17, scoring 2027-01-18 | agents/e6-would-a-mechanical-model-free-lane-result.md |
+| AG-H15 | E7: Sonnet cleanup PROVED on >= 8 of 9 runs (cleanup needs no Opus) | gitgalaxy | tc#200 | ○ registered | agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md |
+| AG-H16 | E7: Opus blind PROVED on fewer runs than Sonnet cleanup (>= 2 of 9), or needs more proofs if equal | gitgalaxy | tc#200 | ○ registered | agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md |
+| AG-H17 | E7: Sonnet cleanup cheaper per program than Opus blind (paired sign test, 9 pairs, alpha 0.025) | gitgalaxy | tc#200 | ○ registered | agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md |
+| AG-H18 | E7: Sonnet cleanup needs fewer proofs (median) than Opus blind (sign test, alpha 0.025) | gitgalaxy | tc#200 | ○ registered | agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md |
+| AG-H19 | E7: a proved Sonnet cleanup run closes >= half the det-to-hand-target gap on runtime calls/100 lines (median) | gitgalaxy | tc#200 | ○ registered | agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md |
 
 ------------------------------------------------------------------------
 
@@ -151,6 +156,7 @@ carry a `Register:` line naming its hypothesis ids (see § naming below).
 | tc#46 | E1: does a mechanical tick-side merge clear conflicting PRs cheaper and sooner than a send-back worker? (gitgalaxy#6643) | AG-H1..AG-H4 | open — registered 2026-10-27 |
 | tc#192 | E2: does running the area's CI repro line before the first push cut the send-back rate of a case or harness PR? (gitgalaxy#9179) | AG-H5, AG-H6 | open — registered 2026-11-30 (registration PR #193); result in this PR |
 | tc#197 | E6: does a model-free merge-and-rebless lane clear golden-only conflicts as well as a worker fix run? (gitgalaxy#11308) | AG-H13, AG-H14 | open — registered 2026-12-17 (registration PR #198); AG-H13 resulted in this PR, AG-H14 scores 2027-01-18 |
+| tc#200 | E7: which cell of the 2x2 does the Jobol-to-Java cleanup need? (gitgalaxy#10920) | AG-H15..AG-H19 | open — registered 2026-12-27 |
 
 ------------------------------------------------------------------------
 
@@ -177,6 +183,7 @@ exploratory docs claim no p-values and feed future registrations.
 - `agents/e1-does-a-mechanical-merge-of-origin-result.md` — AG-H1..AG-H4, E1 replay: a mechanical merge of main drops the PR's change (AG-H3 ✗ 2/8, AG-H4 ✓ 4/4); census claims unscored
 - `agents/e2-does-running-the-failing-check-s-result.md` — AG-H5, AG-H6, E2 replay: both not evaluable (1 discordant pair of 6; N_reach not counted); repro arm cost +$0.69 and +26 min per run, R1 5/6 vs 4/6
 - `agents/e6-would-a-mechanical-model-free-lane-result.md` — AG-H13, AG-H14, E6 replay: AG-H13 ✓ (`lane` 8/8 correct clears, bound 0.688; `worker` 7/8); AG-H14 census not yet scored (window closes 2027-01-17)
+- `agents/e7-which-model-and-arm-the-jobol-to-java-cleanup-needs.md` — AG-H15..AG-H19, E7 registration: Sonnet/Opus x cleanup/blind 2x2 on the Jobol-to-Java cleanup; registered, no arm has run
 
 **Exploratory / survey (no verdicts; seed future registrations)**
 - `keyword_pools_explore.md` — pairing-deviation pools → X-H1/X-H2
