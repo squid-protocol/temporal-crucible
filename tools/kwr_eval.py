@@ -22,6 +22,7 @@ import numpy as np
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import kw_eval as K  # noqa: E402
 from _engine import DOCS_DIR  # noqa: E402
+from signal_columns import signal_columns  # noqa: E402
 
 PERMS, SEED, MIN_TOTAL = 2000, 2982, 3
 
@@ -46,8 +47,7 @@ def main() -> int:
     a = ap.parse_args()
     t0 = time.time()
     con = sqlite3.connect(f"file:{a.db}?mode=ro", uri=True)
-    cols = [c[1] for c in con.execute("PRAGMA table_info(function_data)")]
-    sig = [c for c in cols if c not in K.NON_SIGNAL and c not in K.STYLE]
+    sig = signal_columns(con, K.NON_SIGNAL | K.STYLE)
     rows = con.execute(f"SELECT fd.language, f.loc, {', '.join('f.' + c for c in sig)} FROM function_data f "
                        "JOIN file_data fd ON f.file_id = fd.id WHERE f.loc >= 3").fetchall()
     con.close()

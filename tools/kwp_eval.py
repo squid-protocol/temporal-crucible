@@ -6,7 +6,11 @@
 # ==============================================================================
 """KWP-H1..H3 (docs/kwp_hypotheses.md): the crucible keyword grammar on the population DB.
 
-    python tools/kwp_eval.py --pop <master_db_v2.12.0-b64f42bf.db> --crucible <kw_scan db>
+    python tools/kwp_eval.py --pop <master_db_v2.12.0-b64f42bf.db> --crucible <kw_scan db> \
+        --out <new report.md> [--check-published]
+
+`--check-published` exits 1 unless the run reproduces docs/kwp.md's numbers. Use it on the original database after any
+change to this scorer, before scoring a new one.
 """
 from __future__ import annotations
 
@@ -23,10 +27,12 @@ from scipy.stats import binomtest
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import kw_eval as K  # noqa: E402
-from _engine import DOCS_DIR, REPO_ROOT  # noqa: E402
+from _engine import REPO_ROOT  # noqa: E402
 from gr_eval import crucible_grammar, fit_p, oe  # noqa: E402
+from signal_columns import signal_columns  # noqa: E402
 
 SEED, CAP, ALPHA = 2982, 200_000, 0.01 / 3
+PUBLISHED = {"pairs": 32, "functions": 2_889_002, "languages": 22, "H1": "328/420", "H2 r": "0.235", "H3": "169/174"}
 MIN_LANG, MIN_REPOS, MIN_UNIT, UNIT_CAP = 5000, 5, 2000, 50_000
 
 
@@ -34,15 +40,18 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pop", required=True)
     ap.add_argument("--crucible", required=True)
+    ap.add_argument("--out", required=True, type=pathlib.Path, help="report to write; must not exist (docs/kwp.md is the published run)")
+    ap.add_argument("--check-published", action="store_true")
     a = ap.parse_args()
+    if a.out.exists():
+        ap.error(f"{a.out} already exists; reports are never overwritten")
     t0 = time.time()
     w = crucible_grammar(a.crucible)
     pred = {k: np.sign(v) for k, v in w.items()}
     print(f"consensus pairs {len(w)} ({time.time() - t0:.0f}s)", flush=True)
     excl = {l.strip().lower() for l in (REPO_ROOT / "events" / "sources" / "crucible_source_repos_757545ba6fd6.txt").read_text().splitlines() if l.strip()}
     con = sqlite3.connect(f"file:{a.pop}?mode=ro", uri=True)
-    cols = [c[1] for c in con.execute("PRAGMA table_info(function_data)")]
-    sig = [c for c in cols if c not in K.NON_SIGNAL and c not in K.STYLE]
+    sig = signal_columns(con, K.NON_SIGNAL | K.STYLE, require_all=True)
     cur = con.execute(f"SELECT fd.language, fd.repo_name, f.loc, {', '.join('(f.' + c + ' > 0)' for c in sig)} "
                       "FROM function_data f JOIN file_data fd ON f.file_id = fd.id WHERE f.loc >= 3")
     langs, repos, locs, chunks = [], [], [], []
@@ -161,7 +170,8 @@ def main() -> int:
         by_l[c[0]].append(c[3])
         by_p[(c[1], c[2])].append(c[3])
     L = ["# KWP-H1..H3 — the crucible keyword grammar across the population (SCORED)", "",
-         f"- consensus pairs {len(w)}; population functions used (crucible-source repos excluded) {len(lang):,}; languages {len(L_ok)}", "",
+         f"- consensus pairs {len(w)}; population functions used (crucible-source repos excluded) {len(lang):,}; languages {len(L_ok)}",
+         f"- population `{pathlib.Path(a.pop).name}`; crucible `{pathlib.Path(a.crucible).name}`; {len(sig)} frozen signals", "",
          "| claim | result | verdict |", "|---|---|---|",
          f"| **KWP-H1** crucible signs hold pooled | **{agree}/{len(cells)} = {agree / len(cells):.0%}** of language × pair cells; p = {p1:.2g} | **{v1}** |",
          f"| **KWP-H2** shared grammar beyond size | cross-language r **{obs:.3f}** ({npairs} language pairs); shuffle 99.67th {thr:.3f}; size placebo {plm:.3f} | **{v2}** |",
@@ -173,8 +183,14 @@ def main() -> int:
     L += [f"- {x} / {y} ({'+' if pred[(x, y)] > 0 else '−'}): {np.mean(v):.0%} of {len(v)}" for (x, y), v in pr[:10]]
     L += ["- …", *[f"- {x} / {y} ({'+' if pred[(x, y)] > 0 else '−'}): {np.mean(v):.0%} of {len(v)}" for (x, y), v in pr[-6:]]]
     L += ["", f"Runtime {time.time() - t0:.0f}s · seed {SEED}."]
-    (DOCS_DIR / "kwp.md").write_text("\n".join(L) + "\n")
+    a.out.write_text("\n".join(L) + "\n")
     print("\n".join(L))
+    if a.check_published:
+        got = {"pairs": len(w), "functions": len(lang), "languages": len(L_ok), "H1": f"{agree}/{len(cells)}",
+               "H2 r": f"{obs:.3f}", "H3": f"{k3}/{len(uagree)}"}
+        diff = [f"{k}: published {v}, got {got[k]}" for k, v in PUBLISHED.items() if got[k] != v]
+        print("REPRODUCTION FAILED: " + "; ".join(diff) if diff else "REPRODUCTION OK: matches docs/kwp.md")
+        return 1 if diff else 0
     return 0
 
 
