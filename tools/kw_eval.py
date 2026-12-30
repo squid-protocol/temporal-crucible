@@ -24,6 +24,7 @@ from scipy.spatial.distance import squareform
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from _engine import DOCS_DIR  # noqa: E402
+from signal_columns import signal_columns  # noqa: E402
 
 NON_SIGNAL = {"id", "file_id", "parent_class_id", "func_name", "complexity", "loc", "start_line", "args", "usage_status",
               "keyword_density", "func_archetype", "func_z_score", "docstring", "calls_out_to", "calls_out_qualifiers",
@@ -97,8 +98,7 @@ def main() -> int:
     a = ap.parse_args()
     t0 = time.time()
     con = sqlite3.connect(f"file:{a.db}?mode=ro", uri=True)
-    cols = [c[1] for c in con.execute("PRAGMA table_info(function_data)")]
-    sig = [c for c in cols if c not in NON_SIGNAL and c not in STYLE]
+    sig = signal_columns(con, NON_SIGNAL | STYLE)
     rows = con.execute(f"SELECT fd.language, f.loc, {', '.join('f.' + c for c in sig)} FROM function_data f "
                        "JOIN file_data fd ON f.file_id = fd.id WHERE f.loc >= 3").fetchall()
     con.close()

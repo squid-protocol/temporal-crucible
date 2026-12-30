@@ -71,6 +71,9 @@ jobs:
       - name: Unit-test graph_roles.py
         run: python -m unittest tests.test_graph_roles -v
 
+      - name: Unit-test signal_columns.py
+        run: python -m unittest tests.test_signal_columns -v
+
       - name: Run graph_roles.py end-to-end against the fixture
         env:
           EXPOSURE_POOL: /tmp/pool

@@ -30,6 +30,7 @@ import kw_eval as K  # noqa: E402
 from _engine import DOCS_DIR  # noqa: E402
 from chg_eval import REPOS, WINDOW, fix_events, map_fix, mh_boot, mh_point  # noqa: E402
 from nh_eval import DBS, snapshots  # noqa: E402
+from signal_columns import signal_columns  # noqa: E402
 
 SEED, ALPHA, MIN_EV = 2982, 0.01 / 4, 30
 CLS = ("latent", "regression", "other-fix", "extrinsic")
@@ -59,8 +60,7 @@ def oe(X, loc):
 
 def crucible_grammar(db):
     con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
-    cols = [c[1] for c in con.execute("PRAGMA table_info(function_data)")]
-    sig = [c for c in cols if c not in K.NON_SIGNAL and c not in K.STYLE]
+    sig = signal_columns(con, K.NON_SIGNAL | K.STYLE)
     rows = con.execute(f"SELECT fd.language, f.loc, {', '.join('f.' + c for c in sig)} FROM function_data f "
                        "JOIN file_data fd ON f.file_id = fd.id WHERE f.loc >= 3").fetchall()
     con.close()
