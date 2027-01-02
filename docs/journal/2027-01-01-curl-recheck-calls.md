@@ -5,7 +5,7 @@ type: exploratory
 status: scored
 verdict: n/a
 theme: natural-history
-docs: docs/cgr_curl.md; docs/cgt.md; docs/cgn.md; docs/cgk.md; docs/fix_radius_orchestrators.md
+docs: docs/curl_recheck_calls.md; docs/cgt.md; docs/cgn.md; docs/cgk.md; docs/fix_radius_orchestrators.md
 links: temporal-crucible#90; temporal-crucible#92
 takehome: Re-measured on the same 105 curl snapshots with a much more complete call graph, the main call-network results hold (stable hubs, growing centralisation, more later fixes in cyclic and coupled files), also on the stricter v3c fix label; one fix-location cell was lost and one new lead appeared. Same repo and history, so this rules out an engine artefact and is not new evidence.
 ---
