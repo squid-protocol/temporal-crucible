@@ -166,3 +166,27 @@ Details the text left open, fixed here:
 - **Gate 4.** At most half of each matching cell of comparison fixes goes to the fake class, so a comparison remains. The fake class
   can therefore be smaller than the real one, most of all in tcpdump, which has more CVE fixes than comparison fixes.
 - **S4** uses deciles of functions per file. **S7** uses terciles of commits in the 365 days before the fix.
+
+## Gate 3 result (2027-01-01, before any network was built)
+
+548 fixes judged by four runs of one language model (Claude Sonnet), which saw message and diff but not the class. Every answer is in
+`docs/hubsec_label_audit.json`.
+
+| repository | CVE fixes correct | comparison fixes correct | comparison judged "security" | gate (0.70) |
+|---|---|---|---|---|
+| radare2 | 1.00 | 1.00 | 0.16 | pass |
+| tcpdump | 1.00 | 0.84 | 0.32 | pass |
+| PHP | 0.96 | 0.88 | 0.12 | pass |
+| FFmpeg | 0.92 | 0.88 | 0.08 | pass |
+| GPAC | 0.84 | 0.92 | 0.12 | pass |
+| FreeRDP | 0.84 | 0.88 | 0.04 | pass |
+| Vim | 0.80 | 0.96 | 0.08 | pass |
+| libtiff | 0.80 | 0.84 | 0.40 | pass |
+| ImageMagick | **0.64** | 0.96 | 0.28 | **dropped** |
+| libpng | **0.61** | **0.68** | 0.16 | **dropped** |
+| Suricata | **0.52** | 0.72 | 0.04 | **dropped** |
+
+- **Eight repositories go forward.** In libtiff and tcpdump, a third or more of the comparison fixes look like security fixes too,
+  which pulls their odds ratios towards 1.
+- **Power with eight** (same simulation, 150 runs per seed): 15% at an odds ratio of 1.5, 50% at 2.0, 70% at 2.5. False "supported": 2.7%.
+- With 25 fixes per class, a measured 0.80 has a 95% interval of about 0.61 to 0.91, so a pass is not proof of 0.70.
