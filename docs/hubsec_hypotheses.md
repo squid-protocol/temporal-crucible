@@ -228,3 +228,24 @@ A third reviewer read the code against this text without running it on real netw
 together with 32 comparison fixes: 38 of 45 correct (0.84): PHP 22 of 22, FFmpeg 15 of 21, FreeRDP 0 of 1, GPAC 1 of 1. With
 the first sample, FFmpeg is 38 of 46 (0.83). No repository changes gate. Simulated again on the final lists: false "supported" 1.7%
 (300 runs), and 53% power at an odds ratio of 2.0 (150 runs).
+
+## Gates 1, 2 and 4 (2027-01-01, before scoring)
+
+| repository | completeness, lowest snapshot (0.90) | files with an inbound call, median (0.30) | gate |
+|---|---|---|---|
+| FFmpeg | 0.977 | 0.41 | pass |
+| FreeRDP | 0.991 | 0.74 | pass |
+| GPAC | 0.991 | 0.83 | pass |
+| libtiff | 0.967 | 0.37 | pass |
+| PHP | **0.891** | 0.58 | **dropped** |
+| radare2 | 0.901 | 0.55 | pass |
+| tcpdump | 0.940 | 0.86 | pass |
+| Vim | 0.995 | 0.83 | pass |
+
+- **PHP is dropped by the rule as written.** Only its 2024 snapshot fails; the other 20 are at 0.967 or more. 139 of the 147 missing files
+  there are headers, mostly generated ones that the engine skips. The score with PHP is reported as an extra, not as the verdict.
+- **Gate 4 passes:** with the seven remaining repositories, the fake class is "supported" in 1.5% of 200 runs (2.0% with PHP).
+  tcpdump's fake class is small (41 against 137).
+- **Power with seven** (150 runs each): 53% at an odds ratio of 2.0, 72% at 2.5. False "supported": 5.3%, noisier than the
+  earlier runs (8 of 150).
+- **Verdict command:** `hubsec_eval.py score --drop imagemagick,libpng,suricata,php-src`.
