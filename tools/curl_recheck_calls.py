@@ -4,14 +4,14 @@
 # Copyright (c) 2026 Joe Esquibel
 # Licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
 # ==============================================================================
-"""CGR-curl (docs/cgr_curl.md): re-measure the curl part of CGT, CGN and CGK with a newer engine. EXPLORATORY.
+"""Curl re-check (calls) (docs/curl_recheck_calls.md): re-measure the curl part of CGT, CGN and CGK with a newer engine. EXPLORATORY.
 
     PY=<venv with numpy, scipy, networkx>/bin/python; export SFS_SRC=<popan>/structural-fingerprint-scanner/src
-    $PY tools/cgr_curl.py scan  --work W --python <engine venv>/bin/python --engine <gitgalaxy checkout> [--jobs 4]
-    $PY tools/cgr_curl.py build --work W --old-scratch <cgt-study>/scratch
-    $PY tools/cgr_curl.py score --work W --arm A --label raw      # arms A B C D x labels raw v3c; run them in parallel
-    $PY tools/cgr_curl.py cgt3  --work W --old-scratch <cgt-study>/scratch --new-db <scan of scratch/cgt3/curl/src>
-    $PY tools/cgr_curl.py table --work W --out docs/cgr_curl_result.json
+    $PY tools/curl_recheck_calls.py scan  --work W --python <engine venv>/bin/python --engine <gitgalaxy checkout> [--jobs 4]
+    $PY tools/curl_recheck_calls.py build --work W --old-scratch <cgt-study>/scratch
+    $PY tools/curl_recheck_calls.py score --work W --arm A --label raw      # arms A B C D x labels raw v3c; run them in parallel
+    $PY tools/curl_recheck_calls.py cgt3  --work W --old-scratch <cgt-study>/scratch --new-db <scan of scratch/cgt3/curl/src>
+    $PY tools/curl_recheck_calls.py table --work W --out docs/curl_recheck_calls.json
 
 Arms: A = the studies' cached networks (old engine). B = new engine, the studies' own name matching, the same files as A.
 C = new engine, the engine's resolved calls, the same files. D = as C, plus the files the old engine skipped.
