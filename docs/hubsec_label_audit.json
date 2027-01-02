@@ -3286,5 +3286,467 @@
 "class": "other",
 "sha": "4c0e50c88ac49052c61d1f23d5797e5d00384524",
 "judged": "B"
+},
+"N000": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "2326bc5f69c9096cc9fa5a40b07cf5337cf7834e",
+"judged": "S"
+},
+"N001": {
+"repo": "radare2",
+"class": "other",
+"sha": "dabc2bf2d0321142164983470bfc795cd7e4fcbc",
+"judged": "B"
+},
+"N002": {
+"repo": "tcpdump",
+"class": "other",
+"sha": "2ff501f5499085b6c89879ab4522beff3a8f92b5",
+"judged": "B"
+},
+"N003": {
+"repo": "php-src",
+"class": "cve",
+"sha": "dccda88f27a084bcbbb30198ace12b4e7ae961cc",
+"judged": "S"
+},
+"N004": {
+"repo": "php-src",
+"class": "other",
+"sha": "6c131019799eb44511b907d3fa7b35d1c0688b33",
+"judged": "B"
+},
+"N005": {
+"repo": "php-src",
+"class": "cve",
+"sha": "629e4da7cc8b174acdeab84969cbfc606a019b31",
+"judged": "S"
+},
+"N006": {
+"repo": "vim",
+"class": "other",
+"sha": "9f991e84ad2177f94d4223aa570c40dd8a40f8b1",
+"judged": "B"
+},
+"N007": {
+"repo": "php-src",
+"class": "cve",
+"sha": "81406c0c1d45f75fcc7972ed974d2597abb0b9e9",
+"judged": "S"
+},
+"N008": {
+"repo": "php-src",
+"class": "cve",
+"sha": "aa82e99ed8003c01f1ef4f0940e56b85c5b032d4",
+"judged": "S"
+},
+"N009": {
+"repo": "php-src",
+"class": "cve",
+"sha": "0e6fe3a4c96be2d3e88389a5776f878021b4c59f",
+"judged": "S"
+},
+"N010": {
+"repo": "ffmpeg",
+"class": "other",
+"sha": "70c6e8406984d435543fe172dae481c8de491619",
+"judged": "B"
+},
+"N011": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "89f464e9c229006e16f6bb5403c5529fdd0a9edd",
+"judged": "S"
+},
+"N012": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "a7fd1279703683ebb548ef7baa2f1519994496ae",
+"judged": "B"
+},
+"N013": {
+"repo": "freerdp",
+"class": "other",
+"sha": "fb3662c7e265678396a95b6e3a25b2894e5bb8c2",
+"judged": "B"
+},
+"N014": {
+"repo": "php-src",
+"class": "cve",
+"sha": "e5246580a85f031e1a3b8064edbaa55c1643a451",
+"judged": "S"
+},
+"N015": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "19587c9332f5be4f6bc6d7b2b8ef3fd21dfeaa01",
+"judged": "B"
+},
+"N016": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "c20f4fcb74da2d0432c7b54499bb98f48236b904",
+"judged": "S"
+},
+"N017": {
+"repo": "gpac",
+"class": "other",
+"sha": "577a5349d3246b483164d56cb1d3ecd140755e54",
+"judged": "B"
+},
+"N018": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "6f2a3958cfac135c60b509a61a4fd39432d8f9a9",
+"judged": "B"
+},
+"N019": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "47b7c68ae54560e2308bdb6be4fb076c73b93081",
+"judged": "S"
+},
+"N020": {
+"repo": "freerdp",
+"class": "other",
+"sha": "3a76eccf16eea39cc1f7e256bd5e151573fa72ef",
+"judged": "B"
+},
+"N021": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "0c61661a2cbe1b8b284c80ada1c2fdddf4992cad",
+"judged": "B"
+},
+"N022": {
+"repo": "vim",
+"class": "other",
+"sha": "65f4a119de8549d66ef1989a97204d857325a147",
+"judged": "B"
+},
+"N023": {
+"repo": "ffmpeg",
+"class": "other",
+"sha": "5f3dd3e1afc2acb5e088865a38bec1d1f5f1c52a",
+"judged": "B"
+},
+"N024": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "584f396132aa19d21bb1e38ad9a5d428869290cb",
+"judged": "S"
+},
+"N025": {
+"repo": "php-src",
+"class": "cve",
+"sha": "eebcbd5de38a0f1c2876035402cb770e37476519",
+"judged": "S"
+},
+"N026": {
+"repo": "php-src",
+"class": "cve",
+"sha": "95433e8e339dbb6b5d5541473c1661db6ba2c451",
+"judged": "S"
+},
+"N027": {
+"repo": "ffmpeg",
+"class": "other",
+"sha": "433227d45210ef733f8f1f224a8954c16a838bbf",
+"judged": "B"
+},
+"N028": {
+"repo": "php-src",
+"class": "other",
+"sha": "fbb87ace854e362842b0969edece0c0788e4d90e",
+"judged": "N"
+},
+"N029": {
+"repo": "php-src",
+"class": "cve",
+"sha": "eaf4e77190d402ea014207e9a7d5da1a4f3727ba",
+"judged": "S"
+},
+"N030": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "373c1c9b691fd4c6831b3a114a006b639304c2af",
+"judged": "B"
+},
+"N031": {
+"repo": "ffmpeg",
+"class": "other",
+"sha": "964f07f68e1cc4e2d585615e2b1a1fade269afb0",
+"judged": "B"
+},
+"N032": {
+"repo": "libtiff",
+"class": "other",
+"sha": "4199a92ce794bcf8687eb737a10af26b3bf29027",
+"judged": "N"
+},
+"N033": {
+"repo": "php-src",
+"class": "cve",
+"sha": "6297a117d77fa3a0df2e21ca926a92c231819cd5",
+"judged": "S"
+},
+"N034": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "0aada30510d809bccfd539a90ea37b61188f2cb4",
+"judged": "S"
+},
+"N035": {
+"repo": "libtiff",
+"class": "other",
+"sha": "548b403d1017d93b1063ad78a7ae915ba6e0f30b",
+"judged": "B"
+},
+"N036": {
+"repo": "gpac",
+"class": "other",
+"sha": "9a79be3f647d2acbf570ef1b9bcdfb6c5102b4df",
+"judged": "N"
+},
+"N037": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "757248ea3cd917a7755cb15f817a9b1f15578718",
+"judged": "S"
+},
+"N038": {
+"repo": "libtiff",
+"class": "other",
+"sha": "98fc7e047aaca87d27eb06dc958ee28ab686056b",
+"judged": "B"
+},
+"N039": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "ce5274c1385d55892a692998923802023526b765",
+"judged": "S"
+},
+"N040": {
+"repo": "php-src",
+"class": "cve",
+"sha": "cab1c3b3708eead315e033359d07049b23b147a3",
+"judged": "S"
+},
+"N041": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "35eeff30caf34df835206f1c12bcf4b7c2bd6758",
+"judged": "S"
+},
+"N042": {
+"repo": "vim",
+"class": "other",
+"sha": "4563673879188150738f5fb20539ce8bbf1dbc03",
+"judged": "B"
+},
+"N043": {
+"repo": "php-src",
+"class": "cve",
+"sha": "1e9b175204e3286d64dfd6c9f09151c31b5e099a",
+"judged": "S"
+},
+"N044": {
+"repo": "radare2",
+"class": "other",
+"sha": "f5ec70a8f1604e5ee8bc2ccf08cc966ee7eed15a",
+"judged": "B"
+},
+"N045": {
+"repo": "freerdp",
+"class": "other",
+"sha": "27281782111eb5c84cc6878422277ed0e6ca12d9",
+"judged": "B"
+},
+"N046": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "8f4c3e4b92212d98f5b9ca2dee13e076effe9589",
+"judged": "S"
+},
+"N047": {
+"repo": "gpac",
+"class": "other",
+"sha": "7b09d52a7f4b6ba78e60a7f7822dce7da03b0f34",
+"judged": "N"
+},
+"N048": {
+"repo": "php-src",
+"class": "cve",
+"sha": "b061fa909de77085d3822a89ab901b934d0362c4",
+"judged": "S"
+},
+"N049": {
+"repo": "php-src",
+"class": "other",
+"sha": "50fca7a02a6dff553b0b8cfbb8bfba39c88fb6ae",
+"judged": "B"
+},
+"N050": {
+"repo": "php-src",
+"class": "cve",
+"sha": "6e25966544fb1d2f3d7596e060ce9c9269bbdcf8",
+"judged": "S"
+},
+"N051": {
+"repo": "freerdp",
+"class": "cve",
+"sha": "58dc36b3c883fd460199cedb6d30e58eba58298c",
+"judged": "B"
+},
+"N052": {
+"repo": "tcpdump",
+"class": "other",
+"sha": "9c965fd16f876115497ca68eefd9418a68773635",
+"judged": "S"
+},
+"N053": {
+"repo": "radare2",
+"class": "other",
+"sha": "b352ceb935cada33ea8a3e45a6f3b12143577dbb",
+"judged": "S"
+},
+"N054": {
+"repo": "php-src",
+"class": "cve",
+"sha": "082aecfc3a753ad03be82cf14f03ac065723ec92",
+"judged": "S"
+},
+"N055": {
+"repo": "php-src",
+"class": "cve",
+"sha": "2aae60461c2ff7b7fbcdd194c789ac841d0747d7",
+"judged": "S"
+},
+"N056": {
+"repo": "freerdp",
+"class": "other",
+"sha": "f870325e059ade28637da819f487bf5000fd02c1",
+"judged": "B"
+},
+"N057": {
+"repo": "php-src",
+"class": "cve",
+"sha": "3798eb6fd5dddb211b01d41495072fd9858d4e32",
+"judged": "S"
+},
+"N058": {
+"repo": "php-src",
+"class": "cve",
+"sha": "e5bfea64c81ae34816479bb05d17cdffe45adddb",
+"judged": "S"
+},
+"N059": {
+"repo": "php-src",
+"class": "cve",
+"sha": "73cabfedf519298e1a11192699f44d53c529315e",
+"judged": "S"
+},
+"N060": {
+"repo": "php-src",
+"class": "cve",
+"sha": "0218acb7e756a469099c4ccfb22bce6c2bd1ef87",
+"judged": "S"
+},
+"N061": {
+"repo": "php-src",
+"class": "cve",
+"sha": "89637c6b41b510c20d262c17483f582f115c66d6",
+"judged": "S"
+},
+"N062": {
+"repo": "tcpdump",
+"class": "other",
+"sha": "eb02553274bb47328d4c6f70ccccc04cf511624f",
+"judged": "B"
+},
+"N063": {
+"repo": "gpac",
+"class": "cve",
+"sha": "4bbb6e5f7cb827e56f32b2f7a5918b0b8e395eb8",
+"judged": "S"
+},
+"N064": {
+"repo": "vim",
+"class": "other",
+"sha": "d41babef89a50cdf165f15bc1834c0a4e89ffff8",
+"judged": "B"
+},
+"N065": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "8a3221cc67a516dfc1700bdae3566ec52c7ee823",
+"judged": "S"
+},
+"N066": {
+"repo": "tcpdump",
+"class": "other",
+"sha": "c511f4c3be6273b25b0d1802eee2ede3d69b2398",
+"judged": "S"
+},
+"N067": {
+"repo": "php-src",
+"class": "other",
+"sha": "fd545f4f44ff44bba9f75ae3f044dc2ba9c61083",
+"judged": "S"
+},
+"N068": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "ad3b6fa7d83db7de951ed891649af93a47e74be5",
+"judged": "S"
+},
+"N069": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "673fce6d40d9a594fb7a0ea17d296b7d3d9ea856",
+"judged": "B"
+},
+"N070": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "7ec9c5ce8a753175244da971fed9f1e25aef7971",
+"judged": "S"
+},
+"N071": {
+"repo": "gpac",
+"class": "other",
+"sha": "8ddcb6a69bcf5e24a41d06f2c2b77b6cdbfe3e65",
+"judged": "B"
+},
+"N072": {
+"repo": "radare2",
+"class": "other",
+"sha": "b824d2e0421bd61bb290d5c1b88c3ccd41235baa",
+"judged": "B"
+},
+"N073": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "03d83ba34b2070878909eae18dfac0f519503777",
+"judged": "S"
+},
+"N074": {
+"repo": "php-src",
+"class": "cve",
+"sha": "d650063a0457aec56364e4005a636dc6c401f9cd",
+"judged": "S"
+},
+"N075": {
+"repo": "ffmpeg",
+"class": "cve",
+"sha": "d6f293353c94c7ce200f6e0975ae3de49787f91f",
+"judged": "S"
+},
+"N076": {
+"repo": "libtiff",
+"class": "other",
+"sha": "d1e3b382f1ea32a6192e4a67100f5702d87a001d",
+"judged": "B"
 }
 }

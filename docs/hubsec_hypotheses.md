@@ -223,3 +223,8 @@ A third reviewer read the code against this text without running it on real netw
 - **Gate 4 has limits.** It matches on component, size and breadth, so it cannot show confounding by anything else.
 - **Gate 3 stands** for the three dropped repositories. The CVE fixes added here are judged blind in the same way, and the
   result is added before scoring.
+
+**Added labels, judged blind (2027-01-01, before any network was built).** 45 of the 51 CVE fixes added by Amendment 3 were judged
+together with 32 comparison fixes: 38 of 45 correct (0.84): PHP 22 of 22, FFmpeg 15 of 21, FreeRDP 0 of 1, GPAC 1 of 1. With
+the first sample, FFmpeg is 38 of 46 (0.83). No repository changes gate. Simulated again on the final lists: false "supported" 1.7%
+(300 runs), and 53% power at an odds ratio of 2.0 (150 runs).
