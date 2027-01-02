@@ -1,9 +1,9 @@
-# CGR-curl: do the curl call-network results survive a much better call graph?
+# Curl re-check (calls): do the curl call-network results survive a much better call graph?
 
 **Type:** exploratory (a re-measurement; no registered claim and no new verdict)
 **Repeats:** the curl part of CGT (`docs/cgt.md`), CGN (`docs/cgn.md`) and CGK (`docs/cgk.md`), plus the curl row of
 `docs/fix_radius_orchestrators.md`
-**Tool:** `tools/cgr_curl.py`   **Numbers:** `docs/cgr_curl_result.json`
+**Tool:** `tools/curl_recheck_calls.py`   **Numbers:** `docs/curl_recheck_calls.json`
 **Data:** the same 105 quarterly curl snapshots (`walks/curl_quarterly.json`, 1999-12 to 2025-12), the same fix events
 **Engine:** gitgalaxy `9c3dd92235` (v2.14.3 plus two commits), against the studies' cached networks from the older engine
 
@@ -126,5 +126,5 @@ trait cannot be pinned on the call graph.
 
 ## Reproducing
 
-`python tools/cgr_curl.py --help` lists the steps. The scans and merged database (about 0.9 GB) are kept beside the
+`python tools/curl_recheck_calls.py --help` lists the steps. The scans and merged database (about 0.9 GB) are kept beside the
 original CGT caches in `cgt-study/cgr-curl/`, not in git.
