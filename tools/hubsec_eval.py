@@ -4,7 +4,7 @@
 # Copyright (c) 2026 Joe Esquibel
 """HUBSEC (docs/hubsec_hypotheses.md): scan the snapshots, build the call networks, check the gates, score HUBSEC-H1.
 
-    PY=<venv with numpy>/bin/python; W=<work dir holding fixes.json from tools/hubsec_units.py>
+    PY=<venv with numpy>/bin/python; export SFS_SRC=<structural-fingerprint-scanner>/src; W=<work dir holding fixes.json from tools/hubsec_units.py>
     $PY tools/hubsec_eval.py scan  --work W --pool <clones> --python <engine venv>/bin/python --engine <gitgalaxy checkout> [--jobs 4]
     $PY tools/hubsec_eval.py build --work W --pool <clones>      # networks -> W/nets.json; prints gates 1 and 2
     $PY tools/hubsec_eval.py control --work W [--drop repo,..]   # gate 4; reads no real CVE label against a hub
@@ -40,15 +40,13 @@ def git(repo, *a, **k):
     return subprocess.run(["git", "-C", str(repo), *a], capture_output=True, check=True, **k).stdout
 
 
-def snapshot(pool, repo, head, half):
-    """Last first-parent commit before the half-year starts."""
-    start = f"{half[:4]}-{'01' if half.endswith('H1') else '07'}-01T00:00:00Z"
-    return git(pool / repo, "rev-list", "-1", "--first-parent", f"--before={start}", head, text=True).strip()
+def dropped(a):
+    return set(filter(None, (a.drop or "").split(",")))
 
 
 def jobs(a):
     fx = json.loads((a.work / "fixes.json").read_text())
-    return {(r, h): snapshot(a.pool, r, d["head"], h) for r, d in fx.items() for h in d["halves"]}
+    return {(r, h): U.snapshot(a.pool, r, d["head"], h) for r, d in fx.items() if r not in dropped(a) for h in d["halves"]}
 
 
 def scan(a) -> int:
@@ -141,7 +139,7 @@ def build(a) -> int:
 def load(a, hub="hub", size="size", more=False):
     """Fixes joined to their snapshot: {repo: {"files": [...], "commits": [...]}} plus a hub flag per (snapshot, file)."""
     fx, nets = json.loads((a.work / "fixes.json").read_text()), json.loads((a.work / "nets.json").read_text())
-    drop = set(filter(None, (a.drop or "").split(",")))
+    drop = dropped(a)
     data, flags, lost = {}, {}, {}
     for r, d in fx.items():
         if r in drop:
@@ -165,7 +163,7 @@ def load(a, hub="hub", size="size", more=False):
                 k.append(idx[key])
                 rec.append(recent)
             if k:
-                commits.append([e["sec"], e["cluster"], e["period"], k, rec])
+                commits.append([e["sec"], e["cluster"], e["period"], k, rec, len(e["files"])])
         data[r], flags[r] = {"files": files, "commits": commits}, np.array(flag, bool)
         lost[r] = {"cve": n[1][0] / max(1, n[1][1]), "other": n[0][0] / max(1, n[0][1])}
     return data, flags, lost
@@ -197,8 +195,8 @@ def control(a) -> int:
         size = np.array([f[1] for f in d["files"]], float)
         q = P.quintile(size, size[P.units(d)["f"]])
         def kind(c, d=d, q=q):
-            big = max(c[3], key=lambda i: d["files"][i][1])
-            return d["files"][big][2], int(q[big]), 0 if len(c[3]) == 1 else 1 if len(c[3]) <= 3 else 2
+            big = max(c[3], key=lambda j: d["files"][j][1])
+            return d["files"][big][2], int(q[big]), P.breadth(c[5])
         oth = [c for c in d["commits"] if not c[0]]
         cells = collections.defaultdict(list)
         for i, c in enumerate(oth):
@@ -212,8 +210,10 @@ def control(a) -> int:
                 pick |= set(rng.choice(cells[k], min(n, len(cells[k]) // 2), replace=False).tolist()) if len(cells[k]) > 1 else set()
             fake[r] = {"files": files, "commits": [[int(i in pick), *c[1:]] for i, c in enumerate(oth)]}
         res[run(fake, flags, rng)[0]["verdict"]] += 1
+        sizes = {r: [sum(c[0] for c in d["commits"]), sum(plan[r][3].values())] for r, d in fake.items()}
     out = {k: n / a.reps for k, n in res.items()}
-    print(json.dumps({"reps": a.reps, **out, "gate": "pass" if out.get("supported", 0) <= 0.05 else "FAIL"}))
+    ok = out.get("supported", 0) <= 0.05 and out.get("not evaluable", 0) <= 0.10
+    print(json.dumps({"reps": a.reps, **out, "fake_vs_real_class_size": sizes, "gate": "pass" if ok else "FAIL"}))
     return 0
 
 
@@ -237,6 +237,8 @@ def score(a) -> int:
                   "leave_one_out": {r: float(np.exp(x)) for r, x in res["leave_one_out"].items()}}
         return o | {"per_repo": per}
 
+    if a.out is None or not a.out.parent.is_dir():
+        raise SystemExit("--out must name a file in an existing directory")
     new = lambda: np.random.default_rng(2982)
     data, flags, lost = load(a)
     out = {"dropped_repos": a.drop or "", "units_without_functions": lost, "H1": show(*run(data, flags, new()))}

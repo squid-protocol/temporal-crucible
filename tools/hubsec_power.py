@@ -32,14 +32,19 @@ def quintile(x, ref):
     return np.searchsorted(np.quantile(ref, np.arange(1, NQ) / NQ), x, side="right")
 
 
+def breadth(n):
+    return 0 if n == 1 else 1 if n <= 3 else 2
+
+
 def units(repo):
     """One row per fix x file; each commit carries total weight 1."""
     f, c, sec, per, br, w, rec = [], [], [], [], [], [], []
-    for i, (s, _, p, fs, *recent) in enumerate(repo["commits"]):
-        rec += recent[0] if recent else []
+    for i, (s, _, p, fs, *more) in enumerate(repo["commits"]):  # more: [recent commits per file, files in the fix]
+        rec += more[0] if more else []
+        n = more[1] if more else len(fs)
         for x in fs:
             f.append(x), c.append(i), sec.append(bool(s)), per.append(p), w.append(1 / len(fs))
-            br.append(0 if len(fs) == 1 else 1 if len(fs) <= 3 else 2)
+            br.append(breadth(n))
     f = np.array(f)
     size = np.array([r[1] for r in repo["files"]], float)[f]
     comp = np.array([COMPONENTS.index(r[2]) for r in repo["files"]])[f]

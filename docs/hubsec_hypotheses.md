@@ -28,6 +28,8 @@ New here: fix against fix instead of vulnerable against clean, and hubs at funct
 
 ## Data
 
+> Counts below are as first registered. Amendment 3 corrects them, and gate 3 later dropped ImageMagick, libpng and Suricata.
+
 | repository | CVE fixes | comparison fixes | half-years |
 |---|---|---|---|
 | FFmpeg | 263 | 5,049 | 22 |
@@ -190,3 +192,34 @@ Details the text left open, fixed here:
   which pulls their odds ratios towards 1.
 - **Power with eight** (same simulation, 150 runs per seed): 15% at an odds ratio of 1.5, 50% at 2.0, 70% at 2.5. False "supported": 2.7%.
 - With 25 fixes per class, a measured 0.80 has a 95% interval of about 0.61 to 0.91, so a pass is not proof of 0.70.
+
+## Amendment 3 (2027-01-01, after the code review, before any network was built)
+
+A third reviewer read the code against this text without running it on real networks. The statistic was right. The fix lists were not.
+
+| problem | change |
+|---|---|
+| CVE links in gitweb, pull-request and short-id form were missed, which left 39 CVE-linked fixes in the comparison class | these links are read; short ids are resolved inside the project's own clone |
+| A few release and import commits still counted as CVE fixes (7 in GPAC) | their wording is added to the release rule |
+| PHP carries one patch to several branches: about 1,700 copies, some in both classes | one commit per patch, the earliest; a comparison fix that matches a CVE fix by patch, or by subject and files, is dropped |
+| Breadth was counted after files were dropped | counted from the fix itself, as the text says |
+| 5 radare2 fixes were already in their own snapshot (wrong commit dates) | any fix that is an ancestor of its snapshot is dropped |
+| Some bundled libraries were still counted (PHP `ext/date/lib`, `ext/zip/lib`; GPAC quickjs) | excluded |
+| Gate 4 could pass if nothing was evaluable | at most 10% of its runs may be "not evaluable" |
+
+| repository | CVE fixes | comparison fixes | half-years |
+|---|---|---|---|
+| FFmpeg | 285 | 5,348 | 23 |
+| Vim | 227 | 1,228 | 17 |
+| GPAC | 199 | 3,763 | 17 |
+| tcpdump | 139 | 96 | 6 |
+| radare2 | 125 | 7,280 | 17 |
+| FreeRDP | 108 | 2,029 | 9 |
+| PHP | 99 | 9,353 | 21 |
+| libtiff | 59 | 366 | 26 |
+
+- **Gate 1** uses each repository's lowest snapshot. **Gate 2** uses the median over snapshots of files with a function called from
+  another file / files with a function.
+- **Gate 4 has limits.** It matches on component, size and breadth, so it cannot show confounding by anything else.
+- **Gate 3 stands** for the three dropped repositories. The CVE fixes added here are judged blind in the same way, and the
+  result is added before scoring.
