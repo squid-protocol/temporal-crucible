@@ -11,6 +11,7 @@ The comparison fixes come from tools/xc_harvest.py (--exts .c,.h,.cc,.cpp,.hh,.h
 from __future__ import annotations
 
 import argparse
+import bisect
 import collections
 import json
 import re
@@ -33,9 +34,9 @@ UPSTREAM = {'ffmpeg': ('ffmpeg',),
 SRC = (".c", ".h", ".cc", ".cpp", ".hh", ".hpp")
 # Tests, examples, docs and bundled third-party code. vim's src/version.c is stamped by every patch.
 OUT = re.compile(
-    '(^|/)(tests?|testsuite|testdata|testdir|unittests?|fuzz\\w*|oss-fuzz|examples?|samples?|docs?|contrib|third[-_]?party|3rdparty|vendor|subprojects|deps|shlr|extra_lib|libvterm|xdiff|oniguruma|libmagic|libsqlite|pcrelib|pcre2lib|libgd|libmbfl|libxmlrpc|libbcmath|lexbor|libbzip2|libzip/lib|sqlite3?/libsqlite)(/|$)|^src/version\\.c$', re.I)  # noqa: E501
-RELEASE = re.compile('^\\W*(release|prepare|bump|version|changelog|import|merge|sync|update to|post release)\\b|\\breleased?\\b\\s*\\.?$|^\\S*\\s*v?\\d+(\\.\\d+)+\\S*$', re.I)  # noqa: E501
-SEC_WORD = re.compile('CVE-|GHSA-|oss-?fuzz|clusterfuzz|\\bsecurity\\b|\\bvulnerab|OSV-', re.I)
+    '(^|/)(tests?|testsuite|testdata|testdir|unittests?|fuzz\\w*|oss-fuzz|examples?|samples?|docs?|contrib|third[-_]?party|3rdparty|vendor|subprojects|deps|shlr|extra_lib|libvterm|xdiff|oniguruma|libmagic|libsqlite|pcrelib|pcre2lib|libgd|libmbfl|libxmlrpc|libbcmath|lexbor|libbzip2|libzip/lib|sqlite3?/libsqlite)(/|$)|^src/version\\.c$', re.IGNORECASE)
+RELEASE = re.compile('^\\W*(release|prepare|bump|version|changelog|import|merge|sync|update to|post release)\\b|\\breleased?\\b\\s*\\.?$|^\\S*\\s*v?\\d+(\\.\\d+)+\\S*$', re.IGNORECASE)
+SEC_WORD = re.compile('CVE-|GHSA-|oss-?fuzz|clusterfuzz|\\bsecurity\\b|\\bvulnerab|OSV-', re.IGNORECASE)
 # Component of a file, from its path alone. Headers first, then the first match, else "core".
 COMPONENT = {'ffmpeg': [('plugin', '^lib(avcodec|avformat|avfilter|avdevice)/'),
             ('frontend', '^(fftools|tools|compat|ff\\w+(_\\w+)?\\.c|cmdutils)')],
@@ -102,29 +103,36 @@ def main() -> int:
                     ids[s] |= c
         head = json.loads((a.events / f"{r}_xc2.json").read_text())["head"]
         log = subprocess.run(["git", "-C", str(a.pool / r), "-c", "core.quotepath=off", "log", "--no-merges", "--name-only",
-                              "--format=%x01%H%x02%ct%x02%s%x02%B%x03", head], capture_output=True, text=True, errors="replace").stdout
-        sec, worded = [], set()
+                              "--format=%x01%H%x02%ct%x02%s%x02%B%x03", head], capture_output=True, text=True, errors="replace", check=True).stdout
+        sec, worded, touch = [], set(), collections.defaultdict(list)
         for b in log.split("\x01")[1:]:
             h, fs = b.split("\x03", 1)
             s, ct, subj, body = h.split("\x02", 3)
             fs = [f for f in fs.split("\n") if f.endswith(SRC) and not OUT.search(f)]
+            for f in fs:
+                touch[f].append(int(ct))
             if SEC_WORD.search(body):
                 worded.add(s)
             c = ids.get(s, set()) | set(re.findall(r"CVE-\d{4}-\d{4,}", subj))
             if c and 1 <= len(fs) <= 50 and not RELEASE.search(subj):
                 sec.append({"sha": s, "sec": 1, "cluster": "|".join(sorted(c)), "ct": int(ct), "files": fs, "subject": subj})
+        for x in touch.values():
+            x.sort()
         sha = {e["sha"] for e in sec}
         halves = {half(e["ct"]) for e in sec}
         mid = sorted(e["ct"] for e in sec)[len(sec) // 2]
-        other = []
+        other, more = [], []
         for e in json.loads((a.events / f"{r}_xc2.json").read_text())["events"]:
             fs = [f for f in e["c_files"] if not OUT.search(f)]
-            if (e["class"] == "other-fix" and fs and e["sha"] not in sha and half(e["ct"]) in halves
+            if (e["class"] in ("other-fix", "regression", "extrinsic") and fs and e["sha"] not in sha and half(e["ct"]) in halves
                     and e["sha"] not in named and e["sha"] not in worded):
-                other.append({"sha": e["sha"], "sec": 0, "cluster": e["sha"], "ct": e["ct"], "files": fs, "subject": e["subject"]})
-        for e in sec + other:
+                (other if e["class"] == "other-fix" else more).append({"sha": e["sha"], "sec": 0, "cluster": e["sha"], "ct": e["ct"], "files": fs, "subject": e["subject"]})
+        for e in sec + other + more:
             e["period"], e["half"] = int(e["ct"] > mid), half(e["ct"])
-        out[r] = {"head": head, "halves": sorted(halves), "fixes": sec + other}
+            # S7: commits to each file in the 365 days before the fix
+            e["recent"] = [bisect.bisect_left(touch[f], e["ct"]) - bisect.bisect_left(touch[f], e["ct"] - 365 * 86400)
+                           for f in e["files"]]
+        out[r] = {"head": head, "halves": sorted(halves), "fixes": sec + other, "more": more}
         print(f"{r}: {len(sec)} security fixes, {len(other)} other fixes, {len(halves)} half-years")
     a.out.write_text(json.dumps(out))
     print("snapshots", sum(len(x["halves"]) for x in out.values()))

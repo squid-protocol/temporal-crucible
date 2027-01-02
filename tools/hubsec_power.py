@@ -15,10 +15,12 @@ from __future__ import annotations
 
 import argparse
 import json
+from pathlib import Path
 
 import numpy as np
 
 NQ, BOOT = 5, 200
+THIRD = "breadth"  # S7 sets "recent": tercile of commits to the file in the previous year
 COMPONENTS = ("core", "plugin", "frontend", "header")
 # Share of files hosting a hub by size quintile (curl, docs/curl_recheck_calls.md) and an assumed component multiplier.
 HUB_BY_SIZE = np.array([0.010, 0.045, 0.071, 0.064, 0.051])
@@ -32,14 +34,17 @@ def quintile(x, ref):
 
 def units(repo):
     """One row per fix x file; each commit carries total weight 1."""
-    f, c, sec, per, br, w = [], [], [], [], [], []
-    for i, (s, _, p, fs) in enumerate(repo["commits"]):
+    f, c, sec, per, br, w, rec = [], [], [], [], [], [], []
+    for i, (s, _, p, fs, *recent) in enumerate(repo["commits"]):
+        rec += recent[0] if recent else []
         for x in fs:
             f.append(x), c.append(i), sec.append(bool(s)), per.append(p), w.append(1 / len(fs))
             br.append(0 if len(fs) == 1 else 1 if len(fs) <= 3 else 2)
     f = np.array(f)
     size = np.array([r[1] for r in repo["files"]], float)[f]
     comp = np.array([COMPONENTS.index(r[2]) for r in repo["files"]])[f]
+    if THIRD == "recent":
+        br = np.searchsorted(np.quantile(rec, [1 / 3, 2 / 3]), rec, side="right")
     key = ((comp * NQ + quintile(size, size)) * 3 + np.array(br)) * 2 + np.array(per)
     _, key = np.unique(key, return_inverse=True)
     _, clu = np.unique([repo["commits"][i][1] for i in c], return_inverse=True)
@@ -67,13 +72,13 @@ def parts(u, hub, rng, boot=BOOT):
     both = (t[:, 0] + t[:, 2] > 0) & (t[:, 1] + t[:, 3] > 0) & (t[:, 0] + t[:, 1] > 0) & (t[:, 2] + t[:, 3] > 0)
     expected = ((t[:, 0] + t[:, 1]) * (t[:, 0] + t[:, 2]) / np.where(n > 0, n, 1))[both].sum()
     res = []
-    for by in (u["f"], u["clu"]):
+    for by in (u.get("f_boot", u["f"]), u["clu"]):
         m = table(u, hub, by)
         m = m[:, np.tile(both, (4, 1)).T.ravel()]
         draws = rng.multinomial(len(m), np.full(len(m), 1 / len(m)), boot) @ m
         res.append(nd(draws.reshape(boot, -1, 4)))
     return {"nd": nd(t), "boot": np.stack(res), "expected": float(expected),
-            "hub_files": int(len(np.unique(u["f"][hub[u["f"]]])))}
+            "hub_files": len(np.unique(u["f"][hub[u["f"]]]))}
 
 
 def decide(ps):
@@ -82,7 +87,7 @@ def decide(ps):
     exp = sum(p["expected"] for p in ps.values())
     if len(used) < 5 or exp < 15:
         return {"verdict": "not evaluable", "expected": exp, "repos": len(used)}
-    lo = lambda nd: np.log(nd[..., 0] / nd[..., 1])  # noqa: E731
+    lo = lambda nd: np.log(nd[..., 0] / nd[..., 1])
     with np.errstate(all="ignore"):
         est = float(lo(sum(p["nd"] for p in ps.values())))
         b = lo(sum(p["boot"] for p in ps.values()))
@@ -105,7 +110,7 @@ def main() -> int:
     ap.add_argument("--logor", type=float, default=0.0)
     ap.add_argument("--seed", type=int, default=1)
     a = ap.parse_args()
-    data = json.loads(open(a.units).read())
+    data = json.loads(Path(a.units).read_text())
     rng = np.random.default_rng(a.seed)
     base = {r: units(d) for r, d in data.items()}
     res = []

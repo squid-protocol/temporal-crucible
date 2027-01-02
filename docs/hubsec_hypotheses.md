@@ -153,3 +153,16 @@ Two independent reviewers read the draft; neither saw the other's work. Neither 
 - **Not adopted:** hand-judging every CVE fix (B); gate 3 samples 25 per repository. Permutation p-value and Hartung-Knapp intervals
   (B): reviewer A's simulation and ours show acceptable false alarms without them.
 - **Correction:** the draft listed libxml2 among the CGK-F1 repositories. They were the five named at the top of this file.
+
+## Amendment 2 (2027-01-01, while scans ran; no network built, no label judged)
+
+Details the text left open, fixed here:
+
+- **Gate 3 rule.** Judges see the message and the start of the diff, not the class. They answer: security (fixes a flaw hostile input or
+  a hostile user could exploit), bug (fixes any other defect), or neither. A CVE fix is correct if "security". A comparison fix
+  is correct if "bug" or "security". The share of comparison fixes judged "security" is reported: they blur the contrast and pull
+  the odds ratio towards 1. "Unclear" counts as incorrect.
+- **Scan input.** Only C and C++ sources are extracted from each snapshot.
+- **Gate 4.** At most half of each matching cell of comparison fixes goes to the fake class, so a comparison remains. The fake class
+  can therefore be smaller than the real one, most of all in tcpdump, which has more CVE fixes than comparison fixes.
+- **S4** uses deciles of functions per file. **S7** uses terciles of commits in the 365 days before the fix.
