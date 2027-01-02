@@ -199,6 +199,7 @@ exploratory docs claim no p-values and feed future registrations.
 - `agent_selfscan_ab_explore.md` — the gitgalaxy#4479 self-scan DB A/B (agent cost and fix quality, 5 pairs), logged with the rubric's gaps → AG-H1..H3 proposed (quality-first historical replay)
 - `fix_radius_orchestrators.md` — call-graph position vs fix history, 30 repos in C / Go / Java (fan-out and orchestrators, betweenness and PageRank vs size, fan-in, the fix radius against repo-wide and directory-matched nulls); informal pre-registration, unaudited keyword label, any-commit control; scripts in `tools/fixgraph/`; gitgalaxy#8955-#8958
 - `cgr_curl.md` — the curl part of CGT, CGN, CGK and the orchestrator study re-measured with a newer engine (same snapshots, both fix labels); exploratory, no verdict moves; script `tools/cgr_curl.py`
+- `hubsec_hypotheses.md` — registration: do CVE fixes land in hub-hosting files in 11 unseen C and C++ projects? scripts `tools/hubsec_units.py`, `tools/hubsec_power.py`
 
 ------------------------------------------------------------------------
 
