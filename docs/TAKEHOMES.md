@@ -105,6 +105,7 @@ The register of record is [`HYPOTHESES.md`](HYPOTHESES.md). If anything here dis
 
 ### How code lives: natural history and regimes
 
+- **Re-measured on the same 105 curl snapshots with a much more complete call graph, the main call-network results hold (stable hubs, growing centralisation, more later fixes in cyclic and coupled files), also on the stricter v3c fix label; one fix-location cell was lost and one new lead appeared. Same repo and history, so this rules out an engine artefact and is not new evidence.** — exploratory, 2027-01-01 · [journal](journal/2027-01-01-cgr-curl-new-engine.md)
 - **One sentence a newcomer can quote. Write it once the study is scored; keep it honest about evidence level.** — pending, 2026-11-08 · [journal](journal/2026-11-08-software-network-laws-many-labs.md)
 - **Call networks are static most quarters and change in jumps, but the jumps mostly track code volume; CVE fixes rewire calls more than other fixes (extrinsic fixes least), and rewired files attract more later fixes beyond churn and partly beyond size.** — mixed, 2026-11-08 · [journal](journal/2026-11-08-call-networks-over-time.md)
 - **Hubs are a stable skeleton that grows rich-get-richer; networks centralise and drift toward more cross-file wiring rather than optimising; files in call cycles or with heavy coupling get more later fixes beyond size, churn and their own fix history.** — mixed, 2026-11-08 · [journal](journal/2026-11-08-call-network-shape.md)
