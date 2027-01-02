@@ -1,0 +1,536 @@
+{
+ "old-life": {
+  "functions": 8477,
+  "median_life_years": 8.010842744695415,
+  "alive_5y": 0.6468475662725479,
+  "alive_10y": 0.44230357282631627,
+  "LIFE-H1 young/old death": [
+   1.912294706050557,
+   1.3992201631134407,
+   2.8068003103688297
+  ],
+  "LIFE-H2 old/young change": [
+   0.6979419372842259,
+   0.6114713893006133,
+   0.8074457978599924
+  ],
+  "LIFE-H3 archetype kept": [
+   0.8950247000705717,
+   0.8770421802159722,
+   0.9088447567378033
+  ]
+ },
+ "old-sig": {
+  "SIG-H2 top-10% share of drift": 0.7503861772278271,
+  "total_drift": 0.025239875547399548,
+  "SIG-H3 median 1y cosine": 0.9999509661580369,
+  "files_below_0.9": 0.0068246939307111225,
+  "median_jsd_5y_apart": 0.0067197405223583615,
+  "families": 22,
+  "mix_last": {
+   "fam_cleanup": 0.0022,
+   "fam_concurrency": 0.0004,
+   "fam_connectivity": 0.0555,
+   "fam_credential": 0.0002,
+   "fam_crypto": 0.0,
+   "fam_danger": 0.0093,
+   "fam_dead_code": 0.0195,
+   "fam_debt": 0.0031,
+   "fam_docs": 0.0201,
+   "fam_events": 0.0051,
+   "fam_guards": 0.1892,
+   "fam_io": 0.0028,
+   "fam_ipc": 0.0033,
+   "fam_memory": 0.0376,
+   "fam_ml_ai": 0.0008,
+   "fam_mutation": 0.6476,
+   "fam_regex": 0.0,
+   "fam_serialization": 0.0,
+   "fam_tests": 0.0001,
+   "fam_threat": 0.0013,
+   "fam_time": 0.0019,
+   "fam_ui": 0.0
+  }
+ },
+ "old-stable": {
+  "signals": 32,
+  "units": 180862,
+  "units_moved": 0.03875883270117548,
+  "functions": 8548,
+  "never_moved": 0.545624707533926,
+  "distinct_shapes_last": 773,
+  "shapes_covering_half": 35,
+  "functions_last": 4537
+ },
+ "old-sfs": {
+  "years": 26,
+  "median_retention": 0.7209772503967954,
+  "median_name_survival": 0.9525713457916847,
+  "SFS-H2 rho(retention, name survival)": 0.6547008547008548,
+  "lowest": [
+   [
+    2000,
+    0.352
+   ],
+   [
+    2001,
+    0.561
+   ],
+   [
+    1999,
+    0.571
+   ]
+  ],
+  "rho(turnover, regression share) raw": -0.27479136180814895,
+  "rho(turnover, latent share) raw": -0.09905596453349977,
+  "rho(turnover, extrinsic share) raw": 0.321025641025641,
+  "rho(turnover, regression share) v3c": -0.22964629196032285,
+  "rho(turnover, latent share) v3c": -0.16578116286509337,
+  "rho(turnover, extrinsic share) v3c": 0.1990083804089881
+ },
+ "new-life": {
+  "functions": 8485,
+  "median_life_years": 8.020234745354527,
+  "alive_5y": 0.6472041049853224,
+  "alive_10y": 0.44267335062023466,
+  "LIFE-H1 young/old death": [
+   1.9173311246414677,
+   1.4029248683051565,
+   2.8179882621963372
+  ],
+  "LIFE-H2 old/young change": [
+   0.6972483562322425,
+   0.6123225331120603,
+   0.8026324690340091
+  ],
+  "LIFE-H3 archetype kept": [
+   0.9108643281038838,
+   0.901374209317696,
+   0.9194394911743886
+  ]
+ },
+ "new-sig": {
+  "SIG-H2 top-10% share of drift": 0.7181651364255651,
+  "total_drift": 0.020812248279916432,
+  "SIG-H3 median 1y cosine": 0.9999509604616229,
+  "files_below_0.9": 0.008420833766503795,
+  "median_jsd_5y_apart": 0.007103415591800012,
+  "families": 22,
+  "mix_last": {
+   "fam_cleanup": 0.0412,
+   "fam_concurrency": 0.001,
+   "fam_connectivity": 0.055,
+   "fam_credential": 0.0002,
+   "fam_crypto": 0.0,
+   "fam_danger": 0.0195,
+   "fam_dead_code": 0.0191,
+   "fam_debt": 0.0025,
+   "fam_docs": 0.0057,
+   "fam_events": 0.0007,
+   "fam_guards": 0.137,
+   "fam_io": 0.008,
+   "fam_ipc": 0.0012,
+   "fam_memory": 0.0677,
+   "fam_ml_ai": 0.0,
+   "fam_mutation": 0.6328,
+   "fam_regex": 0.0,
+   "fam_serialization": 0.0,
+   "fam_tests": 0.0061,
+   "fam_threat": 0.0013,
+   "fam_time": 0.0008,
+   "fam_ui": 0.0
+  }
+ },
+ "new-stable": {
+  "signals": 32,
+  "units": 181143,
+  "units_moved": 0.03498341089636365,
+  "functions": 8556,
+  "never_moved": 0.5673211781206171,
+  "distinct_shapes_last": 513,
+  "shapes_covering_half": 27,
+  "functions_last": 4545
+ },
+ "new-sfs": {
+  "years": 26,
+  "median_retention": 0.7289497485220153,
+  "median_name_survival": 0.9530733450523377,
+  "SFS-H2 rho(retention, name survival)": 0.7811965811965812,
+  "lowest": [
+   [
+    2000,
+    0.282
+   ],
+   [
+    2001,
+    0.576
+   ],
+   [
+    2009,
+    0.619
+   ]
+  ],
+  "rho(turnover, regression share) raw": -0.437861993184197,
+  "rho(turnover, latent share) raw": -0.3023270584199524,
+  "rho(turnover, extrinsic share) raw": 0.4516239316239316,
+  "rho(turnover, regression share) v3c": -0.39303511901970667,
+  "rho(turnover, latent share) v3c": -0.3683643681089523,
+  "rho(turnover, extrinsic share) v3c": 0.2800478755239884
+ },
+ "new-all-life": {
+  "functions": 8973,
+  "median_life_years": 8.002960364539762,
+  "alive_5y": 0.651306986332036,
+  "alive_10y": 0.44115749477917665,
+  "LIFE-H1 young/old death": [
+   1.7801194248519105,
+   1.3289005765162192,
+   2.522682456964087
+  ],
+  "LIFE-H2 old/young change": [
+   0.7353528267021552,
+   0.6448477771334209,
+   0.846582931696355
+  ],
+  "LIFE-H3 archetype kept": [
+   0.9103575335367609,
+   0.9014063632202335,
+   0.9184161731615311
+  ]
+ },
+ "new-all-sig": {
+  "SIG-H2 top-10% share of drift": 0.7098535053111183,
+  "total_drift": 0.023298802018774465,
+  "SIG-H3 median 1y cosine": 0.999965523212259,
+  "files_below_0.9": 0.008140846451866019,
+  "median_jsd_5y_apart": 0.007037600410771745,
+  "families": 22,
+  "mix_last": {
+   "fam_cleanup": 0.0441,
+   "fam_concurrency": 0.0012,
+   "fam_connectivity": 0.054,
+   "fam_credential": 0.0002,
+   "fam_crypto": 0.0,
+   "fam_danger": 0.0203,
+   "fam_dead_code": 0.0197,
+   "fam_debt": 0.0072,
+   "fam_docs": 0.0054,
+   "fam_events": 0.0008,
+   "fam_guards": 0.1346,
+   "fam_io": 0.0111,
+   "fam_ipc": 0.0012,
+   "fam_memory": 0.0708,
+   "fam_ml_ai": 0.0,
+   "fam_mutation": 0.621,
+   "fam_regex": 0.0,
+   "fam_serialization": 0.0,
+   "fam_tests": 0.0058,
+   "fam_threat": 0.0012,
+   "fam_time": 0.001,
+   "fam_ui": 0.0003
+  }
+ },
+ "new-all-stable": {
+  "signals": 32,
+  "units": 188157,
+  "units_moved": 0.03473694839947491,
+  "functions": 8957,
+  "never_moved": 0.5699452941833203,
+  "distinct_shapes_last": 603,
+  "shapes_covering_half": 29,
+  "functions_last": 4877
+ },
+ "new-all-sfs": {
+  "years": 26,
+  "median_retention": 0.7333806818181818,
+  "median_name_survival": 0.9531370038412292,
+  "SFS-H2 rho(retention, name survival)": 0.7155555555555554,
+  "lowest": [
+   [
+    2000,
+    0.282
+   ],
+   [
+    2003,
+    0.507
+   ],
+   [
+    2001,
+    0.601
+   ]
+  ],
+  "rho(turnover, regression share) raw": -0.42190188883675395,
+  "rho(turnover, latent share) raw": -0.25933401825784314,
+  "rho(turnover, extrinsic share) raw": 0.40854700854700854,
+  "rho(turnover, regression share) v3c": -0.37326194886602326,
+  "rho(turnover, latent share) v3c": -0.3294986598024055,
+  "rho(turnover, extrinsic share) v3c": 0.2626089968283554
+ },
+ "old-lat-raw": {
+  "text": [
+   "## LAT-M \u2014 lattice moves vs regressions (CHG-2 units)",
+   "",
+   "- units 181,712; regression-hit 624; edited (churn > 0) 31,446; lattice signals available 25",
+   "",
+   "| claim | result | verdict | sensitivity |",
+   "|---|---|---|---|",
+   "| **LAT-M1** lattice moves add recall@20% beyond churn (forward **and** LORO, \u2265 +2.0 pt, lo > 0) | forward B0 33.8% \u2192 M2 30.3% (**-3.4%**, lo -10.4%; 234 pos); LORO 9.6% \u2192 9.6% (**+0.0%**, lo +0.0%; 624 pos) | **VOID (M3 control failed)** | fwd +3.0% (lo -8.4%), LORO +0.0% (lo +0.0%) \u2192 not supported |",
+   "| **LAT-M2** half-step edits precede regressions (edited units) | 356 half-step units, 2 regression-hit; MH RR **1.24** [0.00, 4.87] (99%) | **VOID (M3 control failed)** | RR 1.10 [0.00, 5.34] \u2192 not supported |",
+   "| **LAT-M3** control: permuted lattice features add ~nothing (\\|diff\\| < 1 pt) | forward -3.8%, LORO +0.0% | **FAIL \u2014 M results void** | \u2014 |",
+   "",
+   "### Descriptive (main)",
+   "",
+   "- units whose shape moved: 3.4% (of edited units: 18.6%); functions whose shape never moved over all their intervals: **57.1%** of 8,580",
+   "- among moves: single-signal steps 71.9%, jumps (\u2265 2) 28.1%; climbs 49.2%, descents 43.3%; family changes 7.2%; half-step present 6.9%; end shape off-lattice 24.0% of all units",
+   "- regression rate: moved 0.74% vs unmoved-but-edited 0.97% vs untouched 0.22%",
+   "- commonest single-signal moves: \u2212state_memory_alloc 858, +def_freeze_hits 721, \u2212state_cast_hits 669, +state_cast_hits 656, +struct_class_start 562, +def_safety 448, \u2212state_safety_neg 401, \u2212def_safety 370, +struct_branch 314, \u2212struct_class_start 292",
+   "- commonest family changes: F7\u2192F8 278, F8\u2192F7 144, F6\u2192F7 7, F7\u2192F6 4, F6\u2192F8 3, F8\u2192F6 1",
+   ""
+  ]
+ },
+ "old-gr-raw": {
+  "text": [
+   "- crucible consensus pairs: 32 over 15 signals; function-quarter units 181,445; with \u2265 2 used signals 166,487",
+   "| **GR-H1** crucible grammar signs hold in the 5 repos | 7/15 = 47% agree; p = 0.7; per repo curl 7/15 | **not supported** |",
+   "| **GR-H2** atypical (bottom-quintile fit) \u2192 latent fix | RR **0.62** (lo 0.35); events 101 / 646 (n 33,295 / 133,165) | **not supported** |",
+   "| **GR-H3** atypical (bottom-quintile fit) \u2192 regression fix | RR **1.09** (lo 0.68); events 132 / 485 (n 33,295 / 133,165) | **not supported** |",
+   "| **GR-H4** grammar-fit drop \u2265 1 vs unchanged (edited functions) \u2192 regression | RR **0.00** (lo 0.00); events 0 / 208 (n 2 / 14,807) | **not evaluable** |",
+   "- atypical \u2192 other-fix: MH RR 0.97",
+   "- atypical \u2192 extrinsic: MH RR 1.22",
+   "- H2 per repo (MH point): curl 0.62",
+   "- H3 per repo (MH point): curl 1.09",
+   "- edits: grammar fit up 10%, down 10%, unchanged 79% (n 18,637)",
+   "- curl: state_bailout_hits / state_safety_neg: repo -0.81 vs crucible +0.20 \u2717",
+   "- curl: def_safety / state_bailout_hits: repo +0.14 vs crucible +0.17 \u2713",
+   "- curl: state_bailout_hits / state_flux: repo +0.00 vs crucible -0.11 \u2717",
+   "- curl: bitwise_ops / def_safety: repo +0.17 vs crucible -0.10 \u2717",
+   "- curl: arch_api / state_cast_hits: repo -0.27 vs crucible -0.10 \u2713",
+   "- curl: def_safety / state_safety_neg: repo +0.35 vs crucible +0.09 \u2713",
+   "- curl: def_safety / struct_branch: repo -0.01 vs crucible +0.09 \u2717",
+   "- curl: def_safety / state_cast_hits: repo +0.19 vs crucible +0.09 \u2713",
+   "- curl: arch_api / struct_branch: repo +0.03 vs crucible -0.08 \u2717",
+   "- curl: state_bailout_hits / struct_branch: repo +0.05 vs crucible +0.08 \u2713",
+   "- curl: state_safety_neg / struct_branch: repo +0.01 vs crucible +0.06 \u2713",
+   "- curl: def_encapsulation / struct_branch: repo -0.01 vs crucible +0.05 \u2717"
+  ]
+ },
+ "old-fixk-raw": {
+  "text": [
+   "- touches: already-guarded functions where the fix adds a new guard: 2,234 \u2014 latent 98, regression 57, other-fix 1924, extrinsic 155",
+   "| **FORTV-H1** new guard checks an already-guarded variable: latent vs other-fix | P(extends): latent 64.3%, other-fix 67.2%; MH RR **0.95** [0.69, 1.19] | **inconclusive** |",
+   "- regression (descriptive): P(extends) 75.4%; MH RR vs other-fix 1.13",
+   "- FIXK commits with kept C/C++ files: 6,902 \u2014 latent 185, regression 235, other-fix 5,874, extrinsic 608",
+   "| **FIXK-H1** CVE signature beyond known defensive rules | 4 signature rules; beyond ['branch', 'cleanup', 'panics_and_aborts', 'safety']: [('encapsulation', 'loss'), ('pointers', 'gain'), ('state_mutation', 'gain')] | **SUPPORTED** |",
+   "| **FIXK-H2** regression signature exists | [] | **not supported** |",
+   "| **FIXK-H3** CVE and regression signatures differ | Jaccard 0.00 | **not supported** |"
+  ]
+ },
+ "old-fixk-v3c": {
+  "text": [
+   "- touches: already-guarded functions where the fix adds a new guard: 1,003 \u2014 latent 98, regression 57, other-fix 693, extrinsic 155",
+   "| **FORTV-H1** new guard checks an already-guarded variable: latent vs other-fix | P(extends): latent 64.3%, other-fix 68.4%; MH RR **0.92** [0.63, 1.20] | **inconclusive** |",
+   "- regression (descriptive): P(extends) 75.4%; MH RR vs other-fix 1.11",
+   "- FIXK commits with kept C/C++ files: 3,809 \u2014 latent 185, regression 235, other-fix 2,781, extrinsic 608",
+   "| **FIXK-H1** CVE signature beyond known defensive rules | 4 signature rules; beyond ['branch', 'cleanup', 'panics_and_aborts', 'safety']: [('encapsulation', 'loss'), ('pointers', 'gain'), ('structural_boundaries', 'gain')] | **SUPPORTED** |",
+   "| **FIXK-H2** regression signature exists | [] | **not supported** |",
+   "| **FIXK-H3** CVE and regression signatures differ | Jaccard 0.00 | **not supported** |"
+  ]
+ },
+ "old-latf-raw": {
+  "lattice_signals_missing": [
+   "struct_closures"
+  ],
+  "text": [
+   "## LAT-F \u2014 fix kinds \u00d7 pre-fix family and rung",
+   "",
+   "- touched functions (commit \u00d7 function, parent blob): 16,300 \u2014 latent 587, regression 399, extrinsic 983, other-fix 14,331",
+   "- unassigned (no signal shared with any of the 200 shapes): 0.0%",
+   "",
+   "| claim | result | verdict | sensitivity (without #8010/#8016 signals) |",
+   "|---|---|---|---|",
+   "| **LAT-F1** latent-CVE in private-C upper rungs (F8 \u2227 k \u2265 6) vs other-fix | 66.6% vs 62.4%; MH RR **1.08** [0.96, 1.18] (99%) | **not supported** | RR 1.05 [0.93, 1.16] \u2192 not supported |",
+   "| **LAT-F2** fix classes differ by family \u00d7 rung beyond size (within-stratum permutation) | Cram\u00e9r's V **0.025**, p = 0.2384 | **not supported** | V 0.029, p 0.0885 \u2192 not supported |",
+   "| **LAT-F3** not a size artefact (size-only placebo, 200 draws) | observed V 0.025 vs placebo 99th pct 0.041 (mean 0.025) | **not supported** | 0.029 vs 0.042 \u2192 not supported |",
+   "",
+   "### Descriptive \u2014 family share by fix class (main)",
+   "",
+   "| family | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| F8 | 67.5% | 61.2% | 57.5% | 63.1% |",
+   "| F7 | 32.4% | 38.8% | 42.5% | 36.7% |",
+   "| F6 | 0.2% | 0.0% | 0.0% | 0.1% |",
+   "| F5 | 0.0% | 0.0% | 0.0% | 0.0% |",
+   "",
+   "| rung band | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| k \u2264 3 | 0.0% | 0.0% | 0.0% | 0.1% |",
+   "| k 4\u20135 | 1.5% | 1.5% | 2.5% | 1.9% |",
+   "| k \u2265 6 | 98.5% | 98.5% | 97.5% | 98.1% |",
+   ""
+  ]
+ },
+ "old-latf-v3c": {
+  "lattice_signals_missing": [
+   "struct_closures"
+  ],
+  "text": [
+   "## LAT-F \u2014 fix kinds \u00d7 pre-fix family and rung",
+   "",
+   "- touched functions (commit \u00d7 function, parent blob): 7,282 \u2014 latent 587, regression 399, extrinsic 983, other-fix 5,313",
+   "- unassigned (no signal shared with any of the 200 shapes): 0.0%",
+   "",
+   "| claim | result | verdict | sensitivity (without #8010/#8016 signals) |",
+   "|---|---|---|---|",
+   "| **LAT-F1** latent-CVE in private-C upper rungs (F8 \u2227 k \u2265 6) vs other-fix | 66.6% vs 61.0%; MH RR **1.10** [0.97, 1.23] (99%) | **not supported** | RR 1.08 [0.95, 1.22] \u2192 not supported |",
+   "| **LAT-F2** fix classes differ by family \u00d7 rung beyond size (within-stratum permutation) | Cram\u00e9r's V **0.036**, p = 0.0850 | **not supported** | V 0.043, p 0.0435 \u2192 not supported |",
+   "| **LAT-F3** not a size artefact (size-only placebo, 200 draws) | observed V 0.036 vs placebo 99th pct 0.050 (mean 0.035) | **not supported** | 0.043 vs 0.052 \u2192 not supported |",
+   "",
+   "### Descriptive \u2014 family share by fix class (main)",
+   "",
+   "| family | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| F8 | 67.5% | 61.2% | 57.5% | 61.6% |",
+   "| F7 | 32.4% | 38.8% | 42.5% | 38.3% |",
+   "| F6 | 0.2% | 0.0% | 0.0% | 0.1% |",
+   "",
+   "| rung band | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| k \u2264 3 | 0.0% | 0.0% | 0.0% | 0.0% |",
+   "| k 4\u20135 | 1.5% | 1.5% | 2.5% | 1.3% |",
+   "| k \u2265 6 | 98.5% | 98.5% | 97.5% | 98.6% |",
+   ""
+  ]
+ },
+ "new-lat-raw": {
+  "text": [
+   "## LAT-M \u2014 lattice moves vs regressions (CHG-2 units)",
+   "",
+   "- units 181,993; regression-hit 626; edited (churn > 0) 31,470; lattice signals available 25",
+   "",
+   "| claim | result | verdict | sensitivity |",
+   "|---|---|---|---|",
+   "| **LAT-M1** lattice moves add recall@20% beyond churn (forward **and** LORO, \u2265 +2.0 pt, lo > 0) | forward B0 32.5% \u2192 M2 35.0% (**+2.6%**, lo -9.0%; 234 pos); LORO 9.9% \u2192 9.9% (**+0.0%**, lo +0.0%; 626 pos) | **not supported** | fwd +1.3% (lo -7.5%), LORO +0.0% (lo +0.0%) \u2192 not supported |",
+   "| **LAT-M2** half-step edits precede regressions (edited units) | 380 half-step units, 2 regression-hit; MH RR **1.11** [0.00, 4.27] (99%) | **not supported** | RR 0.89 [0.00, 4.36] \u2192 not supported |",
+   "| **LAT-M3** control: permuted lattice features add ~nothing (\\|diff\\| < 1 pt) | forward -0.4%, LORO +0.0% | **PASS** | \u2014 |",
+   "",
+   "### Descriptive (main)",
+   "",
+   "- units whose shape moved: 2.9% (of edited units: 15.8%); functions whose shape never moved over all their intervals: **62.2%** of 8,588",
+   "- among moves: single-signal steps 69.0%, jumps (\u2265 2) 31.0%; climbs 46.8%, descents 45.5%; family changes 9.7%; half-step present 8.5%; end shape off-lattice 27.1% of all units",
+   "- regression rate: moved 0.81% vs unmoved-but-edited 0.95% vs untouched 0.22%",
+   "- commonest single-signal moves: \u2212state_cast_hits 800, +def_freeze_hits 721, +state_cast_hits 718, \u2212state_safety_neg 564, \u2212state_memory_alloc 543, +state_safety_neg 384, \u2212def_safety 371, +struct_branch 315, +state_flux 269, \u2212state_flux 252",
+   "- commonest family changes: F7\u2192F8 286, F8\u2192F7 188, F6\u2192F7 16, F7\u2192F6 9, F6\u2192F8 3, F8\u2192F6 2",
+   ""
+  ]
+ },
+ "new-gr-raw": {
+  "text": [
+   "- crucible consensus pairs: 25 over 14 signals; function-quarter units 181,726; with \u2265 2 used signals 167,768",
+   "| **GR-H1** crucible grammar signs hold in the 5 repos | 2/6 = 33% agree; p = 0.89; per repo curl 2/6 | **not supported** |",
+   "| **GR-H2** atypical (bottom-quintile fit) \u2192 latent fix | RR **0.60** (lo 0.26); events 98 / 655 (n 33,553 / 134,189) | **not supported** |",
+   "| **GR-H3** atypical (bottom-quintile fit) \u2192 regression fix | RR **1.16** (lo 0.67); events 139 / 481 (n 33,553 / 134,189) | **not supported** |",
+   "| **GR-H4** grammar-fit drop \u2265 1 vs unchanged (edited functions) \u2192 regression | RR **0.91** (lo 0.00); events 2 / 221 (n 142 / 15,842) | **not evaluable** |",
+   "- atypical \u2192 other-fix: MH RR 0.96",
+   "- atypical \u2192 extrinsic: MH RR 1.30",
+   "- H2 per repo (MH point): curl 0.60",
+   "- H3 per repo (MH point): curl 1.16",
+   "- edits: grammar fit up 7%, down 8%, unchanged 85% (n 18,619)",
+   "- curl: state_cast_hits / state_safety_neg: repo +0.74 vs crucible +0.33 \u2713",
+   "- curl: def_encapsulation / state_safety_neg: repo +0.00 vs crucible +0.11 \u2713",
+   "- curl: arch_api / struct_branch: repo +0.03 vs crucible -0.08 \u2717",
+   "- curl: state_safety_neg / struct_branch: repo -0.02 vs crucible +0.07 \u2717",
+   "- curl: def_encapsulation / struct_branch: repo -0.01 vs crucible +0.04 \u2717",
+   "- curl: state_cast_hits / struct_branch: repo -0.05 vs crucible +0.04 \u2717"
+  ]
+ },
+ "new-fixk-raw": {
+  "text": [
+   "- touches: already-guarded functions where the fix adds a new guard: 2,234 \u2014 latent 98, regression 57, other-fix 1924, extrinsic 155",
+   "| **FORTV-H1** new guard checks an already-guarded variable: latent vs other-fix | P(extends): latent 64.3%, other-fix 67.2%; MH RR **0.95** [0.69, 1.19] | **inconclusive** |",
+   "- regression (descriptive): P(extends) 75.4%; MH RR vs other-fix 1.13",
+   "- FIXK commits with kept C/C++ files: 6,902 \u2014 latent 185, regression 235, other-fix 5,874, extrinsic 608",
+   "| **FIXK-H1** CVE signature beyond known defensive rules | 5 signature rules; beyond ['branch', 'cleanup', 'panics_and_aborts', 'safety']: [('encapsulation', 'loss'), ('pointers', 'gain'), ('state_mutation', 'gain')] | **SUPPORTED** |",
+   "| **FIXK-H2** regression signature exists | [] | **not supported** |",
+   "| **FIXK-H3** CVE and regression signatures differ | Jaccard 0.00 | **not supported** |"
+  ]
+ },
+ "new-fixk-v3c": {
+  "text": [
+   "- touches: already-guarded functions where the fix adds a new guard: 1,003 \u2014 latent 98, regression 57, other-fix 693, extrinsic 155",
+   "| **FORTV-H1** new guard checks an already-guarded variable: latent vs other-fix | P(extends): latent 64.3%, other-fix 68.4%; MH RR **0.92** [0.63, 1.20] | **inconclusive** |",
+   "- regression (descriptive): P(extends) 75.4%; MH RR vs other-fix 1.11",
+   "- FIXK commits with kept C/C++ files: 3,809 \u2014 latent 185, regression 235, other-fix 2,781, extrinsic 608",
+   "| **FIXK-H1** CVE signature beyond known defensive rules | 3 signature rules; beyond ['branch', 'cleanup', 'panics_and_aborts', 'safety']: [('encapsulation', 'loss'), ('structural_boundaries', 'gain')] | **SUPPORTED** |",
+   "| **FIXK-H2** regression signature exists | [] | **not supported** |",
+   "| **FIXK-H3** CVE and regression signatures differ | Jaccard 0.00 | **not supported** |"
+  ]
+ },
+ "new-latf-raw": {
+  "lattice_signals_missing": [
+   "struct_closures",
+   "struct_generics"
+  ],
+  "text": [
+   "## LAT-F \u2014 fix kinds \u00d7 pre-fix family and rung",
+   "",
+   "- touched functions (commit \u00d7 function, parent blob): 16,300 \u2014 latent 587, regression 399, extrinsic 983, other-fix 14,331",
+   "- unassigned (no signal shared with any of the 200 shapes): 0.0%",
+   "",
+   "| claim | result | verdict | sensitivity (without #8010/#8016 signals) |",
+   "|---|---|---|---|",
+   "| **LAT-F1** latent-CVE in private-C upper rungs (F8 \u2227 k \u2265 6) vs other-fix | 67.3% vs 64.3%; MH RR **1.06** [0.95, 1.16] (99%) | **not supported** | RR 1.05 [0.92, 1.16] \u2192 not supported |",
+   "| **LAT-F2** fix classes differ by family \u00d7 rung beyond size (within-stratum permutation) | Cram\u00e9r's V **0.025**, p = 0.3003 | **not supported** | V 0.028, p 0.1054 \u2192 not supported |",
+   "| **LAT-F3** not a size artefact (size-only placebo, 200 draws) | observed V 0.025 vs placebo 99th pct 0.040 (mean 0.026) | **not supported** | 0.028 vs 0.043 \u2192 not supported |",
+   "",
+   "### Descriptive \u2014 family share by fix class (main)",
+   "",
+   "| family | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| F8 | 68.7% | 63.4% | 60.3% | 65.3% |",
+   "| F7 | 31.2% | 36.6% | 39.5% | 34.3% |",
+   "| F6 | 0.2% | 0.0% | 0.2% | 0.3% |",
+   "| F5 | 0.0% | 0.0% | 0.0% | 0.1% |",
+   "",
+   "| rung band | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| k \u2264 3 | 0.0% | 0.0% | 0.0% | 0.1% |",
+   "| k 4\u20135 | 2.4% | 1.5% | 3.0% | 2.3% |",
+   "| k \u2265 6 | 97.6% | 98.5% | 97.0% | 97.6% |",
+   ""
+  ]
+ },
+ "new-latf-v3c": {
+  "lattice_signals_missing": [
+   "struct_closures",
+   "struct_generics"
+  ],
+  "text": [
+   "## LAT-F \u2014 fix kinds \u00d7 pre-fix family and rung",
+   "",
+   "- touched functions (commit \u00d7 function, parent blob): 7,282 \u2014 latent 587, regression 399, extrinsic 983, other-fix 5,313",
+   "- unassigned (no signal shared with any of the 200 shapes): 0.0%",
+   "",
+   "| claim | result | verdict | sensitivity (without #8010/#8016 signals) |",
+   "|---|---|---|---|",
+   "| **LAT-F1** latent-CVE in private-C upper rungs (F8 \u2227 k \u2265 6) vs other-fix | 67.3% vs 63.7%; MH RR **1.08** [0.96, 1.20] (99%) | **not supported** | RR 1.09 [0.95, 1.22] \u2192 not supported |",
+   "| **LAT-F2** fix classes differ by family \u00d7 rung beyond size (within-stratum permutation) | Cram\u00e9r's V **0.032**, p = 0.5612 | **not supported** | V 0.045, p 0.0340 \u2192 not supported |",
+   "| **LAT-F3** not a size artefact (size-only placebo, 200 draws) | observed V 0.032 vs placebo 99th pct 0.051 (mean 0.037) | **not supported** | 0.045 vs 0.054 \u2192 not supported |",
+   "",
+   "### Descriptive \u2014 family share by fix class (main)",
+   "",
+   "| family | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| F8 | 68.7% | 63.4% | 60.3% | 64.4% |",
+   "| F7 | 31.2% | 36.6% | 39.5% | 35.4% |",
+   "| F6 | 0.2% | 0.0% | 0.2% | 0.2% |",
+   "| F5 | 0.0% | 0.0% | 0.0% | 0.0% |",
+   "",
+   "| rung band | latent | regression | extrinsic | other-fix |",
+   "|---|---:|---:|---:|---:|",
+   "| k \u2264 3 | 0.0% | 0.0% | 0.0% | 0.0% |",
+   "| k 4\u20135 | 2.4% | 1.5% | 3.0% | 1.8% |",
+   "| k \u2265 6 | 97.6% | 98.5% | 97.0% | 98.2% |",
+   ""
+  ]
+ }
+}
